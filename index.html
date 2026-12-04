@@ -120,6 +120,7 @@
   }
   .scene.flipped .card3d{transform:rotateY(180deg);}
   .face{
+    -webkit-user-select:none; user-select:none; -webkit-touch-callout:none;
     position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
     background:var(--card); border:1px solid var(--line); border-radius:28px; box-shadow:var(--shadow);
     display:flex; flex-direction:column; overflow:hidden;
