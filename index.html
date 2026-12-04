@@ -492,21 +492,19 @@
   }
 
   /* ---------- speech ---------- */
-  var zhVoice = null;
-  function pickVoice(){
-    if(!("speechSynthesis" in window)) return;
+  function pickZhVoice(){
+    if(!("speechSynthesis" in window)) return null;
     var vs = speechSynthesis.getVoices() || [];
-    var exact = null, loose = null;
+    var exact = null, exactLocal = null, loose = null;
     for(var i=0;i<vs.length;i++){
       var v = vs[i], lang = (v.lang||"").toLowerCase();
-      if(lang === "zh-cn" && !exact) exact = v;
-      if(!loose && (lang.indexOf("zh") === 0 || /chinese|mandarin|ting|mei|sinji/i.test(v.name||""))) loose = v;
+      if(lang === "zh-cn" || lang === "zh_cn"){
+        if(!exact) exact = v;
+        if(v.localService && !exactLocal) exactLocal = v;
+      }
+      if(!loose && (lang.indexOf("zh") === 0 || /chinese|mandarin|ting-ting|tingting|meijia/i.test(v.name||""))) loose = v;
     }
-    zhVoice = exact || loose || null;
-  }
-  if("speechSynthesis" in window){
-    pickVoice();
-    speechSynthesis.addEventListener("voiceschanged", pickVoice);
+    return exactLocal || exact || loose || null;
   }
   var speakTimer = null;
   var currentUtt = null;   // keep a reference so Chrome does not GC the utterance mid-queue
@@ -517,7 +515,8 @@
       try{
         var u = new SpeechSynthesisUtterance(text);
         u.lang = "zh-CN";
-        if(zhVoice) u.voice = zhVoice;
+        var v = pickZhVoice();
+        if(v) u.voice = v;
         u.rate = state.settings.rate;
         u.pitch = 1;
         currentUtt = u;
