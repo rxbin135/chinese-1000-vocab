@@ -509,6 +509,7 @@
     speechSynthesis.addEventListener("voiceschanged", pickVoice);
   }
   var speakTimer = null;
+  var currentUtt = null;   // keep a reference so Chrome does not GC the utterance mid-queue
   function speak(word){
     if(!("speechSynthesis" in window) || !word) return;
     var text = word.simplified;
@@ -519,6 +520,7 @@
         if(zhVoice) u.voice = zhVoice;
         u.rate = state.settings.rate;
         u.pitch = 1;
+        currentUtt = u;
         speechSynthesis.speak(u);
       }catch(e){}
     };
