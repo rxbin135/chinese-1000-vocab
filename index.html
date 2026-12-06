@@ -284,6 +284,92 @@
   }
   .toast.on{opacity:1; transform:translate(-50%,0);}
 
+  /* ---------- cloud sync ---------- */
+  .sync-chip{
+    display:inline-flex; align-items:center; gap:5px; flex:0 0 auto;
+    padding:7px 11px; border-radius:999px; background:var(--bg-soft); border:1px solid var(--line);
+    font-size:11.5px; color:var(--muted); white-space:nowrap; line-height:1.2;
+    transition:color .16s, border-color .16s, background .16s;
+  }
+  .sync-chip .ico{font-size:13px; line-height:1;}
+  .sync-chip .ts{display:none;}
+  .sync-chip:active{transform:scale(.96);}
+  .sync-chip[data-state="synced"]{color:var(--ok); border-color:rgba(46,125,91,.40); background:var(--ok-soft);}
+  .sync-chip[data-state="saving"]{color:var(--accent); border-color:var(--accent); background:var(--accent-soft);}
+  .sync-chip[data-state="check"],
+  .sync-chip[data-state="error"]{color:var(--accent); border-color:var(--accent); background:var(--accent-soft); font-weight:600;}
+
+  .sync-overlay{
+    position:fixed; inset:0; z-index:70; background:rgba(20,16,12,.46);
+    display:flex; align-items:flex-end; justify-content:center; backdrop-filter:blur(2px);
+  }
+  .sync-overlay.hidden{display:none;}
+  .sync-modal{
+    width:100%; max-height:92dvh; overflow-y:auto; outline:none; background:var(--card);
+    border-radius:24px 24px 0 0; box-shadow:0 -8px 30px rgba(0,0,0,.22);
+    padding:6px 18px calc(18px + env(safe-area-inset-bottom));
+    animation:syncUp .26s cubic-bezier(.22,.8,.2,1);
+  }
+  @keyframes syncUp{from{transform:translateY(18px); opacity:.55;} to{transform:none; opacity:1;}}
+  .sync-grab{width:38px; height:4px; border-radius:999px; background:var(--line-strong); margin:8px auto 10px;}
+  .sync-head{display:flex; align-items:center; gap:10px; margin-bottom:6px;}
+  .sync-head h2{margin:0; font-size:17px; letter-spacing:-.01em; flex:1;}
+  .sync-head .x{width:32px; height:32px; border-radius:10px; background:var(--bg-soft); border:1px solid var(--line); color:var(--muted); font-size:15px;}
+  .sync-desc{margin:0 0 14px; font-size:12.5px; line-height:1.65; color:var(--muted);}
+  .sync-desc b{color:var(--ink-soft);}
+  .sync-field{margin-bottom:12px;}
+  .sync-field > label{display:block; font-size:12px; color:var(--muted); margin-bottom:6px;}
+  .sync-row{display:flex; gap:7px;}
+  .sync-input{
+    flex:1 1 auto; min-width:0; width:100%; background:var(--bg-soft); color:var(--ink);
+    border:1px solid var(--line); border-radius:12px; padding:11px 13px; font-size:14px;
+    -webkit-appearance:none; appearance:none;
+  }
+  .sync-input:focus{outline:none; border-color:var(--accent);}
+  .sync-input::placeholder{color:var(--muted);}
+  .sync-eye{flex:0 0 auto; width:44px; border-radius:12px; background:var(--bg-soft); border:1px solid var(--line); font-size:15px; color:var(--ink-soft);}
+  .sync-help{margin:6px 2px 0; font-size:11px; line-height:1.6; color:var(--muted);}
+  .sync-help a{color:var(--accent);}
+  .sync-shared{margin-top:7px; font-size:11.5px; color:var(--muted); display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
+  .sync-shared button{padding:5px 10px; border-radius:999px; border:1px solid var(--line-strong); background:var(--card); color:var(--ink-soft); font-size:11.5px;}
+  .sync-shared.hidden{display:none;}
+  .sync-actions{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:14px;}
+  .sync-btn{
+    padding:13px 8px; border-radius:14px; border:1px solid var(--line-strong); background:var(--card);
+    color:var(--ink-soft); font-size:13.5px; font-weight:600;
+    display:flex; align-items:center; justify-content:center; gap:5px;
+  }
+  .sync-btn:active{transform:scale(.985);}
+  .sync-btn.primary{grid-column:1 / -1; background:var(--accent); border-color:var(--accent); color:#fff;}
+  .sync-btn.danger{color:var(--accent); border-color:var(--accent-soft); background:var(--accent-soft);}
+  .sync-status{
+    margin-top:12px; padding:11px 13px; background:var(--bg-soft); border:1px solid var(--line);
+    border-radius:12px; font-size:11.5px; line-height:1.7; color:var(--muted); word-break:break-word;
+  }
+  .sync-status b{color:var(--ink);}
+  .sync-status .warn{color:var(--accent); font-weight:600;}
+  .sync-sheet-state{font-size:12px; color:var(--muted); font-weight:400;}
+
+  @media (max-width:460px){
+    .top{gap:8px; padding:12px 14px 8px;}
+    .seal{width:34px; height:34px; font-size:20px; border-radius:10px;}
+    .brand h1{font-size:15px;}
+    .brand p{font-size:10.5px;}
+    .total-pill{padding:6px 9px; font-size:11px; gap:4px;}
+    .total-pill .tp-word{display:none;}
+    .icon-btn{width:34px; height:34px; border-radius:10px;}
+    .sync-chip{padding:7px 10px; font-size:11.5px;}
+    .sync-chip .ico{display:none;}
+    .sync-chip .t{display:none;}
+    .sync-chip .ts{display:inline;}
+  }
+
+  @media (min-width:760px){
+    .sync-overlay{align-items:center; padding:24px;}
+    .sync-modal{max-width:520px; border-radius:22px; box-shadow:var(--shadow);}
+    .sync-grab{display:none;}
+  }
+
   @media (min-width:760px){
     .card-stage{padding:0 max(24px, 8vw) 22px;}
     .scene{max-width:820px; margin:0 auto; width:100%;}
@@ -307,7 +393,8 @@
       <p>HSK 3.0 기초 · 빈도순</p>
     </div>
     <div class="spacer"></div>
-    <div class="total-pill" id="totalPill"><b id="knownCount">0</b><span>/ 1,000 알아요</span></div>
+    <div class="total-pill" id="totalPill"><b id="knownCount">0</b><span class="tp-total">/ 1,000</span><span class="tp-word"> 알아요</span></div>
+    <button class="sync-chip" id="sync-badge" type="button" data-state="unlinked" title="눌러서 클라우드 동기화 설정"><span class="ico">☁️</span><span class="t">미연결</span><span class="ts">미연결</span></button>
     <button class="icon-btn" id="openSettings" aria-label="설정">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.56-1.1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
     </button>
@@ -425,6 +512,7 @@
 
   <h3>학습 진도</h3>
   <div class="group">
+    <button class="act" id="openSync">☁️ 클라우드 동기화 <span class="sync-sheet-state" id="sheetSyncState">미연결</span></button>
     <button class="act" id="exportBtn">진도 내보내기 <span style="color:var(--muted);font-size:12.5px">JSON</span></button>
     <label class="act" style="cursor:pointer">진도 불러오기 <span style="color:var(--muted);font-size:12.5px">JSON</span>
       <input id="importFile" type="file" accept="application/json,.json" style="display:none">
@@ -434,8 +522,43 @@
   <p class="note">
     단어와 뜻: HSK 3.0 개정 대강(2025) 1~3급 990개 + 4급 빈도 상위 10개.
     병음·영어 뜻 기반 표제어는 CC-CEDICT(CC BY-SA 4.0)와 HSKStory 목록을 참고했습니다.
-    진도는 이 브라우저에만 저장됩니다.
+    진도는 이 브라우저에 저장되고, ☁️ 동기화를 켜면 내 GitHub 비공개 Gist에도 백업됩니다.
   </p>
+</div>
+
+<div class="sync-overlay hidden" id="sync-modal">
+  <div class="sync-modal" role="dialog" aria-modal="true" aria-labelledby="sync-title" tabindex="-1">
+    <div class="sync-grab"></div>
+    <div class="sync-head">
+      <h2 id="sync-title">☁️ 클라우드 동기화</h2>
+      <button class="x" id="sync-close" type="button" aria-label="닫기">✕</button>
+    </div>
+    <p class="sync-desc">아이폰·아이패드·PC 어디서 열어도 학습 진도가 자동으로 이어집니다. 진도는 내 GitHub의 <b>비공개 Gist</b>에만 저장되고, 토큰은 <b>이 브라우저</b>에만 남습니다.</p>
+    <div class="sync-field">
+      <label for="sync-token">GitHub 토큰 (gist 권한)</label>
+      <div class="sync-row">
+        <input class="sync-input" id="sync-token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ghp_... 또는 github_pat_...">
+        <button class="sync-eye" id="sync-token-toggle" type="button" aria-label="토큰 표시">👁</button>
+      </div>
+      <p class="sync-help">gist 권한만 있으면 됩니다. <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=chinese-1000-vocab-sync" target="_blank" rel="noopener">토큰 발급 화면 열기</a></p>
+      <div class="sync-shared hidden" id="sync-shared">
+        <span>토익 단어장에 저장한 토큰이 있어요.</span>
+        <button type="button" id="sync-shared-load">🔗 토큰 불러오기</button>
+      </div>
+    </div>
+    <div class="sync-field">
+      <label for="sync-gist">Gist ID (선택)</label>
+      <input class="sync-input" id="sync-gist" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="비워두면 중국어 진도 Gist를 찾거나 새로 만듭니다">
+    </div>
+    <div class="sync-actions">
+      <button class="sync-btn primary" id="sync-connect" type="button">연결 및 지금 동기화</button>
+      <button class="sync-btn" id="sync-push" type="button">⬆️ 지금 올리기</button>
+      <button class="sync-btn" id="sync-pull" type="button">⬇️ 지금 내려받기</button>
+      <button class="sync-btn danger" id="sync-disconnect" type="button">연결 해제</button>
+      <button class="sync-btn" id="sync-close-2" type="button">닫기</button>
+    </div>
+    <div class="sync-status" id="sync-status">아직 연결되지 않았습니다.</div>
+  </div>
 </div>
 
 <div class="toast" id="toast"></div>
@@ -671,6 +794,8 @@
     if(status){
       state.progress[w.id] = status;
       saveProgress();
+      touchLocalSync();
+      scheduleCloudPush();
     }
     state.idx++;
     state.flipped = false;
@@ -743,16 +868,48 @@
   }
 
   /* ---------- export / import ---------- */
-  function exportProgress(){
+  function buildBackupPayload(){
+    var now = new Date().toISOString();
     var known = 0, again = 0;
     for(var k in state.progress){ if(state.progress[k] === "known") known++; else if(state.progress[k] === "again") again++; }
-    var payload = {
-      app: "chinese-1000-vocab",
+    return {
+      format: "chinese-1000-backup",
       version: 1,
-      exportedAt: new Date().toISOString(),
-      summary: { total: 1000, known: known, again: again },
-      progress: state.progress
+      app: "chinese-1000-vocab",
+      exportedAt: now,
+      updatedAt: sync.localUpdatedAt || now,
+      storageKey: LS_PROGRESS,
+      summary: { total: state.words.length, known: known, again: again },
+      progress: state.progress,
+      settings: { rate: state.settings.rate, autoSpeak: state.settings.autoSpeak, toneColor: state.settings.toneColor }
     };
+  }
+
+  // 내보내기·Gist 백업·예전 백업 파일 모두 같은 검사를 통과해야 한다.
+  // 다른 앱(토익 단어장 등)의 백업은 형식이 다르므로 읽지 않는다.
+  function normalizeBackup(o){
+    if(!o || typeof o !== "object") return null;
+    var pr = null;
+    if(o.format === "chinese-1000-backup"){
+      if(o.storageKey && o.storageKey !== LS_PROGRESS) return null;
+      pr = o.progress;
+    }else if(o.format){
+      return null;
+    }else if(o.app && o.app !== "chinese-1000-vocab"){
+      return null;
+    }else if(o.state && typeof o.state === "object" && o.state.progress){
+      pr = o.state.progress;
+    }else if(o.progress && typeof o.progress === "object"){
+      pr = o.progress;                       // 예전 내보내기 파일 (app: chinese-1000-vocab)
+    }else{
+      pr = o;                                // {id: status} 맵만 있는 파일
+    }
+    if(!pr || typeof pr !== "object" || Array.isArray(pr)) return null;
+    return pr;
+  }
+
+  function exportProgress(){
+    var payload = buildBackupPayload();
     var blob = new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"});
     var url = URL.createObjectURL(blob);
     var d = new Date();
@@ -762,25 +919,26 @@
     a.href = url; a.download = name;
     document.body.appendChild(a); a.click();
     setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 400);
-    toast("진도 파일을 내보냈어요 (" + (known + again) + "개)");
+    toast("진도 파일을 내보냈어요 (" + (payload.summary.known + payload.summary.again) + "개)");
   }
   function importProgress(file){
     var reader = new FileReader();
     reader.onload = function(){
       try{
-        var o = JSON.parse(String(reader.result));
-        var pr = o && o.progress ? o.progress : o;
-        if(!pr || typeof pr !== "object") throw new Error("bad");
-        var merged = 0, n = 0;
+        var pr = normalizeBackup(JSON.parse(String(reader.result)));
+        if(!pr) throw new Error("bad");
+        var merged = 0;
         for(var k in pr){
           var id = parseInt(k, 10);
           if(!(id >= 1 && id <= 1000)) continue;
           var v = pr[k];
           if(v !== "known" && v !== "again") continue;
-          state.progress[id] = v; merged++; n++;
+          state.progress[id] = v; merged++;
         }
-        if(!n) throw new Error("empty");
-        saveProgress(); renderChips(); buildQueue(true); renderList();
+        if(!merged) throw new Error("empty");
+        saveProgress(); touchLocalSync();
+        renderChips(); buildQueue(true); renderList();
+        scheduleCloudPush();
         toast("진도 " + merged + "개를 불러왔어요");
       }catch(e){
         toast("불러오지 못했어요. 내보낸 JSON 파일인지 확인해 주세요.");
@@ -891,6 +1049,7 @@
     $("navList").addEventListener("click", function(){ setView("list"); });
 
     $("openSettings").addEventListener("click", function(){ syncSettingsUI(); openSheet(); });
+    $("openSync").addEventListener("click", function(){ closeSheet(); openSyncModal(); });
     $("backdrop").addEventListener("click", closeSheet);
 
     $("rateSeg").addEventListener("click", function(e){
@@ -920,10 +1079,15 @@
       if(!confirm("저장된 학습 진도를 모두 지울까요? 되돌릴 수 없습니다.")) return;
       state.progress = {};
       saveProgress(); renderChips(); buildQueue(true); renderList();
+      afterLocalReset();
       toast("진도를 초기화했어요");
     });
 
     document.addEventListener("keydown", function(e){
+      if(syncModalOpen()){
+        if(e.key === "Escape"){ e.preventDefault(); closeSyncModal(); }
+        return;                            // 모달이 열려 있으면 학습 단축키는 잠근다
+      }
       if(state.view !== "card") return;
       if(/^(input|textarea)$/i.test((e.target.tagName||""))) return;
       if(e.code === "Space"){ e.preventDefault(); flip(); }
@@ -931,6 +1095,704 @@
       else if(e.code === "ArrowLeft"){ e.preventDefault(); advance("again"); }
       else if(e.code === "Enter"){ e.preventDefault(); flip(); }
     });
+  }
+
+  /* ---------- ☁️ cloud sync (GitHub private Gist) ---------- */
+  // 토큰과 Gist ID 는 이 브라우저의 localStorage 에만 저장하고,
+  // 학습 진도는 사용자 GitHub 계정의 비공개 Gist 에만 올린다.
+  // 토익 단어장(vocab-flashcard)과 같은 도메인이므로 토큰만 빌려 오고,
+  // Gist 는 절대 공유하지 않는다(파일명·설정 키 모두 따로).
+  var LS_SYNC_CONFIG = "cn1000.sync.config.v1";
+  var LS_SYNC_META = "cn1000.sync.meta.v1";
+  var SYNC_FILENAME = "chinese-1000-sync.json";
+  var SYNC_GIST_DESC = "중국어 1000단어 학습 진도 동기화";
+  var SYNC_API = "https://api.github.com";
+  var SYNC_DEBOUNCE_MS = 1500;
+  var SYNC_FOCUS_THROTTLE_MS = 20000;
+  var SYNC_SHARED_TOKEN_KEYS = ["vocab_flashcard_sync_config_v1", "vocab_flashcard_sync_config"];
+
+  var sync = {
+    token: "", gistId: "",
+    localUpdatedAt: null, lastSyncedAt: null,
+    timer: null, running: false, queued: false,
+    suppress: false, focusAt: 0,
+    // "check" 로 판정된 뒤 사용자가 [⬆️]/[⬇️] 중 하나를 고를 때까지 자동 올리기를 멈춘다.
+    pendingChoice: false,
+    statusText: ""
+  };
+
+  var SYNC_BADGE_LABELS = {
+    unlinked: "미연결", saving: "저장 중", synced: "동기화됨", check: "확인 필요", error: "오류"
+  };
+  // 폭이 좁은 폰에서는 배지의 글자를 짧게 쓴다(아이콘 대신).
+  var SYNC_BADGE_SHORT = {
+    unlinked: "미연결", saving: "저장 중", synced: "동기화", check: "확인", error: "오류"
+  };
+
+  function syncNowIso(){ return new Date().toISOString(); }
+  function readSyncJson(key){
+    try{ var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : null; }catch(e){ return null; }
+  }
+  function writeSyncJson(key, value){
+    try{ localStorage.setItem(key, JSON.stringify(value)); }catch(e){}
+  }
+  function loadSyncSettings(){
+    var cfg = readSyncJson(LS_SYNC_CONFIG) || {};
+    var meta = readSyncJson(LS_SYNC_META) || {};
+    sync.token = typeof cfg.token === "string" ? cfg.token : "";
+    sync.gistId = typeof cfg.gistId === "string" ? cfg.gistId : "";
+    sync.localUpdatedAt = typeof meta.localUpdatedAt === "string" ? meta.localUpdatedAt : null;
+    sync.lastSyncedAt = typeof meta.lastSyncedAt === "string" ? meta.lastSyncedAt : null;
+  }
+  function saveSyncSettings(){ writeSyncJson(LS_SYNC_CONFIG, { token: sync.token, gistId: sync.gistId }); }
+  function saveSyncMeta(){ writeSyncJson(LS_SYNC_META, { localUpdatedAt: sync.localUpdatedAt, lastSyncedAt: sync.lastSyncedAt }); }
+
+  function touchLocalSync(){
+    if(sync.suppress) return;
+    sync.localUpdatedAt = syncNowIso();
+    saveSyncMeta();
+  }
+
+  // 검토한 카드만 "번호:상태" 로 뽑는다(개수뿐 아니라 내용까지 비교하기 위함).
+  function reviewedEntriesOf(progress){
+    var out = {}, src = progress || {};
+    for(var k in src){ var v = src[k]; if(v === "known" || v === "again") out[k] = v; }
+    return out;
+  }
+  function reviewedCountOf(progress){
+    var e = reviewedEntriesOf(progress), n = 0;
+    for(var k in e) n++;
+    return n;
+  }
+  // inner 의 검토 기록이 outer 에 그대로 들어 있는지.
+  function progressCovers(outer, inner){
+    var o = reviewedEntriesOf(outer), i = reviewedEntriesOf(inner);
+    for(var k in i){ if(o[k] !== i[k]) return false; }
+    return true;
+  }
+
+  // 로컬과 Gist 중 어느 쪽을 따라야 하는지 판단한다.
+  // "pull" = Gist → 이 기기, "push" = 이 기기 → Gist,
+  // "check" = 자동으로 정하면 기록이 사라질 수 있어 사용자 선택 필요, "none" = 그대로 둠
+  //
+  // 원칙: 기록이 적은 쪽이 많은 쪽을 자동으로 덮어쓰지 않는다.
+  //  - 자동 push 는 Gist 기록을 이 기기가 전부 같게 담고(remote ⊆ local),
+  //    개수도 Gist 이상(localCount >= remoteCount)이며 이 기기가 더 최신일 때만.
+  //  - 자동 pull 은 이 기기 기록을 Gist 가 전부 같게 담고(local ⊆ remote),
+  //    개수도 이 기기 이상(remoteCount >= localCount)이며 Gist 가 더 최신일 때만.
+  //  - 개수가 줄어드는 방향은 물론, 개수가 같아도 내용이 다르면 "check" 로 막는다.
+  function decideSyncAction(remote){
+    var localProgress = state.progress || {};
+    var remoteProgress = (remote && remote.progress) || {};
+    var localCount = reviewedCountOf(localProgress);
+    var remoteCount = reviewedCountOf(remoteProgress);
+    var localTime = sync.localUpdatedAt;
+    var remoteTime = payloadTimestamp(remote);
+
+    // 한쪽이 비어 있을 때만 자동으로 방향을 정한다.
+    if(localCount === 0 && remoteCount === 0) return "none";
+    if(localCount === 0 && remoteCount > 0) return "pull";
+    if(remoteCount === 0 && localCount > 0) return "push";
+
+    var remoteInLocal = progressCovers(localProgress, remoteProgress);
+    var localInRemote = progressCovers(remoteProgress, localProgress);
+
+    // 내용이 같으면 어느 쪽을 따라가도 잃는 기록이 없다. 시각이 앞선 쪽을 따라간다.
+    if(remoteInLocal && localInRemote && localCount === remoteCount){
+      if(localTime && remoteTime && remoteTime > localTime) return "pull";
+      if(localTime && remoteTime && localTime > remoteTime) return "push";
+      return "none";
+    }
+
+    // 시각을 비교할 수 있을 때만 자동 결정한다.
+    if(localTime && remoteTime){
+      if(remoteInLocal && localCount >= remoteCount && localTime > remoteTime) return "push";
+      if(localInRemote && remoteCount >= localCount && remoteTime > localTime) return "pull";
+    }
+    return "check";
+  }
+
+  function ghHeaders(){
+    return {
+      "Authorization": "Bearer " + sync.token,
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      "Content-Type": "application/json"
+    };
+  }
+
+  function ghErrorMessage(status, detail){
+    if(status === 401) return "토큰이 올바르지 않거나 만료되었습니다. (401)";
+    if(status === 403) return "권한이 부족합니다. 토큰에 gist 권한이 있는지 확인해 주세요. (403)";
+    if(status === 404) return "Gist를 찾을 수 없습니다. 삭제되었거나 ID가 다릅니다. (404)";
+    if(status === 422) return "Gist 요청이 거부되었습니다. 입력값을 확인해 주세요. (422)";
+    if(status >= 500) return "GitHub 서버 오류입니다. 잠시 후 다시 시도해 주세요. (" + status + ")";
+    return "GitHub 요청 실패 (" + status + ")" + (detail ? ": " + detail : "");
+  }
+
+  async function ghRequest(path, options){
+    var opts = Object.assign({ headers: ghHeaders() }, options || {});
+    if(!opts.body) delete opts.body;
+    var response = await fetch(SYNC_API + path, opts);
+    if(!response.ok){
+      var detail = "";
+      try{ var b = await response.json(); detail = b && b.message ? b.message : ""; }catch(e){}
+      throw new Error(ghErrorMessage(response.status, detail));
+    }
+    if(response.status === 204) return null;
+    return response.json();
+  }
+
+  // 같은 파일명을 가진 Gist 만 찾는다(토익 단어장 Gist 는 파일명이 달라 잡히지 않는다).
+  async function findExistingGist(){
+    for(var page = 1; page <= 3; page++){
+      var list = await ghRequest("/gists?per_page=100&page=" + page);
+      if(!Array.isArray(list) || list.length === 0) return null;
+      for(var i = 0; i < list.length; i++){
+        var g = list[i];
+        if(g && g.files && g.files[SYNC_FILENAME]) return g;
+      }
+      if(list.length < 100) return null;
+    }
+    return null;
+  }
+
+  async function createGistRequest(payload){
+    var body = { description: SYNC_GIST_DESC, public: false, files: {} };
+    body.files[SYNC_FILENAME] = { content: JSON.stringify(payload, null, 2) };
+    return ghRequest("/gists", { method: "POST", body: JSON.stringify(body) });
+  }
+
+  async function fetchGistPayload(){
+    if(!sync.gistId) return null;
+    var gist = await ghRequest("/gists/" + encodeURIComponent(sync.gistId));
+    var file = gist && gist.files && gist.files[SYNC_FILENAME];
+    if(!file) return null;
+    var content = file.content;
+    if(file.truncated && file.raw_url){
+      var raw = await fetch(file.raw_url, { headers: { "Accept": "application/vnd.github.raw" } });
+      if(raw.ok) content = await raw.text();
+    }
+    return parseSyncPayload(content);
+  }
+
+  function payloadTimestamp(payload){
+    if(!payload) return null;
+    if(typeof payload.updatedAt === "string" && payload.updatedAt) return payload.updatedAt;
+    if(typeof payload.exportedAt === "string" && payload.exportedAt) return payload.exportedAt;
+    return null;
+  }
+
+  function parseSyncPayload(text){
+    var data;
+    try{ data = JSON.parse(text); }catch(e){ return null; }
+    if(!data || typeof data !== "object") return null;
+    if(data.format !== "chinese-1000-backup") return null;
+    if(data.storageKey !== LS_PROGRESS) return null;
+    var pr = data.progress;
+    if(!pr || typeof pr !== "object" || Array.isArray(pr)) return null;
+    return {
+      updatedAt: (typeof data.updatedAt === "string" && data.updatedAt) ? data.updatedAt :
+                 ((typeof data.exportedAt === "string" && data.exportedAt) ? data.exportedAt : null),
+      progress: pr,
+      settings: (data.settings && typeof data.settings === "object") ? data.settings : null
+    };
+  }
+
+  function formatSyncTime(iso){
+    if(!iso) return "-";
+    var d = new Date(iso);
+    if(isNaN(d.getTime())) return iso;
+    try{
+      return d.toLocaleString("ko-KR", { month:"short", day:"numeric", hour:"2-digit", minute:"2-digit" });
+    }catch(e){ return d.toLocaleString(); }
+  }
+
+  function setSyncBadge(name, detail){
+    var badge = $("sync-badge");
+    if(!badge) return;
+    var label = SYNC_BADGE_LABELS[name] || SYNC_BADGE_LABELS.unlinked;
+    badge.dataset.state = name;
+    var t = badge.querySelector(".t");
+    if(t) t.textContent = label; else badge.textContent = "☁️ " + label;
+    var ts = badge.querySelector(".ts");
+    if(ts) ts.textContent = SYNC_BADGE_SHORT[name] || label;
+    badge.title = detail || (sync.gistId ? "Gist " + sync.gistId + " · 눌러서 동기화 설정" : "눌러서 클라우드 동기화 설정");
+    var sheetState = $("sheetSyncState");
+    if(sheetState) sheetState.textContent = label;
+  }
+
+  function renderSyncPanel(){
+    var tokenInput = $("sync-token"), gistInput = $("sync-gist");
+    if(tokenInput && document.activeElement !== tokenInput) tokenInput.value = sync.token;
+    if(gistInput && document.activeElement !== gistInput) gistInput.value = sync.gistId || "";
+
+    var lines = [];
+    if(sync.token){
+      lines.push("토큰: <b>저장됨</b>" + (sync.gistId ? " · Gist <b>" + escapeHtml(sync.gistId) + "</b>" : " · Gist 미지정"));
+      if(sync.lastSyncedAt) lines.push("마지막 동기화: " + escapeHtml(formatSyncTime(sync.lastSyncedAt)));
+      if(sync.localUpdatedAt) lines.push("이 기기 기록 시각: " + escapeHtml(formatSyncTime(sync.localUpdatedAt)));
+      lines.push("이 기기에서 본 카드: <b>" + reviewedCountOf(state.progress).toLocaleString() + "개</b>");
+    }else{
+      lines.push("아직 연결되지 않았습니다. GitHub에서 <b>gist 권한만</b> 있는 토큰을 만들어 아래에 붙여넣고 <b>연결 및 지금 동기화</b>를 누르면 비공개 Gist가 자동으로 만들어집니다.");
+      lines.push("토익 단어장과는 다른 Gist 파일(" + SYNC_FILENAME + ")을 씁니다.");
+    }
+    if(sync.statusText){
+      var warn = sync.pendingChoice || sync.statusText.indexOf("⚠️") === 0;
+      lines.push('<span class="' + (warn ? "warn" : "") + '">' + sync.statusText + "</span>");
+    }
+    var box = $("sync-status");
+    if(box) box.innerHTML = lines.join("<br>");
+  }
+
+  function syncModalOpen(){
+    var modal = $("sync-modal");
+    return !!modal && !modal.classList.contains("hidden");
+  }
+
+  function findSharedToken(){
+    for(var i = 0; i < SYNC_SHARED_TOKEN_KEYS.length; i++){
+      var cfg = readSyncJson(SYNC_SHARED_TOKEN_KEYS[i]);
+      if(cfg && typeof cfg.token === "string" && cfg.token) return cfg.token;
+    }
+    return "";
+  }
+
+  function updateSharedTokenUI(){
+    var box = $("sync-shared");
+    if(!box) return;
+    box.classList.toggle("hidden", !(findSharedToken() && !sync.token));
+  }
+
+  function openSyncModal(){
+    var modal = $("sync-modal");
+    if(!modal) return;
+    renderSyncPanel();
+    var input = $("sync-token");
+    if(input && !input.value && !sync.token){
+      var shared = findSharedToken();     // 토큰만 빌려 온다. Gist ID 는 절대 가져오지 않는다.
+      if(shared) input.value = shared;
+    }
+    updateSharedTokenUI();
+    modal.classList.remove("hidden");
+    var panel = modal.querySelector(".sync-modal");
+    if(panel) panel.focus({ preventScroll: true });
+  }
+
+  function closeSyncModal(){
+    var modal = $("sync-modal");
+    if(modal) modal.classList.add("hidden");
+  }
+
+  function applyRemotePayload(remote){
+    var pr = (remote && remote.progress) || {};
+    var restored = {}, n = 0;
+    for(var k in pr){
+      var id = parseInt(k, 10), v = pr[k];
+      if(!(id >= 1 && id <= 1000) || !state.byId[id]) continue;
+      if(v !== "known" && v !== "again") continue;
+      restored[id] = v; n++;
+    }
+
+    sync.suppress = true;
+    if(sync.timer){ clearTimeout(sync.timer); sync.timer = null; }
+    state.progress = restored;
+
+    var s = (remote && remote.settings) || {};
+    if(s.rate === 0.75 || s.rate === 1) state.settings.rate = s.rate;
+    if(typeof s.autoSpeak === "boolean") state.settings.autoSpeak = s.autoSpeak;
+    if(typeof s.toneColor === "boolean") state.settings.toneColor = s.toneColor;
+    saveSettings();
+    saveProgress();
+
+    var t = payloadTimestamp(remote);
+    if(t) sync.localUpdatedAt = t;
+    sync.lastSyncedAt = syncNowIso();
+    saveSyncMeta();
+    sync.suppress = false;
+
+    syncSettingsUI();
+    renderChips();
+    buildQueue(true);
+    renderList();
+    setSyncBadge("synced");
+    return n;
+  }
+
+  async function pushToGist(options){
+    var opts = options || {};
+    if(!sync.token || !sync.gistId) return false;
+    if(sync.running){ sync.queued = true; return false; }
+    sync.running = true;
+    setSyncBadge("saving");
+    try{
+      if(!sync.localUpdatedAt) sync.localUpdatedAt = syncNowIso();
+      var payload = buildBackupPayload();
+      var body = { files: {} };
+      body.files[SYNC_FILENAME] = { content: JSON.stringify(payload, null, 2) };
+      await ghRequest("/gists/" + encodeURIComponent(sync.gistId), {
+        method: "PATCH",
+        body: JSON.stringify(body)
+      });
+      sync.lastSyncedAt = syncNowIso();
+      saveSyncMeta();
+      setSyncBadge("synced");
+      if(!opts.silent){
+        sync.statusText = "이 기기의 기록 " + reviewedCountOf(state.progress).toLocaleString() + "개를 Gist로 올렸습니다.";
+        renderSyncPanel();
+      }
+      return true;
+    }catch(error){
+      setSyncBadge("error", error.message);
+      sync.statusText = "⚠️ " + escapeHtml(error.message);
+      renderSyncPanel();
+      return false;
+    }finally{
+      sync.running = false;
+      if(sync.queued){ sync.queued = false; scheduleCloudPush(); }
+    }
+  }
+
+  function scheduleCloudPush(){
+    if(sync.suppress) return;
+    if(!sync.token || !sync.gistId) return;
+    // 어느 쪽을 따를지 사용자가 고르기 전에는 자동으로 올리지 않는다.
+    // (이 기기에만 일부 기록이 있는 상태로 Gist 전체를 덮어쓰는 것을 막는다)
+    if(sync.pendingChoice){ setSyncBadge("check"); return; }
+    if(sync.timer) clearTimeout(sync.timer);
+    setSyncBadge("saving");
+    sync.timer = setTimeout(function(){
+      sync.timer = null;
+      pushToGist({ silent: true });
+    }, SYNC_DEBOUNCE_MS);
+  }
+
+  function afterLocalReset(){
+    touchLocalSync();
+    if(sync.token && sync.gistId){
+      sync.pendingChoice = true;
+      setSyncBadge("check");
+      sync.statusText = "초기화 뒤 자동 업로드를 멈췄습니다. Gist 기록까지 지우려면 [⬆️ 지금 올리기], 남겨 두려면 [⬇️ 지금 내려받기]를 눌러 주세요.";
+      renderSyncPanel();
+    }else{
+      scheduleCloudPush();
+    }
+  }
+
+  function pendingCheckMessage(remote){
+    return "[이 기기 " + reviewedCountOf(state.progress).toLocaleString() + "개 vs Gist " +
+      reviewedCountOf(remote.progress).toLocaleString() + "개] " + escapeHtml(formatSyncTime(payloadTimestamp(remote))) +
+      ". 기록이 적은 쪽으로 자동으로 덮어쓰지 않았습니다. [⬆️ 지금 올리기] 또는 [⬇️ 지금 내려받기]를 직접 선택해 주세요.";
+  }
+
+  async function connectAndSync(fromInputs){
+    if(fromInputs !== false){
+      var tokenInput = $("sync-token"), gistInput = $("sync-gist");
+      var tokenValue = tokenInput && tokenInput.value ? tokenInput.value.trim() : "";
+      var gistValue = gistInput && gistInput.value ? gistInput.value.trim() : "";
+      sync.token = tokenValue || sync.token;
+      sync.gistId = gistValue || sync.gistId;
+    }
+    if(!sync.token){
+      sync.statusText = "⚠️ GitHub 토큰을 입력해 주세요.";
+      renderSyncPanel();
+      return;
+    }
+    saveSyncSettings();     // 검증 전에 저장해 둔다(새로고침해도 다시 입력하지 않도록).
+    sync.statusText = "GitHub에 연결하는 중...";
+    setSyncBadge("saving");
+    renderSyncPanel();
+
+    try{
+      if(!sync.gistId){
+        var found = await findExistingGist();
+        if(found) sync.gistId = found.id;
+      }
+
+      var remote = null;
+      if(sync.gistId){
+        try{
+          remote = await fetchGistPayload();
+        }catch(error){
+          if(!/\(404\)/.test(error.message)) throw error;
+          sync.gistId = "";
+        }
+      }
+      saveSyncSettings();
+
+      if(!remote){
+        if(!sync.localUpdatedAt) sync.localUpdatedAt = syncNowIso();
+        var payload = buildBackupPayload();
+        var body = { files: {} };
+        body.files[SYNC_FILENAME] = { content: JSON.stringify(payload, null, 2) };
+        if(sync.gistId){
+          await ghRequest("/gists/" + encodeURIComponent(sync.gistId), { method:"PATCH", body: JSON.stringify(body) });
+        }else{
+          var created = await createGistRequest(payload);
+          sync.gistId = created && created.id ? created.id : "";
+        }
+        sync.lastSyncedAt = syncNowIso();
+        saveSyncSettings();
+        saveSyncMeta();
+        sync.pendingChoice = false;
+        setSyncBadge("synced");
+        sync.statusText = "비공개 Gist에 이 기기의 기록 " +
+          reviewedCountOf(state.progress).toLocaleString() + "개를 올렸습니다.";
+        renderSyncPanel();
+        return;
+      }
+
+      var action = decideSyncAction(remote);
+      if(action === "pull"){
+        var pulled = applyRemotePayload(remote);
+        sync.pendingChoice = false;
+        sync.statusText = "Gist의 기록 " + pulled.toLocaleString() + "개를 이 기기로 불러왔습니다.";
+      }else if(action === "push"){
+        sync.pendingChoice = false;
+        sync.statusText = "이 기기의 기록이 더 최신이라 Gist로 올렸습니다. (이 기기 " +
+          reviewedCountOf(state.progress).toLocaleString() + "개 → Gist " +
+          reviewedCountOf(remote.progress).toLocaleString() + "개)";
+        await pushToGist({ silent: true });
+      }else if(action === "check"){
+        sync.pendingChoice = true;
+        setSyncBadge("check");
+        sync.statusText = pendingCheckMessage(remote);
+      }else{
+        sync.pendingChoice = false;
+        sync.lastSyncedAt = syncNowIso();
+        saveSyncMeta();
+        setSyncBadge("synced");
+        sync.statusText = "이미 같은 상태입니다.";
+      }
+      renderSyncPanel();
+    }catch(error){
+      setSyncBadge("error", error.message);
+      sync.statusText = "⚠️ " + escapeHtml(error.message);
+      renderSyncPanel();
+    }
+  }
+
+  async function manualPush(){
+    if(!sync.token || !sync.gistId){
+      sync.statusText = "먼저 토큰을 넣고 [연결 및 지금 동기화]를 눌러 주세요.";
+      renderSyncPanel();
+      return;
+    }
+    var localCount = reviewedCountOf(state.progress);
+    sync.statusText = "Gist 기록을 확인하는 중...";
+    renderSyncPanel();
+
+    // 올리기 전에 Gist 기록을 확인한다. 이 기기에 없는 항목이 있으면 한 번 더 막는다.
+    var remote = null;
+    try{
+      remote = await fetchGistPayload();
+    }catch(error){
+      setSyncBadge("error", error.message);
+      sync.statusText = "⚠️ Gist 기록을 확인하지 못해 올리지 않았습니다. " + escapeHtml(error.message);
+      renderSyncPanel();
+      return;
+    }
+    if(remote){
+      var remoteCount = reviewedCountOf(remote.progress);
+      var localEntries = reviewedEntriesOf(state.progress);
+      var remoteEntries = reviewedEntriesOf(remote.progress);
+      var lost = 0;
+      for(var k in remoteEntries){ if(localEntries[k] !== remoteEntries[k]) lost++; }
+      if(remoteCount > localCount || lost > 0){
+        var message = "Gist에 이 기기와 다른 기록이 " + lost + "개 있습니다. (이 기기 " +
+          localCount.toLocaleString() + "개 vs Gist " + remoteCount.toLocaleString() + "개, " +
+          formatSyncTime(payloadTimestamp(remote)) + ")\n" +
+          "올리면 이 기기에 없는 Gist 항목은 덮어씁니다. 정말 이 기기의 기록으로 덮어쓸까요?";
+        if(!confirm(message)){
+          sync.pendingChoice = true;
+          setSyncBadge("check");
+          sync.statusText = "올리기를 취소했습니다. 이 기기 기록 " + localCount.toLocaleString() +
+            "개는 그대로입니다. [⬇️ 지금 내려받기]로 Gist 기록을 가져올 수 있습니다.";
+          renderSyncPanel();
+          return;
+        }
+      }
+    }
+
+    sync.pendingChoice = false;
+    sync.statusText = "올리는 중...";
+    renderSyncPanel();
+    await pushToGist({});
+  }
+
+  async function manualPull(){
+    if(!sync.token || !sync.gistId){
+      sync.statusText = "먼저 토큰을 넣고 [연결 및 지금 동기화]를 눌러 주세요.";
+      renderSyncPanel();
+      return;
+    }
+    sync.statusText = "Gist에서 불러오는 중...";
+    renderSyncPanel();
+    try{
+      var remote = await fetchGistPayload();
+      if(!remote){
+        sync.statusText = "Gist에 동기화 파일이 없습니다. [⬆️ 지금 올리기]로 먼저 올려 주세요.";
+        renderSyncPanel();
+        return;
+      }
+      var remoteCount = reviewedCountOf(remote.progress);
+      var localCount = reviewedCountOf(state.progress);
+      var message = "Gist의 학습 기록(" + remoteCount.toLocaleString() + "개, " +
+        formatSyncTime(payloadTimestamp(remote)) + ")으로 이 기기의 기록(" +
+        localCount.toLocaleString() + "개)을 바꿀까요?";
+      if(!confirm(message)){
+        sync.statusText = "내려받기를 취소했습니다.";
+        renderSyncPanel();
+        return;
+      }
+      var pulled = applyRemotePayload(remote);
+      sync.pendingChoice = false;
+      sync.statusText = "Gist의 기록 " + pulled.toLocaleString() + "개를 불러왔습니다.";
+      renderSyncPanel();
+    }catch(error){
+      setSyncBadge("error", error.message);
+      sync.statusText = "⚠️ " + escapeHtml(error.message);
+      renderSyncPanel();
+    }
+  }
+
+  function disconnectSync(){
+    if(!sync.token && !sync.gistId){
+      sync.statusText = "이미 연결되어 있지 않습니다.";
+      renderSyncPanel();
+      return;
+    }
+    var message = "이 브라우저에서 클라우드 동기화 연결을 해제할까요?\n\n" +
+      "저장된 토큰과 Gist ID가 이 기기에서 지워집니다. Gist에 저장된 학습 기록은 그대로 남습니다.";
+    if(!confirm(message)) return;
+    sync.token = "";
+    sync.gistId = "";
+    sync.localUpdatedAt = null;
+    sync.lastSyncedAt = null;
+    sync.pendingChoice = false;
+    if(sync.timer){ clearTimeout(sync.timer); sync.timer = null; }
+    try{
+      localStorage.removeItem(LS_SYNC_CONFIG);
+      localStorage.removeItem(LS_SYNC_META);
+    }catch(e){}
+    setSyncBadge("unlinked");
+    sync.statusText = "연결을 해제했습니다.";
+    renderSyncPanel();
+    updateSharedTokenUI();
+  }
+
+  // 다른 기기에서 바뀐 기록이 있으면, 이 페이지로 돌아왔을 때 조용힐 최신으로 맞춘다.
+  async function refreshFromRemote(){
+    if(!sync.token || !sync.gistId) return;
+    if(sync.pendingChoice || sync.running || sync.timer || sync.suppress) return;
+    var now = Date.now();
+    if(now - sync.focusAt < SYNC_FOCUS_THROTTLE_MS) return;
+    sync.focusAt = now;
+    try{
+      var remote = await fetchGistPayload();
+      if(!remote) return;
+      var remoteTime = payloadTimestamp(remote);
+      if(!remoteTime) return;
+      if(!sync.localUpdatedAt || remoteTime > sync.localUpdatedAt){
+        // Gist 가 이 기기 기록을 모두 닮고 있을 때만 조용힐 내려받는다.
+        var localCount = reviewedCountOf(state.progress);
+        if(localCount > 0 && !progressCovers(remote.progress, state.progress)){
+          sync.pendingChoice = true;
+          setSyncBadge("check");
+          sync.statusText = pendingCheckMessage(remote);
+          renderSyncPanel();
+          return;
+        }
+        applyRemotePayload(remote);
+        sync.pendingChoice = false;
+        renderSyncPanel();
+      }
+    }catch(e){}
+  }
+
+  async function startCloudSync(){
+    loadSyncSettings();
+    renderSyncPanel();
+    updateSharedTokenUI();
+    if(!sync.token){
+      setSyncBadge("unlinked");
+      return;
+    }
+    setSyncBadge("saving");
+    try{
+      if(!sync.gistId){
+        await connectAndSync(false);
+        return;
+      }
+      var remote = null;
+      try{
+        remote = await fetchGistPayload();
+      }catch(error){
+        if(!/\(404\)/.test(error.message)) throw error;
+        sync.gistId = "";
+        saveSyncSettings();
+      }
+      if(!remote){
+        await connectAndSync(false);
+        return;
+      }
+      var action = decideSyncAction(remote);
+      if(action === "pull"){
+        var pulled = applyRemotePayload(remote);
+        sync.pendingChoice = false;
+        sync.statusText = "Gist의 최신 기록 " + pulled.toLocaleString() + "개를 불러왔습니다.";
+      }else if(action === "push"){
+        sync.pendingChoice = false;
+        await pushToGist({ silent: true });
+      }else if(action === "check"){
+        sync.pendingChoice = true;
+        setSyncBadge("check");
+        sync.statusText = pendingCheckMessage(remote);
+      }else{
+        sync.pendingChoice = false;
+        sync.lastSyncedAt = syncNowIso();
+        saveSyncMeta();
+        setSyncBadge("synced");
+        sync.statusText = "이미 같은 상태입니다.";
+      }
+      renderSyncPanel();
+    }catch(error){
+      setSyncBadge("error", error.message);
+      sync.statusText = "⚠️ " + escapeHtml(error.message);
+      renderSyncPanel();
+    }
+  }
+
+  function bindSyncUI(){
+    $("sync-badge").addEventListener("click", openSyncModal);
+    $("sync-close").addEventListener("click", closeSyncModal);
+    $("sync-close-2").addEventListener("click", closeSyncModal);
+    $("sync-modal").addEventListener("click", function(e){
+      if(e.target === e.currentTarget) closeSyncModal();
+    });
+    $("sync-token-toggle").addEventListener("click", function(){
+      var input = $("sync-token"), toggle = $("sync-token-toggle");
+      var show = input.type === "password";
+      input.type = show ? "text" : "password";
+      toggle.textContent = show ? "🙈" : "👁";
+      toggle.setAttribute("aria-label", show ? "토큰 숨기기" : "토큰 표시");
+    });
+    $("sync-shared-load").addEventListener("click", function(){
+      var shared = findSharedToken();
+      if(!shared) return;
+      var input = $("sync-token");
+      input.value = shared;
+      input.focus();
+      toast("토익 단어장에 저장된 토큰을 채웠어요. Gist는 새로 만들어집니다.");
+    });
+    $("sync-connect").addEventListener("click", function(){ connectAndSync(true); });
+    $("sync-push").addEventListener("click", manualPush);
+    $("sync-pull").addEventListener("click", manualPull);
+    $("sync-disconnect").addEventListener("click", disconnectSync);
+    document.addEventListener("visibilitychange", function(){
+      if(document.visibilityState === "visible") refreshFromRemote();
+    });
+    window.addEventListener("focus", refreshFromRemote);
   }
 
   /* ---------- boot ---------- */
@@ -944,10 +1806,12 @@
         state.byId = {};
         state.words.forEach(function(w){ state.byId[w.id] = w; });
         bind();
+        bindSyncUI();
         renderChips();
         buildQueue(true);
         renderList();
         syncSettingsUI();
+        startCloudSync();
       })
       .catch(function(err){
         $("hanziFront").textContent = "…";
