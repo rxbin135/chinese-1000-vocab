@@ -15998,5 +15998,4757 @@
    "pinyin": "zhè ge hěn hǎo, bú guò yǒu diǎn guì.",
    "ko": "이거 좋은데 조금 비싸요."
   }
+ },
+ {
+  "id": 1001,
+  "simplified": "抱歉",
+  "traditional": "抱歉",
+  "pinyin": "bào qiàn",
+  "numeric": "bao4 qian4",
+  "level": 4,
+  "pos": "v",
+  "korean": "미안하다, 죄송하다",
+  "theme": "인사",
+  "example": {
+   "zh": "抱歉，我今天不能去。",
+   "pinyin": "bào qiàn wǒ jīn tiān bù néng qù",
+   "ko": "미안해요, 저는 오늘 못 가요."
+  }
+ },
+ {
+  "id": 1002,
+  "simplified": "客气",
+  "traditional": "客氣",
+  "pinyin": "kè qi",
+  "numeric": "ke4 qi5",
+  "level": 4,
+  "pos": "a",
+  "korean": "사양하다, 겸손하다",
+  "theme": "인사",
+  "example": {
+   "zh": "您太客气了。",
+   "pinyin": "nín tài kè qi le",
+   "ko": "너무 그러지 마세요."
+  }
+ },
+ {
+  "id": 1003,
+  "simplified": "感谢",
+  "traditional": "感謝",
+  "pinyin": "gǎn xiè",
+  "numeric": "gan3 xie4",
+  "level": 4,
+  "pos": "v",
+  "korean": "감사하다",
+  "theme": "인사",
+  "example": {
+   "zh": "非常感谢你的帮助。",
+   "pinyin": "fēi cháng gǎn xiè nǐ de bāng zhù",
+   "ko": "도와주셔서 정말 감사합니다."
+  }
+ },
+ {
+  "id": 1004,
+  "simplified": "祝",
+  "traditional": "祝",
+  "pinyin": "zhù",
+  "numeric": "zhu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "빌다, 축원하다",
+  "theme": "인사",
+  "example": {
+   "zh": "祝你生日快乐！",
+   "pinyin": "zhù nǐ shēng rì kuài lè",
+   "ko": "생일 축하해요!"
+  }
+ },
+ {
+  "id": 1005,
+  "simplified": "祝贺",
+  "traditional": "祝賀",
+  "pinyin": "zhù hè",
+  "numeric": "zhu4 he4",
+  "level": 4,
+  "pos": "v",
+  "korean": "축하하다",
+  "theme": "인사",
+  "example": {
+   "zh": "祝贺你找到新工作！",
+   "pinyin": "zhù hè nǐ zhǎo dào xīn gōng zuò",
+   "ko": "새 직장을 구한 걸 축하해요!"
+  }
+ },
+ {
+  "id": 1006,
+  "simplified": "打招呼",
+  "traditional": "打招呼",
+  "pinyin": "dǎ zhāo hu",
+  "numeric": "da3 zhao1 hu5",
+  "level": 4,
+  "pos": "v",
+  "korean": "인사하다",
+  "theme": "인사",
+  "example": {
+   "zh": "他每天跟我打招呼。",
+   "pinyin": "tā měi tiān gēn wǒ dǎ zhāo hu",
+   "ko": "그는 매일 저에게 인사해요."
+  }
+ },
+ {
+  "id": 1007,
+  "simplified": "道歉",
+  "traditional": "道歉",
+  "pinyin": "dào qiàn",
+  "numeric": "dao4 qian4",
+  "level": 4,
+  "pos": "v",
+  "korean": "사과하다",
+  "theme": "인사",
+  "example": {
+   "zh": "我应该向你道歉。",
+   "pinyin": "wǒ yīng gāi xiàng nǐ dào qiàn",
+   "ko": "제가 당신에게 사과해야 해요."
+  }
+ },
+ {
+  "id": 1008,
+  "simplified": "礼貌",
+  "traditional": "禮貌",
+  "pinyin": "lǐ mào",
+  "numeric": "li3 mao4",
+  "level": 4,
+  "pos": "n",
+  "korean": "예의, 예절",
+  "theme": "인사",
+  "example": {
+   "zh": "他很有礼貌。",
+   "pinyin": "tā hěn yǒu lǐ mào",
+   "ko": "그는 예의가 발라요."
+  }
+ },
+ {
+  "id": 1009,
+  "simplified": "各位",
+  "traditional": "各位",
+  "pinyin": "gè wèi",
+  "numeric": "ge4 wei4",
+  "level": 4,
+  "pos": "r",
+  "korean": "여러분, 각위",
+  "theme": "인사",
+  "example": {
+   "zh": "各位请坐。",
+   "pinyin": "gè wèi qǐng zuò",
+   "ko": "여러분 앉으세요."
+  }
+ },
+ {
+  "id": 1010,
+  "simplified": "约会",
+  "traditional": "約會",
+  "pinyin": "yuē huì",
+  "numeric": "yue1 hui4",
+  "level": 4,
+  "pos": "n",
+  "korean": "약속, 데이트",
+  "theme": "사람",
+  "example": {
+   "zh": "我今晚有个约会。",
+   "pinyin": "wǒ jīn wǎn yǒu gè yuē huì",
+   "ko": "저는 오늘 밤 약속이 있어요."
+  }
+ },
+ {
+  "id": 1011,
+  "simplified": "聚会",
+  "traditional": "聚會",
+  "pinyin": "jù huì",
+  "numeric": "ju4 hui4",
+  "level": 4,
+  "pos": "n",
+  "korean": "모임, 파티",
+  "theme": "사람",
+  "example": {
+   "zh": "周末我们一起聚会吧。",
+   "pinyin": "zhōu mò wǒ men yì qǐ jù huì ba",
+   "ko": "주말에 우리 같이 모여요."
+  }
+ },
+ {
+  "id": 1012,
+  "simplified": "商量",
+  "traditional": "商量",
+  "pinyin": "shāng liang",
+  "numeric": "shang1 liang5",
+  "level": 4,
+  "pos": "v",
+  "korean": "상의하다, 의논하다",
+  "theme": "사람",
+  "example": {
+   "zh": "我想跟你商量一件事。",
+   "pinyin": "wǒ xiǎng gēn nǐ shāng liang yí jiàn shì",
+   "ko": "당신과 한 가지 상의하고 싶어요."
+  }
+ },
+ {
+  "id": 1013,
+  "simplified": "尊重",
+  "traditional": "尊重",
+  "pinyin": "zūn zhòng",
+  "numeric": "zun1 zhong4",
+  "level": 4,
+  "pos": "v",
+  "korean": "존중하다",
+  "theme": "사람",
+  "example": {
+   "zh": "我们要尊重别人的想法。",
+   "pinyin": "wǒ men yào zūn zhòng bié rén de xiǎng fǎ",
+   "ko": "우리는 다른 사람의 생각을 존중해야 해요."
+  }
+ },
+ {
+  "id": 1014,
+  "simplified": "友好",
+  "traditional": "友好",
+  "pinyin": "yǒu hǎo",
+  "numeric": "you3 hao3",
+  "level": 4,
+  "pos": "a",
+  "korean": "우호적이다, 다정하다",
+  "theme": "사람",
+  "example": {
+   "zh": "他们对我们很友好。",
+   "pinyin": "tā men duì wǒ men hěn yǒu hǎo",
+   "ko": "그들은 우리에게 아주 다정해요."
+  }
+ },
+ {
+  "id": 1015,
+  "simplified": "原谅",
+  "traditional": "原諒",
+  "pinyin": "yuán liàng",
+  "numeric": "yuan2 liang4",
+  "level": 4,
+  "pos": "v",
+  "korean": "용서하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "请原谅我迟到了。",
+   "pinyin": "qǐng yuán liàng wǒ chí dào le",
+   "ko": "늦어서 죄송하니 용서해 주세요."
+  }
+ },
+ {
+  "id": 1016,
+  "simplified": "误会",
+  "traditional": "誤會",
+  "pinyin": "wù huì",
+  "numeric": "wu4 hui4",
+  "level": 4,
+  "pos": "n",
+  "korean": "오해",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "这是误会，我不是那个意思。",
+   "pinyin": "zhè shì wù huì wǒ bú shì nà ge yì si",
+   "ko": "오해야, 저는 그런 뜻이 아니에요."
+  }
+ },
+ {
+  "id": 1017,
+  "simplified": "父母",
+  "traditional": "父母",
+  "pinyin": "fù mǔ",
+  "numeric": "fu4 mu3",
+  "level": 4,
+  "pos": "n",
+  "korean": "부모님",
+  "theme": "사람",
+  "example": {
+   "zh": "我的父母住在首尔。",
+   "pinyin": "wǒ de fù mǔ zhù zài shǒu ěr",
+   "ko": "부모님은 서울에 사세요."
+  }
+ },
+ {
+  "id": 1018,
+  "simplified": "亲戚",
+  "traditional": "親戚",
+  "pinyin": "qīn qi",
+  "numeric": "qin1 qi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "친척",
+  "theme": "사람",
+  "example": {
+   "zh": "过年的时候亲戚都来我家。",
+   "pinyin": "guò nián de shí hou qīn qi dōu lái wǒ jiā",
+   "ko": "설날에는 친척들이 다 우리 집에 와요."
+  }
+ },
+ {
+  "id": 1019,
+  "simplified": "儿童",
+  "traditional": "兒童",
+  "pinyin": "ér tóng",
+  "numeric": "er2 tong2",
+  "level": 4,
+  "pos": "n",
+  "korean": "어린이, 아동",
+  "theme": "사람",
+  "example": {
+   "zh": "儿童可以免费入场。",
+   "pinyin": "ér tóng kě yǐ miǎn fèi rù chǎng",
+   "ko": "어린이는 무료로 입장할 수 있어요."
+  }
+ },
+ {
+  "id": 1020,
+  "simplified": "师傅",
+  "traditional": "師傅",
+  "pinyin": "shī fu",
+  "numeric": "shi1 fu5",
+  "level": 4,
+  "pos": "n",
+  "korean": "기사님, 기술자 선생님",
+  "theme": "사람",
+  "example": {
+   "zh": "师傅，请去机场。",
+   "pinyin": "shī fu qǐng qù jī chǎng",
+   "ko": "기사님, 공항으로 가 주세요."
+  }
+ },
+ {
+  "id": 1021,
+  "simplified": "警察",
+  "traditional": "警察",
+  "pinyin": "jǐng chá",
+  "numeric": "jing3 cha2",
+  "level": 4,
+  "pos": "n",
+  "korean": "경찰",
+  "theme": "사람",
+  "example": {
+   "zh": "前面有警察，慢一点。",
+   "pinyin": "qián miàn yǒu jǐng chá màn yì diǎn",
+   "ko": "앞에 경찰이 있으니 조금 천천히 가세요."
+  }
+ },
+ {
+  "id": 1022,
+  "simplified": "房东",
+  "traditional": "房東",
+  "pinyin": "fáng dōng",
+  "numeric": "fang2 dong1",
+  "level": 4,
+  "pos": "n",
+  "korean": "집주인",
+  "theme": "사람",
+  "example": {
+   "zh": "房东说这个月要收房租。",
+   "pinyin": "fáng dōng shuō zhè ge yuè yào shōu fáng zū",
+   "ko": "집주인이 이번 달에 집세를 받는다고 했어요."
+  }
+ },
+ {
+  "id": 1023,
+  "simplified": "顾客",
+  "traditional": "顧客",
+  "pinyin": "gù kè",
+  "numeric": "gu4 ke4",
+  "level": 4,
+  "pos": "n",
+  "korean": "손님, 고객",
+  "theme": "사람",
+  "example": {
+   "zh": "这家店的顾客很多。",
+   "pinyin": "zhè jiā diàn de gù kè hěn duō",
+   "ko": "이 가게는 손님이 많아요."
+  }
+ },
+ {
+  "id": 1024,
+  "simplified": "会员",
+  "traditional": "會員",
+  "pinyin": "huì yuán",
+  "numeric": "hui4 yuan2",
+  "level": 4,
+  "pos": "n",
+  "korean": "회원",
+  "theme": "사람",
+  "example": {
+   "zh": "会员可以打八折。",
+   "pinyin": "huì yuán kě yǐ dǎ bā zhé",
+   "ko": "회원은 20퍼센트 할인돼요."
+  }
+ },
+ {
+  "id": 1025,
+  "simplified": "导游",
+  "traditional": "導遊",
+  "pinyin": "dǎo yóu",
+  "numeric": "dao3 you2",
+  "level": 4,
+  "pos": "n",
+  "korean": "가이드, 관광 안내원",
+  "theme": "사람",
+  "example": {
+   "zh": "导游带我们去了古城。",
+   "pinyin": "dǎo yóu dài wǒ men qù le gǔ chéng",
+   "ko": "가이드가 우리를 옛 도시로 데려갔어요."
+  }
+ },
+ {
+  "id": 1026,
+  "simplified": "鼻子",
+  "traditional": "鼻子",
+  "pinyin": "bí zi",
+  "numeric": "bi2 zi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "코",
+  "theme": "건강",
+  "example": {
+   "zh": "我的鼻子有点堵。",
+   "pinyin": "wǒ de bí zi yǒu diǎn dǔ",
+   "ko": "코가 좀 막혔어요."
+  }
+ },
+ {
+  "id": 1027,
+  "simplified": "胳膊",
+  "traditional": "胳膊",
+  "pinyin": "gē bo",
+  "numeric": "ge1 bo5",
+  "level": 4,
+  "pos": "n",
+  "korean": "팔",
+  "theme": "건강",
+  "example": {
+   "zh": "我的胳膊有点疼。",
+   "pinyin": "wǒ de gē bo yǒu diǎn téng",
+   "ko": "팔이 좀 아파요."
+  }
+ },
+ {
+  "id": 1028,
+  "simplified": "皮肤",
+  "traditional": "皮膚",
+  "pinyin": "pí fū",
+  "numeric": "pi2 fu1",
+  "level": 4,
+  "pos": "n",
+  "korean": "피부",
+  "theme": "건강",
+  "example": {
+   "zh": "这里冬天皮肤很干。",
+   "pinyin": "zhè lǐ dōng tiān pí fū hěn gàn",
+   "ko": "여기는 겨울에 피부가 아주 건조해요."
+  }
+ },
+ {
+  "id": 1029,
+  "simplified": "肚子",
+  "traditional": "肚子",
+  "pinyin": "dù zi",
+  "numeric": "du4 zi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "배",
+  "theme": "건강",
+  "example": {
+   "zh": "我肚子不舒服。",
+   "pinyin": "wǒ dù zi bù shū fu",
+   "ko": "배가 좀 불편해요."
+  }
+ },
+ {
+  "id": 1030,
+  "simplified": "体温",
+  "traditional": "體溫",
+  "pinyin": "tǐ wēn",
+  "numeric": "ti3 wen1",
+  "level": 4,
+  "pos": "n",
+  "korean": "체온",
+  "theme": "건강",
+  "example": {
+   "zh": "请先量一下体温。",
+   "pinyin": "qǐng xiān liàng yí xià tǐ wēn",
+   "ko": "먼저 체온을 재 주세요."
+  }
+ },
+ {
+  "id": 1031,
+  "simplified": "体检",
+  "traditional": "體檢",
+  "pinyin": "tǐ jiǎn",
+  "numeric": "ti3 jian3",
+  "level": 4,
+  "pos": "n",
+  "korean": "건강검진",
+  "theme": "건강",
+  "example": {
+   "zh": "明天我要去医院做体检。",
+   "pinyin": "míng tiān wǒ yào qù yī yuàn zuò tǐ jiǎn",
+   "ko": "내일 병원에 가서 건강검진을 받아요."
+  }
+ },
+ {
+  "id": 1032,
+  "simplified": "咳嗽",
+  "traditional": "咳嗽",
+  "pinyin": "ké sou",
+  "numeric": "ke2 sou5",
+  "level": 4,
+  "pos": "v",
+  "korean": "기침하다, 기침",
+  "theme": "건강",
+  "example": {
+   "zh": "他咳嗽了三天。",
+   "pinyin": "tā ké sou le sān tiān",
+   "ko": "그는 사흘 동안 기침했어요."
+  }
+ },
+ {
+  "id": 1033,
+  "simplified": "头痛",
+  "traditional": "頭痛",
+  "pinyin": "tóu tòng",
+  "numeric": "tou2 tong4",
+  "level": 4,
+  "pos": "v",
+  "korean": "머리가 아프다",
+  "theme": "건강",
+  "example": {
+   "zh": "我今天有点头痛。",
+   "pinyin": "wǒ jīn tiān yǒu diǎn tóu tòng",
+   "ko": "저는 오늘 머리가 좀 아파요."
+  }
+ },
+ {
+  "id": 1034,
+  "simplified": "受伤",
+  "traditional": "受傷",
+  "pinyin": "shòu shāng",
+  "numeric": "shou4 shang1",
+  "level": 4,
+  "pos": "v",
+  "korean": "다치다, 부상하다",
+  "theme": "건강",
+  "example": {
+   "zh": "他在路上受伤了。",
+   "pinyin": "tā zài lù shàng shòu shāng le",
+   "ko": "그는 길에서 다쳤어요."
+  }
+ },
+ {
+  "id": 1035,
+  "simplified": "饼干",
+  "traditional": "餅乾",
+  "pinyin": "bǐng gān",
+  "numeric": "bing3 gan1",
+  "level": 4,
+  "pos": "n",
+  "korean": "과자, 비스킷",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我买了一些饼干。",
+   "pinyin": "wǒ mǎi le yì xiē bǐng gān",
+   "ko": "과자를 좀 샀어요."
+  }
+ },
+ {
+  "id": 1036,
+  "simplified": "茶叶",
+  "traditional": "茶葉",
+  "pinyin": "chá yè",
+  "numeric": "cha2 ye4",
+  "level": 4,
+  "pos": "n",
+  "korean": "찻잎, 차",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这是中国的茶叶。",
+   "pinyin": "zhè shì zhōng guó de chá yè",
+   "ko": "이건 중국의 찻잎이에요."
+  }
+ },
+ {
+  "id": 1037,
+  "simplified": "果汁",
+  "traditional": "果汁",
+  "pinyin": "guǒ zhī",
+  "numeric": "guo3 zhi1",
+  "level": 4,
+  "pos": "n",
+  "korean": "과일 주스",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我想要一杯苹果果汁。",
+   "pinyin": "wǒ xiǎng yào yì bēi píng guǒ guǒ zhī",
+   "ko": "사과 주스 한 잔 주세요."
+  }
+ },
+ {
+  "id": 1038,
+  "simplified": "酸奶",
+  "traditional": "酸奶",
+  "pinyin": "suān nǎi",
+  "numeric": "suan1 nai3",
+  "level": 4,
+  "pos": "n",
+  "korean": "요거트",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我喜欢喝酸奶。",
+   "pinyin": "wǒ xǐ huan hē suān nǎi",
+   "ko": "저는 요거트 마시는 걸 좋아해요."
+  }
+ },
+ {
+  "id": 1039,
+  "simplified": "巧克力",
+  "traditional": "巧克力",
+  "pinyin": "qiǎo kè lì",
+  "numeric": "qiao3 ke4 li4",
+  "level": 4,
+  "pos": "n",
+  "korean": "초콜릿",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "她送了我一盒巧克力。",
+   "pinyin": "tā sòng le wǒ yì hé qiǎo kè lì",
+   "ko": "그녀가 저에게 초콜릿 한 상자를 줬어요."
+  }
+ },
+ {
+  "id": 1040,
+  "simplified": "西红柿",
+  "traditional": "西紅柿",
+  "pinyin": "xī hóng shì",
+  "numeric": "xi1 hong2 shi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "토마토",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "西红柿一斤多少钱？",
+   "pinyin": "xī hóng shì yì jīn duō shao qián",
+   "ko": "토마토 한 근에 얼마예요?"
+  }
+ },
+ {
+  "id": 1041,
+  "simplified": "零食",
+  "traditional": "零食",
+  "pinyin": "líng shí",
+  "numeric": "ling2 shi2",
+  "level": 4,
+  "pos": "n",
+  "korean": "간식, 군것질거리",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "别吃太多零食。",
+   "pinyin": "bié chī tài duō líng shí",
+   "ko": "간식을 너무 많이 먹지 마."
+  }
+ },
+ {
+  "id": 1042,
+  "simplified": "小吃",
+  "traditional": "小吃",
+  "pinyin": "xiǎo chī",
+  "numeric": "xiao3 chi1",
+  "level": 4,
+  "pos": "n",
+  "korean": "길거리 음식, 간단한 요기",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这条街有很多小吃。",
+   "pinyin": "zhè tiáo jiē yǒu hěn duō xiǎo chī",
+   "ko": "이 거리에는 길거리 음식이 많아요."
+  }
+ },
+ {
+  "id": 1043,
+  "simplified": "快餐",
+  "traditional": "快餐",
+  "pinyin": "kuài cān",
+  "numeric": "kuai4 can1",
+  "level": 4,
+  "pos": "n",
+  "korean": "패스트푸드",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "中午我们吃快餐吧。",
+   "pinyin": "zhōng wǔ wǒ men chī kuài cān ba",
+   "ko": "점심은 패스트푸드 먹어요."
+  }
+ },
+ {
+  "id": 1044,
+  "simplified": "早餐",
+  "traditional": "早餐",
+  "pinyin": "zǎo cān",
+  "numeric": "zao3 can1",
+  "level": 4,
+  "pos": "n",
+  "korean": "아침 식사",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "早餐七点开始。",
+   "pinyin": "zǎo cān qī diǎn kāi shǐ",
+   "ko": "아침 식사는 7시에 시작해요."
+  }
+ },
+ {
+  "id": 1045,
+  "simplified": "午餐",
+  "traditional": "午餐",
+  "pinyin": "wǔ cān",
+  "numeric": "wu3 can1",
+  "level": 4,
+  "pos": "n",
+  "korean": "점심 식사",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "午餐你想吃什么？",
+   "pinyin": "wǔ cān nǐ xiǎng chī shén me",
+   "ko": "점심에 뭐 먹고 싶어요?"
+  }
+ },
+ {
+  "id": 1046,
+  "simplified": "晚餐",
+  "traditional": "晚餐",
+  "pinyin": "wǎn cān",
+  "numeric": "wan3 can1",
+  "level": 4,
+  "pos": "n",
+  "korean": "저녁 식사",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "晚餐我请你。",
+   "pinyin": "wǎn cān wǒ qǐng nǐ",
+   "ko": "저녁은 제가 살게요."
+  }
+ },
+ {
+  "id": 1047,
+  "simplified": "中餐",
+  "traditional": "中餐",
+  "pinyin": "zhōng cān",
+  "numeric": "zhong1 can1",
+  "level": 4,
+  "pos": "n",
+  "korean": "중국 요리",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我很喜欢吃中餐。",
+   "pinyin": "wǒ hěn xǐ huan chī zhōng cān",
+   "ko": "저는 중국 요리를 아주 좋아해요."
+  }
+ },
+ {
+  "id": 1048,
+  "simplified": "餐厅",
+  "traditional": "餐廳",
+  "pinyin": "cān tīng",
+  "numeric": "can1 ting1",
+  "level": 4,
+  "pos": "n",
+  "korean": "식당",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这家餐厅的菜很便宜。",
+   "pinyin": "zhè jiā cān tīng de cài hěn pián yi",
+   "ko": "이 식당은 음식이 아주 싸요."
+  }
+ },
+ {
+  "id": 1049,
+  "simplified": "食堂",
+  "traditional": "食堂",
+  "pinyin": "shí táng",
+  "numeric": "shi2 tang2",
+  "level": 4,
+  "pos": "n",
+  "korean": "(학교·회사) 식당",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我们在学校食堂吃饭。",
+   "pinyin": "wǒ men zài xué xiào shí táng chī fàn",
+   "ko": "우리는 학교 식당에서 밥을 먹어요."
+  }
+ },
+ {
+  "id": 1050,
+  "simplified": "食物",
+  "traditional": "食物",
+  "pinyin": "shí wù",
+  "numeric": "shi2 wu4",
+  "level": 4,
+  "pos": "n",
+  "korean": "음식물, 먹을 것",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这里的食物很新鲜。",
+   "pinyin": "zhè lǐ de shí wù hěn xīn xiān",
+   "ko": "여기 음식은 아주 신선해요."
+  }
+ },
+ {
+  "id": 1051,
+  "simplified": "味道",
+  "traditional": "味道",
+  "pinyin": "wèi dao",
+  "numeric": "wei4 dao5",
+  "level": 4,
+  "pos": "n",
+  "korean": "맛, 냄새",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这个菜的味道很好。",
+   "pinyin": "zhè ge cài de wèi dao hěn hǎo",
+   "ko": "이 음식은 맛이 좋아요."
+  }
+ },
+ {
+  "id": 1052,
+  "simplified": "汤",
+  "traditional": "湯",
+  "pinyin": "tāng",
+  "numeric": "tang1",
+  "level": 4,
+  "pos": "n",
+  "korean": "국, 수프",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我想喝一碗汤。",
+   "pinyin": "wǒ xiǎng hē yì wǎn tāng",
+   "ko": "국 한 그릇 마시고 싶어요."
+  }
+ },
+ {
+  "id": 1053,
+  "simplified": "辣",
+  "traditional": "辢",
+  "pinyin": "là",
+  "numeric": "la4",
+  "level": 4,
+  "pos": "a",
+  "korean": "맵다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "四川菜很辣。",
+   "pinyin": "sì chuān cài hěn là",
+   "ko": "쓰촨 요리는 아주 매워요."
+  }
+ },
+ {
+  "id": 1054,
+  "simplified": "烤",
+  "traditional": "烤",
+  "pinyin": "kǎo",
+  "numeric": "kao3",
+  "level": 4,
+  "pos": "v",
+  "korean": "굽다, 볶다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我们在外面烤肉。",
+   "pinyin": "wǒ men zài wài miàn kǎo ròu",
+   "ko": "우리는 밖에서 고기를 구워요."
+  }
+ },
+ {
+  "id": 1055,
+  "simplified": "结账",
+  "traditional": "結賬",
+  "pinyin": "jié zhàng",
+  "numeric": "jie2 zhang4",
+  "level": 4,
+  "pos": "v",
+  "korean": "계산하다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "服务员，我们要结账。",
+   "pinyin": "fú wù yuán wǒ men yào jié zhàng",
+   "ko": "종업원, 계산해 주세요."
+  }
+ },
+ {
+  "id": 1056,
+  "simplified": "付",
+  "traditional": "付",
+  "pinyin": "fù",
+  "numeric": "fu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "지불하다, 내다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "我来付钱。",
+   "pinyin": "wǒ lái fù qián",
+   "ko": "제가 낼게요."
+  }
+ },
+ {
+  "id": 1057,
+  "simplified": "支付",
+  "traditional": "支付",
+  "pinyin": "zhī fù",
+  "numeric": "zhi1 fu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "결제하다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "可以用手机支付吗？",
+   "pinyin": "kě yǐ yòng shǒu jī zhī fù ma",
+   "ko": "휴대폰으로 결제할 수 있어요?"
+  }
+ },
+ {
+  "id": 1058,
+  "simplified": "现金",
+  "traditional": "現金",
+  "pinyin": "xiàn jīn",
+  "numeric": "xian4 jin1",
+  "level": 4,
+  "pos": "n",
+  "korean": "현금",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这里可以付现金吗？",
+   "pinyin": "zhè lǐ kě yǐ fù xiàn jīn ma",
+   "ko": "여기 현금으로 낼 수 있어요?"
+  }
+ },
+ {
+  "id": 1059,
+  "simplified": "零钱",
+  "traditional": "零錢",
+  "pinyin": "líng qián",
+  "numeric": "ling2 qian2",
+  "level": 4,
+  "pos": "n",
+  "korean": "잔돈",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "请给我一点零钱。",
+   "pinyin": "qǐng gěi wǒ yì diǎn líng qián",
+   "ko": "잔돈 좀 주세요."
+  }
+ },
+ {
+  "id": 1060,
+  "simplified": "免费",
+  "traditional": "免費",
+  "pinyin": "miǎn fèi",
+  "numeric": "mian3 fei4",
+  "level": 4,
+  "pos": "a",
+  "korean": "무료",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这个水是免费的。",
+   "pinyin": "zhè ge shuǐ shì miǎn fèi de",
+   "ko": "이 물은 무료예요."
+  }
+ },
+ {
+  "id": 1061,
+  "simplified": "打折",
+  "traditional": "打折",
+  "pinyin": "dǎ zhé",
+  "numeric": "da3 zhe2",
+  "level": 4,
+  "pos": "v",
+  "korean": "할인하다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这件衣服在打折。",
+   "pinyin": "zhè jiàn yī fu zài dǎ zhé",
+   "ko": "이 옷은 할인 중이에요."
+  }
+ },
+ {
+  "id": 1062,
+  "simplified": "价钱",
+  "traditional": "價錢",
+  "pinyin": "jià qian",
+  "numeric": "jia4 qian5",
+  "level": 4,
+  "pos": "n",
+  "korean": "값, 가격",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "这个价钱可以接受。",
+   "pinyin": "zhè ge jià qian kě yǐ jiē shòu",
+   "ko": "이 가격은 받아들일 만해요."
+  }
+ },
+ {
+  "id": 1063,
+  "simplified": "购物",
+  "traditional": "購物",
+  "pinyin": "gòu wù",
+  "numeric": "gou4 wu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "쇼핑하다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "周末我喜欢去购物。",
+   "pinyin": "zhōu mò wǒ xǐ huan qù gòu wù",
+   "ko": "주말에 저는 쇼핑하러 가는 걸 좋아해요."
+  }
+ },
+ {
+  "id": 1064,
+  "simplified": "网购",
+  "traditional": "網購",
+  "pinyin": "wǎng gòu",
+  "numeric": "wang3 gou4",
+  "level": 4,
+  "pos": "v",
+  "korean": "온라인 쇼핑을 하다",
+  "theme": "음식·쇼핑",
+  "example": {
+   "zh": "现在很多人喜欢网购。",
+   "pinyin": "xiàn zài hěn duō rén xǐ huan wǎng gòu",
+   "ko": "요즘 많은 사람이 온라인 쇼핑을 좋아해요."
+  }
+ },
+ {
+  "id": 1065,
+  "simplified": "厨房",
+  "traditional": "廚房",
+  "pinyin": "chú fáng",
+  "numeric": "chu2 fang2",
+  "level": 4,
+  "pos": "n",
+  "korean": "부엌",
+  "theme": "생활",
+  "example": {
+   "zh": "妈妈在厨房做饭。",
+   "pinyin": "mā ma zài chú fáng zuò fàn",
+   "ko": "엄마가 부엌에서 밥을 해요."
+  }
+ },
+ {
+  "id": 1066,
+  "simplified": "客厅",
+  "traditional": "客廳",
+  "pinyin": "kè tīng",
+  "numeric": "ke4 ting1",
+  "level": 4,
+  "pos": "n",
+  "korean": "거실",
+  "theme": "생활",
+  "example": {
+   "zh": "客厅里有一台电视。",
+   "pinyin": "kè tīng lǐ yǒu yì tái diàn shì",
+   "ko": "거실에 텔레비전 한 대가 있어요."
+  }
+ },
+ {
+  "id": 1067,
+  "simplified": "厕所",
+  "traditional": "廁所",
+  "pinyin": "cè suǒ",
+  "numeric": "ce4 suo3",
+  "level": 4,
+  "pos": "n",
+  "korean": "화장실",
+  "theme": "생활",
+  "example": {
+   "zh": "请问厕所怎么走？",
+   "pinyin": "qǐng wèn cè suǒ zěn me zǒu",
+   "ko": "화장실이 어디예요?"
+  }
+ },
+ {
+  "id": 1068,
+  "simplified": "窗户",
+  "traditional": "窗戶",
+  "pinyin": "chuāng hu",
+  "numeric": "chuang1 hu5",
+  "level": 4,
+  "pos": "n",
+  "korean": "창문",
+  "theme": "생활",
+  "example": {
+   "zh": "请把窗户打开。",
+   "pinyin": "qǐng bǎ chuāng hu dǎ kāi",
+   "ko": "창문 좀 열어 주세요."
+  }
+ },
+ {
+  "id": 1069,
+  "simplified": "家具",
+  "traditional": "家具",
+  "pinyin": "jiā jù",
+  "numeric": "jia1 ju4",
+  "level": 4,
+  "pos": "n",
+  "korean": "가구",
+  "theme": "생활",
+  "example": {
+   "zh": "新家还没有家具。",
+   "pinyin": "xīn jiā hái méi yǒu jiā jù",
+   "ko": "새 집에는 아직 가구가 없어요."
+  }
+ },
+ {
+  "id": 1070,
+  "simplified": "垃圾",
+  "traditional": "垃圾",
+  "pinyin": "lā jī",
+  "numeric": "la1 ji1",
+  "level": 4,
+  "pos": "n",
+  "korean": "쓰레기",
+  "theme": "생활",
+  "example": {
+   "zh": "请把垃圾扔在这里。",
+   "pinyin": "qǐng bǎ lā jī rēng zài zhè lǐ",
+   "ko": "쓰레기를 여기에 버려 주세요."
+  }
+ },
+ {
+  "id": 1071,
+  "simplified": "收拾",
+  "traditional": "收拾",
+  "pinyin": "shōu shi",
+  "numeric": "shou1 shi5",
+  "level": 4,
+  "pos": "v",
+  "korean": "정리하다, 챙기다",
+  "theme": "생활",
+  "example": {
+   "zh": "我要收拾行李。",
+   "pinyin": "wǒ yào shōu shi xíng lǐ",
+   "ko": "짐을 정리해야 해요."
+  }
+ },
+ {
+  "id": 1072,
+  "simplified": "整理",
+  "traditional": "整理",
+  "pinyin": "zhěng lǐ",
+  "numeric": "zheng3 li3",
+  "level": 4,
+  "pos": "v",
+  "korean": "정리하다, 가지런히 하다",
+  "theme": "생활",
+  "example": {
+   "zh": "我先整理一下桌子。",
+   "pinyin": "wǒ xiān zhěng lǐ yí xià zhuō zi",
+   "ko": "먼저 책상을 정리할게요."
+  }
+ },
+ {
+  "id": 1073,
+  "simplified": "修理",
+  "traditional": "修理",
+  "pinyin": "xiū lǐ",
+  "numeric": "xiu1 li3",
+  "level": 4,
+  "pos": "v",
+  "korean": "수리하다, 고치다",
+  "theme": "생활",
+  "example": {
+   "zh": "我的手机需要修理。",
+   "pinyin": "wǒ de shǒu jī xū yào xiū lǐ",
+   "ko": "제 휴대폰은 수리가 필요해요."
+  }
+ },
+ {
+  "id": 1074,
+  "simplified": "复印",
+  "traditional": "複印",
+  "pinyin": "fù yìn",
+  "numeric": "fu4 yin4",
+  "level": 4,
+  "pos": "v",
+  "korean": "복사하다",
+  "theme": "생활",
+  "example": {
+   "zh": "请帮我复印这份文件。",
+   "pinyin": "qǐng bāng wǒ fù yìn zhè fèn wén jiàn",
+   "ko": "이 서류를 복사해 주세요."
+  }
+ },
+ {
+  "id": 1075,
+  "simplified": "打印",
+  "traditional": "打印",
+  "pinyin": "dǎ yìn",
+  "numeric": "da3 yin4",
+  "level": 4,
+  "pos": "v",
+  "korean": "인쇄하다",
+  "theme": "생활",
+  "example": {
+   "zh": "我要打印三张纸。",
+   "pinyin": "wǒ yào dǎ yìn sān zhāng zhǐ",
+   "ko": "종이 세 장을 인쇄해야 해요."
+  }
+ },
+ {
+  "id": 1076,
+  "simplified": "推",
+  "traditional": "推",
+  "pinyin": "tuī",
+  "numeric": "tui1",
+  "level": 4,
+  "pos": "v",
+  "korean": "밀다",
+  "theme": "생활",
+  "example": {
+   "zh": "请往里推。",
+   "pinyin": "qǐng wǎng lǐ tuī",
+   "ko": "안쪽으로 밀어 주세요."
+  }
+ },
+ {
+  "id": 1077,
+  "simplified": "扔",
+  "traditional": "扔",
+  "pinyin": "rēng",
+  "numeric": "reng1",
+  "level": 4,
+  "pos": "v",
+  "korean": "버리다, 던지다",
+  "theme": "생활",
+  "example": {
+   "zh": "别把垃圾扔在街上。",
+   "pinyin": "bié bǎ lā jī rēng zài jiē shàng",
+   "ko": "쓰레기를 길에 버리지 마세요."
+  }
+ },
+ {
+  "id": 1078,
+  "simplified": "戴",
+  "traditional": "戴",
+  "pinyin": "dài",
+  "numeric": "dai4",
+  "level": 4,
+  "pos": "v",
+  "korean": "(모자·안경을) 쓰다, 착용하다",
+  "theme": "생활",
+  "example": {
+   "zh": "外面很冷，戴帽子吧。",
+   "pinyin": "wài miàn hěn lěng dài mào zi ba",
+   "ko": "밖이 추우니 모자를 써요."
+  }
+ },
+ {
+  "id": 1079,
+  "simplified": "脱",
+  "traditional": "脫",
+  "pinyin": "tuō",
+  "numeric": "tuo1",
+  "level": 4,
+  "pos": "v",
+  "korean": "벗다",
+  "theme": "생활",
+  "example": {
+   "zh": "进屋要脱鞋。",
+   "pinyin": "jìn wū yào tuō xié",
+   "ko": "방에 들어갈 때는 신발을 벗어요."
+  }
+ },
+ {
+  "id": 1080,
+  "simplified": "寄",
+  "traditional": "寄",
+  "pinyin": "jì",
+  "numeric": "ji4",
+  "level": 4,
+  "pos": "v",
+  "korean": "부치다, 우편으로 보내다",
+  "theme": "생활",
+  "example": {
+   "zh": "我想寄一个包裹。",
+   "pinyin": "wǒ xiǎng jì yí gè bāo guǒ",
+   "ko": "소포를 하나 부치고 싶어요."
+  }
+ },
+ {
+  "id": 1081,
+  "simplified": "存",
+  "traditional": "存",
+  "pinyin": "cún",
+  "numeric": "cun2",
+  "level": 4,
+  "pos": "v",
+  "korean": "(돈을) 넣다, 보관하다",
+  "theme": "생활",
+  "example": {
+   "zh": "我去银行存钱。",
+   "pinyin": "wǒ qù yín háng cún qián",
+   "ko": "저는 은행에 돈을 넣으러 가요."
+  }
+ },
+ {
+  "id": 1082,
+  "simplified": "取",
+  "traditional": "取",
+  "pinyin": "qǔ",
+  "numeric": "qu3",
+  "level": 4,
+  "pos": "v",
+  "korean": "찾다, 가지러 가다",
+  "theme": "생활",
+  "example": {
+   "zh": "我去取快递。",
+   "pinyin": "wǒ qù qǔ kuài dì",
+   "ko": "저는 택배를 가지러 가요."
+  }
+ },
+ {
+  "id": 1083,
+  "simplified": "租",
+  "traditional": "租",
+  "pinyin": "zū",
+  "numeric": "zu1",
+  "level": 4,
+  "pos": "v",
+  "korean": "빌리다, 세놓다",
+  "theme": "생활",
+  "example": {
+   "zh": "我想租一个房子。",
+   "pinyin": "wǒ xiǎng zū yí gè fáng zi",
+   "ko": "집을 하나 빌리고 싶어요."
+  }
+ },
+ {
+  "id": 1084,
+  "simplified": "排队",
+  "traditional": "排隊",
+  "pinyin": "pái duì",
+  "numeric": "pai2 dui4",
+  "level": 4,
+  "pos": "v",
+  "korean": "줄을 서다",
+  "theme": "생활",
+  "example": {
+   "zh": "买票要排队。",
+   "pinyin": "mǎi piào yào pái duì",
+   "ko": "표를 살 때는 줄을 서야 해요."
+  }
+ },
+ {
+  "id": 1085,
+  "simplified": "顺便",
+  "traditional": "順便",
+  "pinyin": "shùn biàn",
+  "numeric": "shun4 bian4",
+  "level": 4,
+  "pos": "d",
+  "korean": "~하는 김에, 겸사겸사",
+  "theme": "생활",
+  "example": {
+   "zh": "回家的时候顺便买点水果。",
+   "pinyin": "huí jiā de shí hou shùn biàn mǎi diǎn shuǐ guǒ",
+   "ko": "집에 가는 김에 과일 좀 사 와요."
+  }
+ },
+ {
+  "id": 1086,
+  "simplified": "使用",
+  "traditional": "使用",
+  "pinyin": "shǐ yòng",
+  "numeric": "shi3 yong4",
+  "level": 4,
+  "pos": "v",
+  "korean": "사용하다",
+  "theme": "생활",
+  "example": {
+   "zh": "这个怎么使用？",
+   "pinyin": "zhè ge zěn me shǐ yòng",
+   "ko": "이거 어떻게 사용해요?"
+  }
+ },
+ {
+  "id": 1087,
+  "simplified": "适合",
+  "traditional": "適合",
+  "pinyin": "shì hé",
+  "numeric": "shi4 he2",
+  "level": 4,
+  "pos": "v",
+  "korean": "적합하다, 어울리다",
+  "theme": "생활",
+  "example": {
+   "zh": "这件衣服很适合你。",
+   "pinyin": "zhè jiàn yī fu hěn shì hé nǐ",
+   "ko": "이 옷은 당신에게 잘 어울려요."
+  }
+ },
+ {
+  "id": 1088,
+  "simplified": "适应",
+  "traditional": "適應",
+  "pinyin": "shì yìng",
+  "numeric": "shi4 ying4",
+  "level": 4,
+  "pos": "v",
+  "korean": "적응하다",
+  "theme": "생활",
+  "example": {
+   "zh": "我刚来，还在适应这里的生活。",
+   "pinyin": "wǒ gāng lái hái zài shì yìng zhè lǐ de shēng huó",
+   "ko": "저는 방금 와서 아직 이 생활에 적응 중이에요."
+  }
+ },
+ {
+  "id": 1089,
+  "simplified": "取消",
+  "traditional": "取消",
+  "pinyin": "qǔ xiāo",
+  "numeric": "qu3 xiao1",
+  "level": 4,
+  "pos": "v",
+  "korean": "취소하다",
+  "theme": "생활",
+  "example": {
+   "zh": "明天的会议取消了。",
+   "pinyin": "míng tiān de huì yì qǔ xiāo le",
+   "ko": "내일 회의는 취소됐어요."
+  }
+ },
+ {
+  "id": 1090,
+  "simplified": "密码",
+  "traditional": "密碼",
+  "pinyin": "mì mǎ",
+  "numeric": "mi4 ma3",
+  "level": 4,
+  "pos": "n",
+  "korean": "비밀번호, 암호",
+  "theme": "생활",
+  "example": {
+   "zh": "我忘记密码了。",
+   "pinyin": "wǒ wàng jì mì mǎ le",
+   "ko": "비밀번호를 잊어버렸어요."
+  }
+ },
+ {
+  "id": 1091,
+  "simplified": "身份证",
+  "traditional": "身份證",
+  "pinyin": "shēn fèn zhèng",
+  "numeric": "shen1 fen4 zheng4",
+  "level": 4,
+  "pos": "n",
+  "korean": "신분증",
+  "theme": "생활",
+  "example": {
+   "zh": "请给我看您的身份证。",
+   "pinyin": "qǐng gěi wǒ kàn nín de shēn fèn zhèng",
+   "ko": "신분증을 보여 주세요."
+  }
+ },
+ {
+  "id": 1092,
+  "simplified": "钥匙",
+  "traditional": "鑰匙",
+  "pinyin": "yào shi",
+  "numeric": "yao4 shi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "열쇠",
+  "theme": "생활",
+  "example": {
+   "zh": "我的钥匙不见了。",
+   "pinyin": "wǒ de yào shi bú jiàn le",
+   "ko": "제 열쇠가 없어졌어요."
+  }
+ },
+ {
+  "id": 1093,
+  "simplified": "快递",
+  "traditional": "快遞",
+  "pinyin": "kuài dì",
+  "numeric": "kuai4 di4",
+  "level": 4,
+  "pos": "n",
+  "korean": "택배",
+  "theme": "생활",
+  "example": {
+   "zh": "我的快递到了。",
+   "pinyin": "wǒ de kuài dì dào le",
+   "ko": "제 택배가 도착했어요."
+  }
+ },
+ {
+  "id": 1094,
+  "simplified": "扫码",
+  "traditional": "掃碼",
+  "pinyin": "sǎo mǎ",
+  "numeric": "sao3 ma3",
+  "level": 4,
+  "pos": "v",
+  "korean": "QR코드를 찍다",
+  "theme": "생활",
+  "example": {
+   "zh": "请在门口扫码。",
+   "pinyin": "qǐng zài mén kǒu sǎo mǎ",
+   "ko": "입구에서 QR코드를 찍어 주세요."
+  }
+ },
+ {
+  "id": 1095,
+  "simplified": "短信",
+  "traditional": "短信",
+  "pinyin": "duǎn xìn",
+  "numeric": "duan3 xin4",
+  "level": 4,
+  "pos": "n",
+  "korean": "문자 메시지",
+  "theme": "생활",
+  "example": {
+   "zh": "我给你发短信。",
+   "pinyin": "wǒ gěi nǐ fā duǎn xìn",
+   "ko": "제가 당신에게 문자를 보낼게요."
+  }
+ },
+ {
+  "id": 1096,
+  "simplified": "消息",
+  "traditional": "消息",
+  "pinyin": "xiāo xi",
+  "numeric": "xiao1 xi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "소식, 메시지",
+  "theme": "생활",
+  "example": {
+   "zh": "有好消息告诉你。",
+   "pinyin": "yǒu hǎo xiāo xi gào su nǐ",
+   "ko": "좋은 소식이 있어서 알려 줄게요."
+  }
+ },
+ {
+  "id": 1097,
+  "simplified": "信息",
+  "traditional": "信息",
+  "pinyin": "xìn xī",
+  "numeric": "xin4 xi1",
+  "level": 4,
+  "pos": "n",
+  "korean": "정보, 메시지",
+  "theme": "생활",
+  "example": {
+   "zh": "这条信息很重要。",
+   "pinyin": "zhè tiáo xìn xī hěn zhòng yào",
+   "ko": "이 정보는 아주 중요해요."
+  }
+ },
+ {
+  "id": 1098,
+  "simplified": "互联网",
+  "traditional": "互聯網",
+  "pinyin": "hù lián wǎng",
+  "numeric": "hu4 lian2 wang3",
+  "level": 4,
+  "pos": "n",
+  "korean": "인터넷",
+  "theme": "생활",
+  "example": {
+   "zh": "互联网改变了我们的生活。",
+   "pinyin": "hù lián wǎng gǎi biàn le wǒ men de shēng huó",
+   "ko": "인터넷은 우리 생활을 바꿨어요."
+  }
+ },
+ {
+  "id": 1099,
+  "simplified": "视频",
+  "traditional": "視頻",
+  "pinyin": "shì pín",
+  "numeric": "shi4 pin2",
+  "level": 4,
+  "pos": "n",
+  "korean": "동영상, 영상 통화",
+  "theme": "생활",
+  "example": {
+   "zh": "我给你发个视频。",
+   "pinyin": "wǒ gěi nǐ fā gè shì pín",
+   "ko": "당신에게 동영상 하나를 보낼게요."
+  }
+ },
+ {
+  "id": 1100,
+  "simplified": "地址",
+  "traditional": "地址",
+  "pinyin": "dì zhǐ",
+  "numeric": "di4 zhi3",
+  "level": 4,
+  "pos": "n",
+  "korean": "주소",
+  "theme": "생활",
+  "example": {
+   "zh": "请写一下您的地址。",
+   "pinyin": "qǐng xiě yí xià nín de dì zhǐ",
+   "ko": "주소를 좀 써 주세요."
+  }
+ },
+ {
+  "id": 1101,
+  "simplified": "周围",
+  "traditional": "周圍",
+  "pinyin": "zhōu wéi",
+  "numeric": "zhou1 wei2",
+  "level": 4,
+  "pos": "n",
+  "korean": "주위, 주변",
+  "theme": "생활",
+  "example": {
+   "zh": "我家周围有很多饭馆。",
+   "pinyin": "wǒ jiā zhōu wéi yǒu hěn duō fàn guǎn",
+   "ko": "우리 집 주변에는 식당이 많아요."
+  }
+ },
+ {
+  "id": 1102,
+  "simplified": "浪费",
+  "traditional": "浪費",
+  "pinyin": "làng fèi",
+  "numeric": "lang4 fei4",
+  "level": 4,
+  "pos": "v",
+  "korean": "낭비하다",
+  "theme": "생활",
+  "example": {
+   "zh": "不要浪费时间。",
+   "pinyin": "bú yào làng fèi shí jiān",
+   "ko": "시간을 낭비하지 마세요."
+  }
+ },
+ {
+  "id": 1103,
+  "simplified": "节约",
+  "traditional": "節約",
+  "pinyin": "jié yuē",
+  "numeric": "jie2 yue1",
+  "level": 4,
+  "pos": "v",
+  "korean": "절약하다, 아끼다",
+  "theme": "생활",
+  "example": {
+   "zh": "我们要节约用水。",
+   "pinyin": "wǒ men yào jié yuē yòng shuǐ",
+   "ko": "우리는 물을 절약해야 해요."
+  }
+ },
+ {
+  "id": 1104,
+  "simplified": "零花钱",
+  "traditional": "零花錢",
+  "pinyin": "líng huā qián",
+  "numeric": "ling2 hua1 qian2",
+  "level": 4,
+  "pos": "n",
+  "korean": "용돈",
+  "theme": "생활",
+  "example": {
+   "zh": "妈妈每个月给我零花钱。",
+   "pinyin": "mā ma měi gè yuè gěi wǒ líng huā qián",
+   "ko": "엄마가 매달 저에게 용돈을 줘요."
+  }
+ },
+ {
+  "id": 1105,
+  "simplified": "毛巾",
+  "traditional": "毛巾",
+  "pinyin": "máo jīn",
+  "numeric": "mao2 jin1",
+  "level": 4,
+  "pos": "n",
+  "korean": "수건, 타월",
+  "theme": "생활",
+  "example": {
+   "zh": "请给我一条毛巾。",
+   "pinyin": "qǐng gěi wǒ yì tiáo máo jīn",
+   "ko": "수건 하나 주세요."
+  }
+ },
+ {
+  "id": 1106,
+  "simplified": "牙膏",
+  "traditional": "牙膏",
+  "pinyin": "yá gāo",
+  "numeric": "ya2 gao1",
+  "level": 4,
+  "pos": "n",
+  "korean": "치약",
+  "theme": "생활",
+  "example": {
+   "zh": "家里没有牙膏了。",
+   "pinyin": "jiā lǐ méi yǒu yá gāo le",
+   "ko": "집에 치약이 다 떨어졌어요."
+  }
+ },
+ {
+  "id": 1107,
+  "simplified": "纸巾",
+  "traditional": "紙巾",
+  "pinyin": "zhǐ jīn",
+  "numeric": "zhi3 jin1",
+  "level": 4,
+  "pos": "n",
+  "korean": "냅킨, 종이 타월",
+  "theme": "생활",
+  "example": {
+   "zh": "请给我一点纸巾。",
+   "pinyin": "qǐng gěi wǒ yì diǎn zhǐ jīn",
+   "ko": "냅킨 좀 주세요."
+  }
+ },
+ {
+  "id": 1108,
+  "simplified": "袋子",
+  "traditional": "袋子",
+  "pinyin": "dài zi",
+  "numeric": "dai4 zi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "봉지, 가방",
+  "theme": "생활",
+  "example": {
+   "zh": "请给我一个袋子。",
+   "pinyin": "qǐng gěi wǒ yí gè dài zi",
+   "ko": "봉지 하나 주세요."
+  }
+ },
+ {
+  "id": 1109,
+  "simplified": "对面",
+  "traditional": "對面",
+  "pinyin": "duì miàn",
+  "numeric": "dui4 mian4",
+  "level": 4,
+  "pos": "n",
+  "korean": "맞은편, 건너편",
+  "theme": "교통",
+  "example": {
+   "zh": "银行在马路对面。",
+   "pinyin": "yín háng zài mǎ lù duì miàn",
+   "ko": "은행은 길 건너편에 있어요."
+  }
+ },
+ {
+  "id": 1110,
+  "simplified": "郊区",
+  "traditional": "郊區",
+  "pinyin": "jiāo qū",
+  "numeric": "jiao1 qu1",
+  "level": 4,
+  "pos": "n",
+  "korean": "교외, 외곽",
+  "theme": "교통",
+  "example": {
+   "zh": "他们住在郊区。",
+   "pinyin": "tā men zhù zài jiāo qū",
+   "ko": "그들은 교외에 살아요."
+  }
+ },
+ {
+  "id": 1111,
+  "simplified": "市区",
+  "traditional": "市區",
+  "pinyin": "shì qū",
+  "numeric": "shi4 qu1",
+  "level": 4,
+  "pos": "n",
+  "korean": "시내, 시가지",
+  "theme": "교통",
+  "example": {
+   "zh": "市区里很热闹。",
+   "pinyin": "shì qū lǐ hěn rè nao",
+   "ko": "시내는 아주 번화해요."
+  }
+ },
+ {
+  "id": 1112,
+  "simplified": "街道",
+  "traditional": "街道",
+  "pinyin": "jiē dào",
+  "numeric": "jie1 dao4",
+  "level": 4,
+  "pos": "n",
+  "korean": "거리, 가로",
+  "theme": "교통",
+  "example": {
+   "zh": "这条街道很安静。",
+   "pinyin": "zhè tiáo jiē dào hěn ān jìng",
+   "ko": "이 거리는 아주 조용해요."
+  }
+ },
+ {
+  "id": 1113,
+  "simplified": "十字路口",
+  "traditional": "十字路口",
+  "pinyin": "shí zì lù kǒu",
+  "numeric": "shi2 zi4 lu4 kou3",
+  "level": 4,
+  "pos": "n",
+  "korean": "십자로, 사거리",
+  "theme": "교통",
+  "example": {
+   "zh": "十字路口向左转。",
+   "pinyin": "shí zì lù kǒu xiàng zuǒ zhuǎn",
+   "ko": "사거리에서 왼쪽으로 도세요."
+  }
+ },
+ {
+  "id": 1114,
+  "simplified": "出口",
+  "traditional": "出口",
+  "pinyin": "chū kǒu",
+  "numeric": "chu1 kou3",
+  "level": 4,
+  "pos": "n",
+  "korean": "출구",
+  "theme": "교통",
+  "example": {
+   "zh": "地铁出口在前面。",
+   "pinyin": "dì tiě chū kǒu zài qián miàn",
+   "ko": "지하철 출구는 앞쪽에 있어요."
+  }
+ },
+ {
+  "id": 1115,
+  "simplified": "入口",
+  "traditional": "入口",
+  "pinyin": "rù kǒu",
+  "numeric": "ru4 kou3",
+  "level": 4,
+  "pos": "n",
+  "korean": "입구",
+  "theme": "교통",
+  "example": {
+   "zh": "入口在那边。",
+   "pinyin": "rù kǒu zài nà biān",
+   "ko": "입구는 저쪽에 있어요."
+  }
+ },
+ {
+  "id": 1116,
+  "simplified": "交通",
+  "traditional": "交通",
+  "pinyin": "jiāo tōng",
+  "numeric": "jiao1 tong1",
+  "level": 4,
+  "pos": "n",
+  "korean": "교통",
+  "theme": "교통",
+  "example": {
+   "zh": "这里的交通很方便。",
+   "pinyin": "zhè lǐ de jiāo tōng hěn fāng biàn",
+   "ko": "여기는 교통이 아주 편리해요."
+  }
+ },
+ {
+  "id": 1117,
+  "simplified": "堵车",
+  "traditional": "堵車",
+  "pinyin": "dǔ chē",
+  "numeric": "du3 che1",
+  "level": 4,
+  "pos": "v",
+  "korean": "차가 막히다",
+  "theme": "교통",
+  "example": {
+   "zh": "今天路上堵车了。",
+   "pinyin": "jīn tiān lù shàng dǔ chē le",
+   "ko": "오늘 길이 막혔어요."
+  }
+ },
+ {
+  "id": 1118,
+  "simplified": "停车",
+  "traditional": "停車",
+  "pinyin": "tíng chē",
+  "numeric": "ting2 che1",
+  "level": 4,
+  "pos": "v",
+  "korean": "주차하다, 차를 세우다",
+  "theme": "교통",
+  "example": {
+   "zh": "这里可以停车吗？",
+   "pinyin": "zhè lǐ kě yǐ tíng chē ma",
+   "ko": "여기 주차할 수 있어요?"
+  }
+ },
+ {
+  "id": 1119,
+  "simplified": "停车场",
+  "traditional": "停車場",
+  "pinyin": "tíng chē chǎng",
+  "numeric": "ting2 che1 chang3",
+  "level": 4,
+  "pos": "n",
+  "korean": "주차장",
+  "theme": "교통",
+  "example": {
+   "zh": "停车场在地下。",
+   "pinyin": "tíng chē chǎng zài dì xià",
+   "ko": "주차장은 지하에 있어요."
+  }
+ },
+ {
+  "id": 1120,
+  "simplified": "加油站",
+  "traditional": "加油站",
+  "pinyin": "jiā yóu zhàn",
+  "numeric": "jia1 you2 zhan4",
+  "level": 4,
+  "pos": "n",
+  "korean": "주유소",
+  "theme": "교통",
+  "example": {
+   "zh": "前面有加油站。",
+   "pinyin": "qián miàn yǒu jiā yóu zhàn",
+   "ko": "앞에 주유소가 있어요."
+  }
+ },
+ {
+  "id": 1121,
+  "simplified": "高速",
+  "traditional": "高速",
+  "pinyin": "gāo sù",
+  "numeric": "gao1 su4",
+  "level": 4,
+  "pos": "n",
+  "korean": "고속도로",
+  "theme": "교통",
+  "example": {
+   "zh": "我们走高速去吧。",
+   "pinyin": "wǒ men zǒu gāo sù qù ba",
+   "ko": "고속도로로 가요."
+  }
+ },
+ {
+  "id": 1122,
+  "simplified": "公路",
+  "traditional": "公路",
+  "pinyin": "gōng lù",
+  "numeric": "gong1 lu4",
+  "level": 4,
+  "pos": "n",
+  "korean": "도로, 국도",
+  "theme": "교통",
+  "example": {
+   "zh": "这条公路一直通到海边。",
+   "pinyin": "zhè tiáo gōng lù yì zhí tōng dào hǎi biān",
+   "ko": "이 도로는 바다까지 이어져 있어요."
+  }
+ },
+ {
+  "id": 1123,
+  "simplified": "公里",
+  "traditional": "公里",
+  "pinyin": "gōng lǐ",
+  "numeric": "gong1 li3",
+  "level": 4,
+  "pos": "m",
+  "korean": "킬로미터",
+  "theme": "교통",
+  "example": {
+   "zh": "我家离公司十公里。",
+   "pinyin": "wǒ jiā lí gōng sī shí gōng lǐ",
+   "ko": "우리 집은 회사에서 10킬로미터 떨어져 있어요."
+  }
+ },
+ {
+  "id": 1124,
+  "simplified": "电动车",
+  "traditional": "電動車",
+  "pinyin": "diàn dòng chē",
+  "numeric": "dian4 dong4 che1",
+  "level": 4,
+  "pos": "n",
+  "korean": "전기 스쿠터, 전동차",
+  "theme": "교통",
+  "example": {
+   "zh": "我骑电动车上班。",
+   "pinyin": "wǒ qí diàn dòng chē shàng bān",
+   "ko": "저는 전기 스쿠터를 타고 출근해요."
+  }
+ },
+ {
+  "id": 1125,
+  "simplified": "动车",
+  "traditional": "動車",
+  "pinyin": "dòng chē",
+  "numeric": "dong4 che1",
+  "level": 4,
+  "pos": "n",
+  "korean": "(중국) 고속철도",
+  "theme": "교통",
+  "example": {
+   "zh": "坐动车两个小时就到。",
+   "pinyin": "zuò dòng chē liǎng gè xiǎo shí jiù dào",
+   "ko": "고속철도를 타면 두 시간이면 도착해요."
+  }
+ },
+ {
+  "id": 1126,
+  "simplified": "大巴",
+  "traditional": "大巴",
+  "pinyin": "dà bā",
+  "numeric": "da4 ba1",
+  "level": 4,
+  "pos": "n",
+  "korean": "대형 버스, 관광버스",
+  "theme": "교통",
+  "example": {
+   "zh": "我们坐大巴去机场。",
+   "pinyin": "wǒ men zuò dà bā qù jī chǎng",
+   "ko": "우리는 버스를 타고 공항에 가요."
+  }
+ },
+ {
+  "id": 1127,
+  "simplified": "航班",
+  "traditional": "航班",
+  "pinyin": "háng bān",
+  "numeric": "hang2 ban1",
+  "level": 4,
+  "pos": "n",
+  "korean": "항공편",
+  "theme": "교통",
+  "example": {
+   "zh": "我的航班晚点了。",
+   "pinyin": "wǒ de háng bān wǎn diǎn le",
+   "ko": "제 항공편이 지연됐어요."
+  }
+ },
+ {
+  "id": 1128,
+  "simplified": "登机",
+  "traditional": "登機",
+  "pinyin": "dēng jī",
+  "numeric": "deng1 ji1",
+  "level": 4,
+  "pos": "v",
+  "korean": "탑승하다",
+  "theme": "교통",
+  "example": {
+   "zh": "请准备登机。",
+   "pinyin": "qǐng zhǔn bèi dēng jī",
+   "ko": "탑승 준비를 해 주세요."
+  }
+ },
+ {
+  "id": 1129,
+  "simplified": "安检",
+  "traditional": "安檢",
+  "pinyin": "ān jiǎn",
+  "numeric": "an1 jian3",
+  "level": 4,
+  "pos": "n",
+  "korean": "보안검색",
+  "theme": "교통",
+  "example": {
+   "zh": "安检要脱外套。",
+   "pinyin": "ān jiǎn yào tuō wài tào",
+   "ko": "보안검색에서는 겉옷을 벗어야 해요."
+  }
+ },
+ {
+  "id": 1130,
+  "simplified": "换乘",
+  "traditional": "換乘",
+  "pinyin": "huàn chéng",
+  "numeric": "huan4 cheng2",
+  "level": 4,
+  "pos": "v",
+  "korean": "환승하다, 갈아타다",
+  "theme": "교통",
+  "example": {
+   "zh": "在这里换乘三号线。",
+   "pinyin": "zài zhè lǐ huàn chéng sān hào xiàn",
+   "ko": "여기서 3호선으로 갈아타세요."
+  }
+ },
+ {
+  "id": 1131,
+  "simplified": "转机",
+  "traditional": "轉機",
+  "pinyin": "zhuǎn jī",
+  "numeric": "zhuan3 ji1",
+  "level": 4,
+  "pos": "v",
+  "korean": "(비행기를) 갈아타다",
+  "theme": "교통",
+  "example": {
+   "zh": "我在上海转机。",
+   "pinyin": "wǒ zài shàng hǎi zhuǎn jī",
+   "ko": "저는 상하이에서 갈아타요."
+  }
+ },
+ {
+  "id": 1132,
+  "simplified": "降落",
+  "traditional": "降落",
+  "pinyin": "jiàng luò",
+  "numeric": "jiang4 luo4",
+  "level": 4,
+  "pos": "v",
+  "korean": "착륙하다",
+  "theme": "교통",
+  "example": {
+   "zh": "飞机马上就要降落了。",
+   "pinyin": "fēi jī mǎ shàng jiù yào jiàng luò le",
+   "ko": "비행기가 곧 착륙해요."
+  }
+ },
+ {
+  "id": 1133,
+  "simplified": "来不及",
+  "traditional": "來不及",
+  "pinyin": "lái bu jí",
+  "numeric": "lai2 bu5 ji2",
+  "level": 4,
+  "pos": "v",
+  "korean": "시간에 대지 못하다",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "来不及了，快走！",
+   "pinyin": "lái bu jí le kuài zǒu",
+   "ko": "시간이 없어요, 빨리 가요!"
+  }
+ },
+ {
+  "id": 1134,
+  "simplified": "来得及",
+  "traditional": "來得及",
+  "pinyin": "lái de jí",
+  "numeric": "lai2 de5 ji2",
+  "level": 4,
+  "pos": "v",
+  "korean": "시간이 되다, 늦지 않다",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "还有一个小时，来得及。",
+   "pinyin": "hái yǒu yí gè xiǎo shí lái de jí",
+   "ko": "한 시간 남았으니 시간이 돼요."
+  }
+ },
+ {
+  "id": 1135,
+  "simplified": "提前",
+  "traditional": "提前",
+  "pinyin": "tí qián",
+  "numeric": "ti2 qian2",
+  "level": 4,
+  "pos": "v",
+  "korean": "앞당기다, 미리 하다",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "会议提前到十点。",
+   "pinyin": "huì yì tí qián dào shí diǎn",
+   "ko": "회의가 10시로 앞당겨졌어요."
+  }
+ },
+ {
+  "id": 1136,
+  "simplified": "准时",
+  "traditional": "準時",
+  "pinyin": "zhǔn shí",
+  "numeric": "zhun3 shi2",
+  "level": 4,
+  "pos": "a",
+  "korean": "시간을 지키는, 정시에",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "他很准时。",
+   "pinyin": "tā hěn zhǔn shí",
+   "ko": "그는 시간을 잘 지켜요."
+  }
+ },
+ {
+  "id": 1137,
+  "simplified": "按时",
+  "traditional": "按時",
+  "pinyin": "àn shí",
+  "numeric": "an4 shi2",
+  "level": 4,
+  "pos": "d",
+  "korean": "제때에, 시간 맞춰",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "请按时吃药。",
+   "pinyin": "qǐng àn shí chī yào",
+   "ko": "제때 약을 드세요."
+  }
+ },
+ {
+  "id": 1138,
+  "simplified": "大约",
+  "traditional": "大約",
+  "pinyin": "dà yuē",
+  "numeric": "da4 yue1",
+  "level": 4,
+  "pos": "d",
+  "korean": "대략, 대충",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "大约需要二十分钟。",
+   "pinyin": "dà yuē xū yào èr shí fēn zhōng",
+   "ko": "대략 20분쯤 걸려요."
+  }
+ },
+ {
+  "id": 1139,
+  "simplified": "左右",
+  "traditional": "左右",
+  "pinyin": "zuǒ yòu",
+  "numeric": "zuo3 you4",
+  "level": 4,
+  "pos": "n",
+  "korean": "정도, 좌우",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "我七点左右到。",
+   "pinyin": "wǒ qī diǎn zuǒ yòu dào",
+   "ko": "저는 7시쯤 도착해요."
+  }
+ },
+ {
+  "id": 1140,
+  "simplified": "数字",
+  "traditional": "數字",
+  "pinyin": "shù zì",
+  "numeric": "shu4 zi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "숫자",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "这个数字不对。",
+   "pinyin": "zhè ge shù zì bú duì",
+   "ko": "이 숫자는 틀렸어요."
+  }
+ },
+ {
+  "id": 1141,
+  "simplified": "零下",
+  "traditional": "零下",
+  "pinyin": "líng xià",
+  "numeric": "ling2 xia4",
+  "level": 4,
+  "pos": "n",
+  "korean": "영하",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "今天零下五度。",
+   "pinyin": "jīn tiān líng xià wǔ dù",
+   "ko": "오늘은 영하 5도예요."
+  }
+ },
+ {
+  "id": 1142,
+  "simplified": "月份",
+  "traditional": "月份",
+  "pinyin": "yuè fèn",
+  "numeric": "yue4 fen4",
+  "level": 4,
+  "pos": "n",
+  "korean": "달, 월",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "这个月份天气最好。",
+   "pinyin": "zhè ge yuè fèn tiān qì zuì hǎo",
+   "ko": "이번 달은 날씨가 제일 좋아요."
+  }
+ },
+ {
+  "id": 1143,
+  "simplified": "日期",
+  "traditional": "日期",
+  "pinyin": "rì qī",
+  "numeric": "ri4 qi1",
+  "level": 4,
+  "pos": "n",
+  "korean": "날짜",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "请写清楚日期。",
+   "pinyin": "qǐng xiě qīng chu rì qī",
+   "ko": "날짜를 똑똑히 써 주세요."
+  }
+ },
+ {
+  "id": 1144,
+  "simplified": "早晨",
+  "traditional": "早晨",
+  "pinyin": "zǎo chén",
+  "numeric": "zao3 chen2",
+  "level": 4,
+  "pos": "n",
+  "korean": "이른 아침",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "早晨空气很好。",
+   "pinyin": "zǎo chén kōng qì hěn hǎo",
+   "ko": "이른 아침 공기가 좋아요."
+  }
+ },
+ {
+  "id": 1145,
+  "simplified": "夜晚",
+  "traditional": "夜晚",
+  "pinyin": "yè wǎn",
+  "numeric": "ye4 wan3",
+  "level": 4,
+  "pos": "n",
+  "korean": "밤",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "夜晚的城市很美。",
+   "pinyin": "yè wǎn de chéng shì hěn měi",
+   "ko": "밤의 도시는 아주 아름다워요."
+  }
+ },
+ {
+  "id": 1146,
+  "simplified": "目前",
+  "traditional": "目前",
+  "pinyin": "mù qián",
+  "numeric": "mu4 qian2",
+  "level": 4,
+  "pos": "n",
+  "korean": "현재, 지금",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "目前还没有结果。",
+   "pinyin": "mù qián hái méi yǒu jié guǒ",
+   "ko": "현재로선 아직 결과가 없어요."
+  }
+ },
+ {
+  "id": 1147,
+  "simplified": "将来",
+  "traditional": "將來",
+  "pinyin": "jiāng lái",
+  "numeric": "jiang1 lai2",
+  "level": 4,
+  "pos": "n",
+  "korean": "장래, 미래",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "将来我想去中国。",
+   "pinyin": "jiāng lái wǒ xiǎng qù zhōng guó",
+   "ko": "장래에 중국에 가고 싶어요."
+  }
+ },
+ {
+  "id": 1148,
+  "simplified": "份",
+  "traditional": "份",
+  "pinyin": "fèn",
+  "numeric": "fen4",
+  "level": 4,
+  "pos": "q",
+  "korean": "부, 인분 (음식·서류를 세는 단위)",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "我要一份炒饭。",
+   "pinyin": "wǒ yào yí fèn chǎo fàn",
+   "ko": "볶음밥 하나 주세요."
+  }
+ },
+ {
+  "id": 1149,
+  "simplified": "趟",
+  "traditional": "䠀",
+  "pinyin": "tàng",
+  "numeric": "tang4",
+  "level": 4,
+  "pos": "q",
+  "korean": "(왕복) 번, 차례",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "我去了一趟超市。",
+   "pinyin": "wǒ qù le yí tàng chāo shì",
+   "ko": "저는 슈퍼마켓에 한 번 다녀왔어요."
+  }
+ },
+ {
+  "id": 1150,
+  "simplified": "台",
+  "traditional": "台",
+  "pinyin": "tái",
+  "numeric": "tai2",
+  "level": 4,
+  "pos": "q",
+  "korean": "대 (기계·차량을 세는 단위)",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "这里有三台电脑。",
+   "pinyin": "zhè lǐ yǒu sān tái diàn nǎo",
+   "ko": "여기 컴퓨터가 세 대 있어요."
+  }
+ },
+ {
+  "id": 1151,
+  "simplified": "部",
+  "traditional": "部",
+  "pinyin": "bù",
+  "numeric": "bu4",
+  "level": 4,
+  "pos": "q",
+  "korean": "부 (영화·작품을 세는 단위)",
+  "theme": "숫자·시간",
+  "example": {
+   "zh": "我看了一部电影。",
+   "pinyin": "wǒ kàn le yí bù diàn yǐng",
+   "ko": "저는 영화 한 편을 봤어요."
+  }
+ },
+ {
+  "id": 1152,
+  "simplified": "文件",
+  "traditional": "文件",
+  "pinyin": "wén jiàn",
+  "numeric": "wen2 jian4",
+  "level": 4,
+  "pos": "n",
+  "korean": "서류, 파일",
+  "theme": "일",
+  "example": {
+   "zh": "这些文件请收好。",
+   "pinyin": "zhè xiē wén jiàn qǐng shōu hǎo",
+   "ko": "이 서류들을 잘 보관하세요."
+  }
+ },
+ {
+  "id": 1153,
+  "simplified": "表格",
+  "traditional": "表格",
+  "pinyin": "biǎo gé",
+  "numeric": "biao3 ge2",
+  "level": 4,
+  "pos": "n",
+  "korean": "표, 양식",
+  "theme": "일",
+  "example": {
+   "zh": "请填一下这个表格。",
+   "pinyin": "qǐng tián yí xià zhè ge biǎo gé",
+   "ko": "이 양식을 작성해 주세요."
+  }
+ },
+ {
+  "id": 1154,
+  "simplified": "填写",
+  "traditional": "填寫",
+  "pinyin": "tián xiě",
+  "numeric": "tian2 xie3",
+  "level": 4,
+  "pos": "v",
+  "korean": "(양식을) 작성하다, 기입하다",
+  "theme": "일",
+  "example": {
+   "zh": "请填写这份表格。",
+   "pinyin": "qǐng tián xiě zhè fèn biǎo gé",
+   "ko": "이 양식을 작성해 주세요."
+  }
+ },
+ {
+  "id": 1155,
+  "simplified": "办理",
+  "traditional": "辦理",
+  "pinyin": "bàn lǐ",
+  "numeric": "ban4 li3",
+  "level": 4,
+  "pos": "v",
+  "korean": "처리하다, 발급받다",
+  "theme": "일",
+  "example": {
+   "zh": "我想办理签证。",
+   "pinyin": "wǒ xiǎng bàn lǐ qiān zhèng",
+   "ko": "비자를 발급받고 싶어요."
+  }
+ },
+ {
+  "id": 1156,
+  "simplified": "单位",
+  "traditional": "單位",
+  "pinyin": "dān wèi",
+  "numeric": "dan1 wei4",
+  "level": 4,
+  "pos": "n",
+  "korean": "직장, 단위",
+  "theme": "일",
+  "example": {
+   "zh": "你在哪个单位工作？",
+   "pinyin": "nǐ zài nǎ ge dān wèi gōng zuò",
+   "ko": "어느 직장에서 일하세요?"
+  }
+ },
+ {
+  "id": 1157,
+  "simplified": "负责",
+  "traditional": "負責",
+  "pinyin": "fù zé",
+  "numeric": "fu4 ze2",
+  "level": 4,
+  "pos": "v",
+  "korean": "책임지다, 담당하다",
+  "theme": "일",
+  "example": {
+   "zh": "这个项目由我负责。",
+   "pinyin": "zhè ge xiàng mù yóu wǒ fù zé",
+   "ko": "이 프로젝트는 제가 담당해요."
+  }
+ },
+ {
+  "id": 1158,
+  "simplified": "负责人",
+  "traditional": "負責人",
+  "pinyin": "fù zé rén",
+  "numeric": "fu4 ze2 ren2",
+  "level": 4,
+  "pos": "n",
+  "korean": "책임자, 담당자",
+  "theme": "일",
+  "example": {
+   "zh": "请找一下负责人。",
+   "pinyin": "qǐng zhǎo yí xià fù zé rén",
+   "ko": "책임자를 좀 찾아 주세요."
+  }
+ },
+ {
+  "id": 1159,
+  "simplified": "任务",
+  "traditional": "任務",
+  "pinyin": "rèn wu",
+  "numeric": "ren4 wu5",
+  "level": 4,
+  "pos": "n",
+  "korean": "임무, 업무",
+  "theme": "일",
+  "example": {
+   "zh": "今天的任务很多。",
+   "pinyin": "jīn tiān de rèn wu hěn duō",
+   "ko": "오늘 업무가 많아요."
+  }
+ },
+ {
+  "id": 1160,
+  "simplified": "加班",
+  "traditional": "加班",
+  "pinyin": "jiā bān",
+  "numeric": "jia1 ban1",
+  "level": 4,
+  "pos": "v",
+  "korean": "야근하다, 초과 근무하다",
+  "theme": "일",
+  "example": {
+   "zh": "今晚我要加班。",
+   "pinyin": "jīn wǎn wǒ yào jiā bān",
+   "ko": "오늘 밤 야근해야 해요."
+  }
+ },
+ {
+  "id": 1161,
+  "simplified": "出差",
+  "traditional": "出差",
+  "pinyin": "chū chāi",
+  "numeric": "chu1 chai1",
+  "level": 4,
+  "pos": "v",
+  "korean": "출장 가다",
+  "theme": "일",
+  "example": {
+   "zh": "下周我要出差。",
+   "pinyin": "xià zhōu wǒ yào chū chāi",
+   "ko": "다음 주에 출장 가요."
+  }
+ },
+ {
+  "id": 1162,
+  "simplified": "面试",
+  "traditional": "面試",
+  "pinyin": "miàn shì",
+  "numeric": "mian4 shi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "면접",
+  "theme": "일",
+  "example": {
+   "zh": "我明天有面试。",
+   "pinyin": "wǒ míng tiān yǒu miàn shì",
+   "ko": "내일 면접이 있어요."
+  }
+ },
+ {
+  "id": 1163,
+  "simplified": "招聘",
+  "traditional": "招聘",
+  "pinyin": "zhāo pìn",
+  "numeric": "zhao1 pin4",
+  "level": 4,
+  "pos": "v",
+  "korean": "채용하다, 모집하다",
+  "theme": "일",
+  "example": {
+   "zh": "公司在招聘新员工。",
+   "pinyin": "gōng sī zài zhāo pìn xīn yuán gōng",
+   "ko": "회사가 신입 사원을 채용하고 있어요."
+  }
+ },
+ {
+  "id": 1164,
+  "simplified": "应聘",
+  "traditional": "應聘",
+  "pinyin": "yìng pìn",
+  "numeric": "ying4 pin4",
+  "level": 4,
+  "pos": "v",
+  "korean": "지원하다, 응모하다",
+  "theme": "일",
+  "example": {
+   "zh": "我想应聘这个工作。",
+   "pinyin": "wǒ xiǎng yìng pìn zhè ge gōng zuò",
+   "ko": "이 일에 지원하고 싶어요."
+  }
+ },
+ {
+  "id": 1165,
+  "simplified": "职业",
+  "traditional": "職業",
+  "pinyin": "zhí yè",
+  "numeric": "zhi2 ye4",
+  "level": 4,
+  "pos": "n",
+  "korean": "직업",
+  "theme": "일",
+  "example": {
+   "zh": "你的职业是什么？",
+   "pinyin": "nǐ de zhí yè shì shén me",
+   "ko": "직업이 뭐예요?"
+  }
+ },
+ {
+  "id": 1166,
+  "simplified": "经验",
+  "traditional": "經驗",
+  "pinyin": "jīng yàn",
+  "numeric": "jing1 yan4",
+  "level": 4,
+  "pos": "n",
+  "korean": "경험",
+  "theme": "일",
+  "example": {
+   "zh": "他有很多工作经验。",
+   "pinyin": "tā yǒu hěn duō gōng zuò jīng yàn",
+   "ko": "그는 업무 경험이 많아요."
+  }
+ },
+ {
+  "id": 1167,
+  "simplified": "能力",
+  "traditional": "能力",
+  "pinyin": "néng lì",
+  "numeric": "neng2 li4",
+  "level": 4,
+  "pos": "n",
+  "korean": "능력",
+  "theme": "일",
+  "example": {
+   "zh": "他的中文能力很好。",
+   "pinyin": "tā de zhōng wén néng lì hěn hǎo",
+   "ko": "그의 중국어 능력이 좋아요."
+  }
+ },
+ {
+  "id": 1168,
+  "simplified": "责任",
+  "traditional": "責任",
+  "pinyin": "zé rèn",
+  "numeric": "ze2 ren4",
+  "level": 4,
+  "pos": "n",
+  "korean": "책임",
+  "theme": "일",
+  "example": {
+   "zh": "这是我的责任。",
+   "pinyin": "zhè shì wǒ de zé rèn",
+   "ko": "이건 제 책임이에요."
+  }
+ },
+ {
+  "id": 1169,
+  "simplified": "通知",
+  "traditional": "通知",
+  "pinyin": "tōng zhī",
+  "numeric": "tong1 zhi1",
+  "level": 4,
+  "pos": "n",
+  "korean": "통지, 공지",
+  "theme": "일",
+  "example": {
+   "zh": "会议通知已经发了。",
+   "pinyin": "huì yì tōng zhī yǐ jīng fā le",
+   "ko": "회의 통지는 이미 보냈어요."
+  }
+ },
+ {
+  "id": 1170,
+  "simplified": "毕业",
+  "traditional": "畢業",
+  "pinyin": "bì yè",
+  "numeric": "bi4 ye4",
+  "level": 4,
+  "pos": "v",
+  "korean": "졸업하다",
+  "theme": "공부",
+  "example": {
+   "zh": "我明年毕业。",
+   "pinyin": "wǒ míng nián bì yè",
+   "ko": "저는 내년에 졸업해요."
+  }
+ },
+ {
+  "id": 1171,
+  "simplified": "本科",
+  "traditional": "本科",
+  "pinyin": "běn kē",
+  "numeric": "ben3 ke1",
+  "level": 4,
+  "pos": "n",
+  "korean": "학부, 대학 과정",
+  "theme": "공부",
+  "example": {
+   "zh": "我在读本科。",
+   "pinyin": "wǒ zài dú běn kē",
+   "ko": "저는 학부 과정을 다니고 있어요."
+  }
+ },
+ {
+  "id": 1172,
+  "simplified": "硕士",
+  "traditional": "碩士",
+  "pinyin": "shuò shì",
+  "numeric": "shuo4 shi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "석사",
+  "theme": "공부",
+  "example": {
+   "zh": "他硕士毕业了。",
+   "pinyin": "tā shuò shì bì yè le",
+   "ko": "그는 석사 과정을 졸업했어요."
+  }
+ },
+ {
+  "id": 1173,
+  "simplified": "博士",
+  "traditional": "博士",
+  "pinyin": "bó shì",
+  "numeric": "bo2 shi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "박사",
+  "theme": "공부",
+  "example": {
+   "zh": "她想读博士。",
+   "pinyin": "tā xiǎng dú bó shì",
+   "ko": "그녀는 박사 과정을 밟고 싶어해요."
+  }
+ },
+ {
+  "id": 1174,
+  "simplified": "研究生",
+  "traditional": "研究生",
+  "pinyin": "yán jiū shēng",
+  "numeric": "yan2 jiu1 sheng1",
+  "level": 4,
+  "pos": "n",
+  "korean": "대학원생",
+  "theme": "공부",
+  "example": {
+   "zh": "他是研究生。",
+   "pinyin": "tā shì yán jiū shēng",
+   "ko": "그는 대학원생이에요."
+  }
+ },
+ {
+  "id": 1175,
+  "simplified": "课程",
+  "traditional": "課程",
+  "pinyin": "kè chéng",
+  "numeric": "ke4 cheng2",
+  "level": 4,
+  "pos": "n",
+  "korean": "과정, 과목",
+  "theme": "공부",
+  "example": {
+   "zh": "这门课程很难。",
+   "pinyin": "zhè mén kè chéng hěn nán",
+   "ko": "이 과목은 어려워요."
+  }
+ },
+ {
+  "id": 1176,
+  "simplified": "课堂",
+  "traditional": "課堂",
+  "pinyin": "kè táng",
+  "numeric": "ke4 tang2",
+  "level": 4,
+  "pos": "n",
+  "korean": "수업, 교실",
+  "theme": "공부",
+  "example": {
+   "zh": "课堂上请说中文。",
+   "pinyin": "kè táng shàng qǐng shuō zhōng wén",
+   "ko": "수업 시간에는 중국어로 말하세요."
+  }
+ },
+ {
+  "id": 1177,
+  "simplified": "教师",
+  "traditional": "教師",
+  "pinyin": "jiào shī",
+  "numeric": "jiao4 shi1",
+  "level": 4,
+  "pos": "n",
+  "korean": "교사, 선생님",
+  "theme": "공부",
+  "example": {
+   "zh": "她是一名小学教师。",
+   "pinyin": "tā shì yì míng xiǎo xué jiào shī",
+   "ko": "그녀는 초등학교 교사예요."
+  }
+ },
+ {
+  "id": 1178,
+  "simplified": "教授",
+  "traditional": "教授",
+  "pinyin": "jiào shòu",
+  "numeric": "jiao4 shou4",
+  "level": 4,
+  "pos": "n",
+  "korean": "교수",
+  "theme": "공부",
+  "example": {
+   "zh": "这位教授很有名。",
+   "pinyin": "zhè wèi jiào shòu hěn yǒu míng",
+   "ko": "이 교수는 아주 유명해요."
+  }
+ },
+ {
+  "id": 1179,
+  "simplified": "教育",
+  "traditional": "教育",
+  "pinyin": "jiào yù",
+  "numeric": "jiao4 yu4",
+  "level": 4,
+  "pos": "n",
+  "korean": "교육",
+  "theme": "공부",
+  "example": {
+   "zh": "教育很重要。",
+   "pinyin": "jiào yù hěn zhòng yào",
+   "ko": "교육은 아주 중요해요."
+  }
+ },
+ {
+  "id": 1180,
+  "simplified": "报名",
+  "traditional": "報名",
+  "pinyin": "bào míng",
+  "numeric": "bao4 ming2",
+  "level": 4,
+  "pos": "v",
+  "korean": "신청하다, 등록하다",
+  "theme": "공부",
+  "example": {
+   "zh": "我想报名参加考试。",
+   "pinyin": "wǒ xiǎng bào míng cān jiā kǎo shì",
+   "ko": "시험에 응시 신청하고 싶어요."
+  }
+ },
+ {
+  "id": 1181,
+  "simplified": "笔试",
+  "traditional": "筆試",
+  "pinyin": "bǐ shì",
+  "numeric": "bi3 shi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "필기시험",
+  "theme": "공부",
+  "example": {
+   "zh": "明天上午有笔试。",
+   "pinyin": "míng tiān shàng wǔ yǒu bǐ shì",
+   "ko": "내일 오전에 필기시험이 있어요."
+  }
+ },
+ {
+  "id": 1182,
+  "simplified": "答案",
+  "traditional": "答案",
+  "pinyin": "dá àn",
+  "numeric": "da2 an4",
+  "level": 4,
+  "pos": "n",
+  "korean": "답안, 정답",
+  "theme": "공부",
+  "example": {
+   "zh": "这道题的答案是什么？",
+   "pinyin": "zhè dào tí de dá àn shì shén me",
+   "ko": "이 문제의 답이 뭐예요?"
+  }
+ },
+ {
+  "id": 1183,
+  "simplified": "作文",
+  "traditional": "作文",
+  "pinyin": "zuò wén",
+  "numeric": "zuo4 wen2",
+  "level": 4,
+  "pos": "n",
+  "korean": "작문, 글짓기",
+  "theme": "공부",
+  "example": {
+   "zh": "今天的作文题目是什么？",
+   "pinyin": "jīn tiān de zuò wén tí mù shì shén me",
+   "ko": "오늘 작문 주제가 뭐예요?"
+  }
+ },
+ {
+  "id": 1184,
+  "simplified": "预习",
+  "traditional": "預習",
+  "pinyin": "yù xí",
+  "numeric": "yu4 xi2",
+  "level": 4,
+  "pos": "v",
+  "korean": "예습하다",
+  "theme": "공부",
+  "example": {
+   "zh": "上课前要预习。",
+   "pinyin": "shàng kè qián yào yù xí",
+   "ko": "수업 전에 예습해야 해요."
+  }
+ },
+ {
+  "id": 1185,
+  "simplified": "自习",
+  "traditional": "自習",
+  "pinyin": "zì xí",
+  "numeric": "zi4 xi2",
+  "level": 4,
+  "pos": "v",
+  "korean": "자습하다",
+  "theme": "공부",
+  "example": {
+   "zh": "我晚上在图书馆自习。",
+   "pinyin": "wǒ wǎn shang zài tú shū guǎn zì xí",
+   "ko": "저는 저녁에 도서관에서 자습해요."
+  }
+ },
+ {
+  "id": 1186,
+  "simplified": "自学",
+  "traditional": "自學",
+  "pinyin": "zì xué",
+  "numeric": "zi4 xue2",
+  "level": 4,
+  "pos": "v",
+  "korean": "독학하다",
+  "theme": "공부",
+  "example": {
+   "zh": "我在自学中文。",
+   "pinyin": "wǒ zài zì xué zhōng wén",
+   "ko": "저는 중국어를 독학하고 있어요."
+  }
+ },
+ {
+  "id": 1187,
+  "simplified": "语法",
+  "traditional": "語法",
+  "pinyin": "yǔ fǎ",
+  "numeric": "yu3 fa3",
+  "level": 4,
+  "pos": "n",
+  "korean": "문법",
+  "theme": "문법",
+  "example": {
+   "zh": "中文语法不难。",
+   "pinyin": "zhōng wén yǔ fǎ bù nán",
+   "ko": "중국어 문법은 어렵지 않아요."
+  }
+ },
+ {
+  "id": 1188,
+  "simplified": "口语",
+  "traditional": "口語",
+  "pinyin": "kǒu yǔ",
+  "numeric": "kou3 yu3",
+  "level": 4,
+  "pos": "n",
+  "korean": "회화, 구어",
+  "theme": "공부",
+  "example": {
+   "zh": "我想练习口语。",
+   "pinyin": "wǒ xiǎng liàn xí kǒu yǔ",
+   "ko": "회화를 연습하고 싶어요."
+  }
+ },
+ {
+  "id": 1189,
+  "simplified": "普通话",
+  "traditional": "普通話",
+  "pinyin": "pǔ tōng huà",
+  "numeric": "pu3 tong1 hua4",
+  "level": 4,
+  "pos": "n",
+  "korean": "표준 중국어, 보통화",
+  "theme": "공부",
+  "example": {
+   "zh": "她的普通话很好。",
+   "pinyin": "tā de pǔ tōng huà hěn hǎo",
+   "ko": "그녀의 표준 중국어는 아주 좋아요."
+  }
+ },
+ {
+  "id": 1190,
+  "simplified": "听力",
+  "traditional": "聽力",
+  "pinyin": "tīng lì",
+  "numeric": "ting1 li4",
+  "level": 4,
+  "pos": "n",
+  "korean": "듣기, 청취력",
+  "theme": "공부",
+  "example": {
+   "zh": "听力是我最弱的部分。",
+   "pinyin": "tīng lì shì wǒ zuì ruò de bù fen",
+   "ko": "듣기가 제일 약한 부분이에요."
+  }
+ },
+ {
+  "id": 1191,
+  "simplified": "流利",
+  "traditional": "流利",
+  "pinyin": "liú lì",
+  "numeric": "liu2 li4",
+  "level": 4,
+  "pos": "a",
+  "korean": "유창하다",
+  "theme": "공부",
+  "example": {
+   "zh": "他中文说得很流利。",
+   "pinyin": "tā zhōng wén shuō de hěn liú lì",
+   "ko": "그는 중국어를 아주 유창하게 해요."
+  }
+ },
+ {
+  "id": 1192,
+  "simplified": "翻译",
+  "traditional": "翻譯",
+  "pinyin": "fān yì",
+  "numeric": "fan1 yi4",
+  "level": 4,
+  "pos": "v",
+  "korean": "번역하다, 통역하다",
+  "theme": "공부",
+  "example": {
+   "zh": "请你翻译这句话。",
+   "pinyin": "qǐng nǐ fān yì zhè jù huà",
+   "ko": "이 문장을 번역해 주세요."
+  }
+ },
+ {
+  "id": 1193,
+  "simplified": "知识",
+  "traditional": "知識",
+  "pinyin": "zhī shi",
+  "numeric": "zhi1 shi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "지식",
+  "theme": "공부",
+  "example": {
+   "zh": "他的知识很丰富。",
+   "pinyin": "tā de zhī shi hěn fēng fù",
+   "ko": "그의 지식은 아주 풍부해요."
+  }
+ },
+ {
+  "id": 1194,
+  "simplified": "风景",
+  "traditional": "風景",
+  "pinyin": "fēng jǐng",
+  "numeric": "feng1 jing3",
+  "level": 4,
+  "pos": "n",
+  "korean": "풍경, 경치",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这里的风景很美。",
+   "pinyin": "zhè lǐ de fēng jǐng hěn měi",
+   "ko": "여기 풍경이 아주 아름다워요."
+  }
+ },
+ {
+  "id": 1195,
+  "simplified": "景点",
+  "traditional": "景點",
+  "pinyin": "jǐng diǎn",
+  "numeric": "jing3 dian3",
+  "level": 4,
+  "pos": "n",
+  "korean": "관광지, 명소",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这个景点很有名。",
+   "pinyin": "zhè ge jǐng diǎn hěn yǒu míng",
+   "ko": "이 관광지는 아주 유명해요."
+  }
+ },
+ {
+  "id": 1196,
+  "simplified": "景区",
+  "traditional": "景區",
+  "pinyin": "jǐng qū",
+  "numeric": "jing3 qu1",
+  "level": 4,
+  "pos": "n",
+  "korean": "관광 구역, 관광지 일대",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "景区里不能开车。",
+   "pinyin": "jǐng qū lǐ bù néng kāi chē",
+   "ko": "관광 구역 안에서는 차를 몰 수 없어요."
+  }
+ },
+ {
+  "id": 1197,
+  "simplified": "植物",
+  "traditional": "植物",
+  "pinyin": "zhí wù",
+  "numeric": "zhi2 wu4",
+  "level": 4,
+  "pos": "n",
+  "korean": "식물",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这些植物很好看。",
+   "pinyin": "zhè xiē zhí wù hěn hǎo kàn",
+   "ko": "이 식물들은 보기 좋아요."
+  }
+ },
+ {
+  "id": 1198,
+  "simplified": "阳光",
+  "traditional": "陽光",
+  "pinyin": "yáng guāng",
+  "numeric": "yang2 guang1",
+  "level": 4,
+  "pos": "n",
+  "korean": "햇빛, 햇살",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "今天的阳光很好。",
+   "pinyin": "jīn tiān de yáng guāng hěn hǎo",
+   "ko": "오늘 햇빛이 좋아요."
+  }
+ },
+ {
+  "id": 1199,
+  "simplified": "空气",
+  "traditional": "空氣",
+  "pinyin": "kōng qì",
+  "numeric": "kong1 qi4",
+  "level": 4,
+  "pos": "n",
+  "korean": "공기",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这里空气很新鲜。",
+   "pinyin": "zhè lǐ kōng qì hěn xīn xiān",
+   "ko": "여기 공기가 아주 신선해요."
+  }
+ },
+ {
+  "id": 1200,
+  "simplified": "大自然",
+  "traditional": "大自然",
+  "pinyin": "dà zì rán",
+  "numeric": "da4 zi4 ran2",
+  "level": 4,
+  "pos": "n",
+  "korean": "대자연",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我想去大自然里走走。",
+   "pinyin": "wǒ xiǎng qù dà zì rán lǐ zǒu zǒu",
+   "ko": "대자연 속을 좀 걷고 싶어요."
+  }
+ },
+ {
+  "id": 1201,
+  "simplified": "寒冷",
+  "traditional": "寒冷",
+  "pinyin": "hán lěng",
+  "numeric": "han2 leng3",
+  "level": 4,
+  "pos": "a",
+  "korean": "춥다, 혹독하게 차갑다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这里的冬天很寒冷。",
+   "pinyin": "zhè lǐ de dōng tiān hěn hán lěng",
+   "ko": "여기 겨울은 아주 추워요."
+  }
+ },
+ {
+  "id": 1202,
+  "simplified": "暖和",
+  "traditional": "暖和",
+  "pinyin": "nuǎn huo",
+  "numeric": "nuan3 huo5",
+  "level": 4,
+  "pos": "a",
+  "korean": "따뜻하다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "今天比昨天暖和。",
+   "pinyin": "jīn tiān bǐ zuó tiān nuǎn huo",
+   "ko": "오늘이 어제보다 따뜻해요."
+  }
+ },
+ {
+  "id": 1203,
+  "simplified": "降温",
+  "traditional": "降溫",
+  "pinyin": "jiàng wēn",
+  "numeric": "jiang4 wen1",
+  "level": 4,
+  "pos": "v",
+  "korean": "기온이 내려가다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "明天要降温。",
+   "pinyin": "míng tiān yào jiàng wēn",
+   "ko": "내일 기온이 내려가요."
+  }
+ },
+ {
+  "id": 1204,
+  "simplified": "气候",
+  "traditional": "氣候",
+  "pinyin": "qì hòu",
+  "numeric": "qi4 hou4",
+  "level": 4,
+  "pos": "n",
+  "korean": "기후",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这里的气候很好。",
+   "pinyin": "zhè lǐ de qì hòu hěn hǎo",
+   "ko": "여기 기후는 아주 좋아요."
+  }
+ },
+ {
+  "id": 1205,
+  "simplified": "污染",
+  "traditional": "污染",
+  "pinyin": "wū rǎn",
+  "numeric": "wu1 ran3",
+  "level": 4,
+  "pos": "n",
+  "korean": "오염, 오염시키다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "空气污染很严重。",
+   "pinyin": "kōng qì wū rǎn hěn yán zhòng",
+   "ko": "대기 오염이 아주 심해요."
+  }
+ },
+ {
+  "id": 1206,
+  "simplified": "环保",
+  "traditional": "環保",
+  "pinyin": "huán bǎo",
+  "numeric": "huan2 bao3",
+  "level": 4,
+  "pos": "n",
+  "korean": "환경 보호, 친환경",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这家公司很重视环保。",
+   "pinyin": "zhè jiā gōng sī hěn zhòng shì huán bǎo",
+   "ko": "이 회사는 환경 보호를 중시해요."
+  }
+ },
+ {
+  "id": 1207,
+  "simplified": "保护",
+  "traditional": "保護",
+  "pinyin": "bǎo hù",
+  "numeric": "bao3 hu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "보호하다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我们要保护环境。",
+   "pinyin": "wǒ men yào bǎo hù huán jìng",
+   "ko": "우리는 환경을 보호해야 해요."
+  }
+ },
+ {
+  "id": 1208,
+  "simplified": "旅行",
+  "traditional": "旅行",
+  "pinyin": "lǚ xíng",
+  "numeric": "lv3 xing2",
+  "level": 4,
+  "pos": "v",
+  "korean": "여행하다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我喜欢一个人旅行。",
+   "pinyin": "wǒ xǐ huan yí gè rén lǚ xíng",
+   "ko": "저는 혼자 여행하는 걸 좋아해요."
+  }
+ },
+ {
+  "id": 1209,
+  "simplified": "旅馆",
+  "traditional": "旅館",
+  "pinyin": "lǚ guǎn",
+  "numeric": "lv3 guan3",
+  "level": 4,
+  "pos": "n",
+  "korean": "여관, 작은 호텔",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我们住在一家小旅馆。",
+   "pinyin": "wǒ men zhù zài yì jiā xiǎo lǚ guǎn",
+   "ko": "우리는 작은 여관에 묵었어요."
+  }
+ },
+ {
+  "id": 1210,
+  "simplified": "入住",
+  "traditional": "入住",
+  "pinyin": "rù zhù",
+  "numeric": "ru4 zhu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "체크인하다, 입주하다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我想现在入住。",
+   "pinyin": "wǒ xiǎng xiàn zài rù zhù",
+   "ko": "지금 체크인하고 싶어요."
+  }
+ },
+ {
+  "id": 1211,
+  "simplified": "参观",
+  "traditional": "參觀",
+  "pinyin": "cān guān",
+  "numeric": "can1 guan1",
+  "level": 4,
+  "pos": "v",
+  "korean": "참관하다, 구경하다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我想参观这个博物馆。",
+   "pinyin": "wǒ xiǎng cān guān zhè ge bó wù guǎn",
+   "ko": "이 박물관을 참관하고 싶어요."
+  }
+ },
+ {
+  "id": 1212,
+  "simplified": "逛",
+  "traditional": "逛",
+  "pinyin": "guàng",
+  "numeric": "guang4",
+  "level": 4,
+  "pos": "v",
+  "korean": "거닐다, 둘러보다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "我们逛逛这条街吧。",
+   "pinyin": "wǒ men guàng guàng zhè tiáo jiē ba",
+   "ko": "이 거리 좀 둘러봐요."
+  }
+ },
+ {
+  "id": 1213,
+  "simplified": "散步",
+  "traditional": "散步",
+  "pinyin": "sàn bù",
+  "numeric": "san4 bu4",
+  "level": 4,
+  "pos": "v",
+  "korean": "산책하다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "饭后我们去散步。",
+   "pinyin": "fàn hòu wǒ men qù sàn bù",
+   "ko": "식사 후에 우리 산책해요."
+  }
+ },
+ {
+  "id": 1214,
+  "simplified": "拍",
+  "traditional": "拍",
+  "pinyin": "pāi",
+  "numeric": "pai1",
+  "level": 4,
+  "pos": "v",
+  "korean": "(사진을) 찍다, 두드리다",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "请帮我拍一张照片。",
+   "pinyin": "qǐng bāng wǒ pāi yì zhāng zhào piàn",
+   "ko": "사진 한 장 찍어 주세요."
+  }
+ },
+ {
+  "id": 1215,
+  "simplified": "图片",
+  "traditional": "圖片",
+  "pinyin": "tú piàn",
+  "numeric": "tu2 pian4",
+  "level": 4,
+  "pos": "n",
+  "korean": "사진, 그림",
+  "theme": "자연·여가",
+  "example": {
+   "zh": "这张图片很好看。",
+   "pinyin": "zhè zhāng tú piàn hěn hǎo kàn",
+   "ko": "이 사진은 보기 좋아요."
+  }
+ },
+ {
+  "id": 1216,
+  "simplified": "紧张",
+  "traditional": "緊張",
+  "pinyin": "jǐn zhāng",
+  "numeric": "jin3 zhang1",
+  "level": 4,
+  "pos": "a",
+  "korean": "긴장되다, 팽팽하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "考试前我很紧张。",
+   "pinyin": "kǎo shì qián wǒ hěn jǐn zhāng",
+   "ko": "시험 전에 저는 아주 긴장돼요."
+  }
+ },
+ {
+  "id": 1217,
+  "simplified": "感动",
+  "traditional": "感動",
+  "pinyin": "gǎn dòng",
+  "numeric": "gan3 dong4",
+  "level": 4,
+  "pos": "v",
+  "korean": "감동하다, 감동시키다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "这部电影让我很感动。",
+   "pinyin": "zhè bù diàn yǐng ràng wǒ hěn gǎn dòng",
+   "ko": "이 영화는 저를 아주 감동시켰어요."
+  }
+ },
+ {
+  "id": 1218,
+  "simplified": "感觉",
+  "traditional": "感覺",
+  "pinyin": "gǎn jué",
+  "numeric": "gan3 jue2",
+  "level": 4,
+  "pos": "v",
+  "korean": "느끼다, 느낌",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我感觉有点累。",
+   "pinyin": "wǒ gǎn jué yǒu diǎn lèi",
+   "ko": "저는 좀 피곤한 것 같아요."
+  }
+ },
+ {
+  "id": 1219,
+  "simplified": "心情",
+  "traditional": "心情",
+  "pinyin": "xīn qíng",
+  "numeric": "xin1 qing2",
+  "level": 4,
+  "pos": "n",
+  "korean": "기분, 심정",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "今天心情很好。",
+   "pinyin": "jīn tiān xīn qíng hěn hǎo",
+   "ko": "오늘 기분이 아주 좋아요."
+  }
+ },
+ {
+  "id": 1220,
+  "simplified": "性格",
+  "traditional": "性格",
+  "pinyin": "xìng gé",
+  "numeric": "xing4 ge2",
+  "level": 4,
+  "pos": "n",
+  "korean": "성격",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他的性格很开朗。",
+   "pinyin": "tā de xìng gé hěn kāi lǎng",
+   "ko": "그의 성격은 아주 밝아요."
+  }
+ },
+ {
+  "id": 1221,
+  "simplified": "态度",
+  "traditional": "態度",
+  "pinyin": "tài du",
+  "numeric": "tai4 du5",
+  "level": 4,
+  "pos": "n",
+  "korean": "태도",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他的态度不太好。",
+   "pinyin": "tā de tài du bú tài hǎo",
+   "ko": "그의 태도가 좀 안 좋아요."
+  }
+ },
+ {
+  "id": 1222,
+  "simplified": "印象",
+  "traditional": "印象",
+  "pinyin": "yìn xiàng",
+  "numeric": "yin4 xiang4",
+  "level": 4,
+  "pos": "n",
+  "korean": "인상",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他给我留下了很好的印象。",
+   "pinyin": "tā gěi wǒ liú xià le hěn hǎo de yìn xiàng",
+   "ko": "그는 저에게 좋은 인상을 남겼어요."
+  }
+ },
+ {
+  "id": 1223,
+  "simplified": "想法",
+  "traditional": "想法",
+  "pinyin": "xiǎng fǎ",
+  "numeric": "xiang3 fa3",
+  "level": 4,
+  "pos": "n",
+  "korean": "생각, 착상",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "你的想法很好。",
+   "pinyin": "nǐ de xiǎng fǎ hěn hǎo",
+   "ko": "당신 생각이 좋아요."
+  }
+ },
+ {
+  "id": 1224,
+  "simplified": "意见",
+  "traditional": "意見",
+  "pinyin": "yì jiàn",
+  "numeric": "yi4 jian4",
+  "level": 4,
+  "pos": "n",
+  "korean": "의견",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我有一些意见。",
+   "pinyin": "wǒ yǒu yì xiē yì jiàn",
+   "ko": "저는 의견이 좀 있어요."
+  }
+ },
+ {
+  "id": 1225,
+  "simplified": "主意",
+  "traditional": "主意",
+  "pinyin": "zhǔ yi",
+  "numeric": "zhu3 yi5",
+  "level": 4,
+  "pos": "n",
+  "korean": "생각, 꾀, 계획",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "这个主意不错。",
+   "pinyin": "zhè ge zhǔ yi bú cuò",
+   "ko": "이 생각 좋네요."
+  }
+ },
+ {
+  "id": 1226,
+  "simplified": "梦想",
+  "traditional": "夢想",
+  "pinyin": "mèng xiǎng",
+  "numeric": "meng4 xiang3",
+  "level": 4,
+  "pos": "n",
+  "korean": "꿈, 이상",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我的梦想是当老师。",
+   "pinyin": "wǒ de mèng xiǎng shì dāng lǎo shī",
+   "ko": "제 꿈은 선생님이 되는 거예요."
+  }
+ },
+ {
+  "id": 1227,
+  "simplified": "理想",
+  "traditional": "理想",
+  "pinyin": "lǐ xiǎng",
+  "numeric": "li3 xiang3",
+  "level": 4,
+  "pos": "n",
+  "korean": "이상, 소망",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他的理想是当医生。",
+   "pinyin": "tā de lǐ xiǎng shì dāng yī shēng",
+   "ko": "그의 이상은 의사가 되는 거예요."
+  }
+ },
+ {
+  "id": 1228,
+  "simplified": "目标",
+  "traditional": "目標",
+  "pinyin": "mù biāo",
+  "numeric": "mu4 biao1",
+  "level": 4,
+  "pos": "n",
+  "korean": "목표",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我的目标是考过四级。",
+   "pinyin": "wǒ de mù biāo shì kǎo guò sì jí",
+   "ko": "제 목표는 4급 시험에 합격하는 거예요."
+  }
+ },
+ {
+  "id": 1229,
+  "simplified": "目的",
+  "traditional": "目的",
+  "pinyin": "mù dì",
+  "numeric": "mu4 di4",
+  "level": 4,
+  "pos": "n",
+  "korean": "목적",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "你来这里的目的是什么？",
+   "pinyin": "nǐ lái zhè lǐ de mù dì shì shén me",
+   "ko": "여기 온 목적이 뭐예요?"
+  }
+ },
+ {
+  "id": 1230,
+  "simplified": "信心",
+  "traditional": "信心",
+  "pinyin": "xìn xīn",
+  "numeric": "xin4 xin1",
+  "level": 4,
+  "pos": "n",
+  "korean": "자신감, 신념",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我对自己有信心。",
+   "pinyin": "wǒ duì zì jǐ yǒu xìn xīn",
+   "ko": "저는 저 자신에 대한 자신감이 있어요."
+  }
+ },
+ {
+  "id": 1231,
+  "simplified": "自信",
+  "traditional": "自信",
+  "pinyin": "zì xìn",
+  "numeric": "zi4 xin4",
+  "level": 4,
+  "pos": "a",
+  "korean": "자신 있다, 자신만만하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他很自信。",
+   "pinyin": "tā hěn zì xìn",
+   "ko": "그는 아주 자신만만해요."
+  }
+ },
+ {
+  "id": 1232,
+  "simplified": "耐心",
+  "traditional": "耐心",
+  "pinyin": "nài xīn",
+  "numeric": "nai4 xin1",
+  "level": 4,
+  "pos": "n",
+  "korean": "인내심, 참을성",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "学语言要有耐心。",
+   "pinyin": "xué yǔ yán yào yǒu nài xīn",
+   "ko": "언어를 배우려면 인내심이 있어야 해요."
+  }
+ },
+ {
+  "id": 1233,
+  "simplified": "细心",
+  "traditional": "細心",
+  "pinyin": "xì xīn",
+  "numeric": "xi4 xin1",
+  "level": 4,
+  "pos": "a",
+  "korean": "세심하다, 꼼꼼하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "她很细心。",
+   "pinyin": "tā hěn xì xīn",
+   "ko": "그녀는 아주 세심해요."
+  }
+ },
+ {
+  "id": 1234,
+  "simplified": "粗心",
+  "traditional": "粗心",
+  "pinyin": "cū xīn",
+  "numeric": "cu1 xin1",
+  "level": 4,
+  "pos": "a",
+  "korean": "부주의하다, 덜렁대다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我太粗心了。",
+   "pinyin": "wǒ tài cū xīn le",
+   "ko": "제가 너무 부주의했어요."
+  }
+ },
+ {
+  "id": 1235,
+  "simplified": "仔细",
+  "traditional": "仔細",
+  "pinyin": "zǐ xì",
+  "numeric": "zi3 xi4",
+  "level": 4,
+  "pos": "a",
+  "korean": "자세하다, 꼼꼼하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "请仔细看一下。",
+   "pinyin": "qǐng zǐ xì kàn yí xià",
+   "ko": "꼼꼼히 좀 봐 주세요."
+  }
+ },
+ {
+  "id": 1236,
+  "simplified": "冷静",
+  "traditional": "冷靜",
+  "pinyin": "lěng jìng",
+  "numeric": "leng3 jing4",
+  "level": 4,
+  "pos": "a",
+  "korean": "침착하다, 냉정하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "请冷静一点。",
+   "pinyin": "qǐng lěng jìng yì diǎn",
+   "ko": "좀 침착하세요."
+  }
+ },
+ {
+  "id": 1237,
+  "simplified": "放松",
+  "traditional": "放鬆",
+  "pinyin": "fàng sōng",
+  "numeric": "fang4 song1",
+  "level": 4,
+  "pos": "v",
+  "korean": "긴장을 풀다, 느슨하게 하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "周末好好放松一下。",
+   "pinyin": "zhōu mò hǎo hǎo fàng sōng yí xià",
+   "ko": "주말에 푹 쉬면서 긴장을 풀어요."
+  }
+ },
+ {
+  "id": 1238,
+  "simplified": "轻松",
+  "traditional": "輕鬆",
+  "pinyin": "qīng sōng",
+  "numeric": "qing1 song1",
+  "level": 4,
+  "pos": "a",
+  "korean": "편안하다, 가뿐하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "今天工作很轻松。",
+   "pinyin": "jīn tiān gōng zuò hěn qīng sōng",
+   "ko": "오늘 일은 아주 편했어요."
+  }
+ },
+ {
+  "id": 1239,
+  "simplified": "愉快",
+  "traditional": "愉快",
+  "pinyin": "yú kuài",
+  "numeric": "yu2 kuai4",
+  "level": 4,
+  "pos": "a",
+  "korean": "유쾌하다, 즐겁다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "祝你旅途愉快。",
+   "pinyin": "zhù nǐ lǚ tú yú kuài",
+   "ko": "즐거운 여행 되세요."
+  }
+ },
+ {
+  "id": 1240,
+  "simplified": "幸福",
+  "traditional": "幸福",
+  "pinyin": "xìng fú",
+  "numeric": "xing4 fu2",
+  "level": 4,
+  "pos": "n",
+  "korean": "행복, 행복하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他们一家人很幸福。",
+   "pinyin": "tā men yì jiā rén hěn xìng fú",
+   "ko": "그들 가족은 아주 행복해요."
+  }
+ },
+ {
+  "id": 1241,
+  "simplified": "难忘",
+  "traditional": "難忘",
+  "pinyin": "nán wàng",
+  "numeric": "nan2 wang4",
+  "level": 4,
+  "pos": "a",
+  "korean": "잊을 수 없다, 잊히지 않다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "这次旅行很难忘。",
+   "pinyin": "zhè cì lǚ xíng hěn nán wàng",
+   "ko": "이번 여행은 잊을 수 없어요."
+  }
+ },
+ {
+  "id": 1242,
+  "simplified": "无聊",
+  "traditional": "無聊",
+  "pinyin": "wú liáo",
+  "numeric": "wu2 liao2",
+  "level": 4,
+  "pos": "a",
+  "korean": "지루하다, 심심하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "一个人在家很无聊。",
+   "pinyin": "yí gè rén zài jiā hěn wú liáo",
+   "ko": "혼자 집에 있으면 아주 심심해요."
+  }
+ },
+ {
+  "id": 1243,
+  "simplified": "有趣",
+  "traditional": "有趣",
+  "pinyin": "yǒu qù",
+  "numeric": "you3 qu4",
+  "level": 4,
+  "pos": "a",
+  "korean": "재미있다, 흥미롭다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "这本书很有趣。",
+   "pinyin": "zhè běn shū hěn yǒu qù",
+   "ko": "이 책은 아주 재미있어요."
+  }
+ },
+ {
+  "id": 1244,
+  "simplified": "开玩笑",
+  "traditional": "開玩笑",
+  "pinyin": "kāi wán xiào",
+  "numeric": "kai1 wan2 xiao4",
+  "level": 4,
+  "pos": "v",
+  "korean": "농담하다, 장난하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "别开玩笑，我在说真的。",
+   "pinyin": "bié kāi wán xiào wǒ zài shuō zhēn de",
+   "ko": "농담하지 마요, 진심이에요."
+  }
+ },
+ {
+  "id": 1245,
+  "simplified": "勇敢",
+  "traditional": "勇敢",
+  "pinyin": "yǒng gǎn",
+  "numeric": "yong3 gan3",
+  "level": 4,
+  "pos": "a",
+  "korean": "용감하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "她很勇敢。",
+   "pinyin": "tā hěn yǒng gǎn",
+   "ko": "그녀는 아주 용감해요."
+  }
+ },
+ {
+  "id": 1246,
+  "simplified": "诚实",
+  "traditional": "誠實",
+  "pinyin": "chéng shí",
+  "numeric": "cheng2 shi2",
+  "level": 4,
+  "pos": "a",
+  "korean": "정직하다, 솔직하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "他是个诚实的人。",
+   "pinyin": "tā shì gè chéng shí de rén",
+   "ko": "그는 정직한 사람이에요."
+  }
+ },
+ {
+  "id": 1247,
+  "simplified": "失望",
+  "traditional": "失望",
+  "pinyin": "shī wàng",
+  "numeric": "shi1 wang4",
+  "level": 4,
+  "pos": "a",
+  "korean": "실망하다, 실망스럽다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "这个结果让我很失望。",
+   "pinyin": "zhè ge jié guǒ ràng wǒ hěn shī wàng",
+   "ko": "이 결과에 저는 아주 실망했어요."
+  }
+ },
+ {
+  "id": 1248,
+  "simplified": "后悔",
+  "traditional": "後悔",
+  "pinyin": "hòu huǐ",
+  "numeric": "hou4 hui3",
+  "level": 4,
+  "pos": "v",
+  "korean": "후회하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我后悔没早点儿学中文。",
+   "pinyin": "wǒ hòu huǐ méi zǎo diǎn ér xué zhōng wén",
+   "ko": "중국어를 일찍 배우지 않은 게 후회돼요."
+  }
+ },
+ {
+  "id": 1249,
+  "simplified": "烦恼",
+  "traditional": "煩惱",
+  "pinyin": "fán nǎo",
+  "numeric": "fan2 nao3",
+  "level": 4,
+  "pos": "n",
+  "korean": "고민, 번뇌",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "最近工作上的烦恼很多。",
+   "pinyin": "zuì jìn gōng zuò shàng de fán nǎo hěn duō",
+   "ko": "요즘 일 때문에 고민이 많아요."
+  }
+ },
+ {
+  "id": 1250,
+  "simplified": "伤心",
+  "traditional": "傷心",
+  "pinyin": "shāng xīn",
+  "numeric": "shang1 xin1",
+  "level": 4,
+  "pos": "a",
+  "korean": "슬프다, 마음 아프다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "她看起来很伤心。",
+   "pinyin": "tā kàn qǐ lái hěn shāng xīn",
+   "ko": "그녀는 아주 슬퍼 보여요."
+  }
+ },
+ {
+  "id": 1251,
+  "simplified": "怀疑",
+  "traditional": "懷疑",
+  "pinyin": "huái yí",
+  "numeric": "huai2 yi2",
+  "level": 4,
+  "pos": "v",
+  "korean": "의심하다, 의문을 품다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我有点怀疑他的话。",
+   "pinyin": "wǒ yǒu diǎn huái yí tā de huà",
+   "ko": "저는 그의 말을 좀 의심해요."
+  }
+ },
+ {
+  "id": 1252,
+  "simplified": "讨厌",
+  "traditional": "討厭",
+  "pinyin": "tǎo yàn",
+  "numeric": "tao3 yan4",
+  "level": 4,
+  "pos": "v",
+  "korean": "싫어하다, 밉다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "我讨厌下雨天。",
+   "pinyin": "wǒ tǎo yàn xià yǔ tiān",
+   "ko": "저는 비 오는 날이 싫어요."
+  }
+ },
+ {
+  "id": 1253,
+  "simplified": "鼓励",
+  "traditional": "鼓勵",
+  "pinyin": "gǔ lì",
+  "numeric": "gu3 li4",
+  "level": 4,
+  "pos": "v",
+  "korean": "격려하다, 북돋우다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "老师鼓励我们多说中文。",
+   "pinyin": "lǎo shī gǔ lì wǒ men duō shuō zhōng wén",
+   "ko": "선생님이 우리에게 중국어를 많이 말하라고 격려했어요."
+  }
+ },
+ {
+  "id": 1254,
+  "simplified": "表扬",
+  "traditional": "表揚",
+  "pinyin": "biǎo yáng",
+  "numeric": "biao3 yang2",
+  "level": 4,
+  "pos": "v",
+  "korean": "칭찬하다, 표창하다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "老师表扬了他。",
+   "pinyin": "lǎo shī biǎo yáng le tā",
+   "ko": "선생님이 그를 칭찬했어요."
+  }
+ },
+ {
+  "id": 1255,
+  "simplified": "批评",
+  "traditional": "批評",
+  "pinyin": "pī píng",
+  "numeric": "pi1 ping2",
+  "level": 4,
+  "pos": "v",
+  "korean": "비판하다, 꾸짖다",
+  "theme": "마음·상태",
+  "example": {
+   "zh": "妈妈批评了我。",
+   "pinyin": "mā ma pī píng le wǒ",
+   "ko": "엄마가 저를 꾸짖었어요."
+  }
+ },
+ {
+  "id": 1256,
+  "simplified": "并且",
+  "traditional": "並且",
+  "pinyin": "bìng qiě",
+  "numeric": "bing4 qie3",
+  "level": 4,
+  "pos": "c",
+  "korean": "게다가, ~하고 또",
+  "theme": "문법",
+  "example": {
+   "zh": "这个便宜，并且很好吃。",
+   "pinyin": "zhè ge pián yi bìng qiě hěn hǎo chī",
+   "ko": "이건 싸고 게다가 맛있어요."
+  }
+ },
+ {
+  "id": 1257,
+  "simplified": "不仅",
+  "traditional": "不僅",
+  "pinyin": "bù jǐn",
+  "numeric": "bu4 jin3",
+  "level": 4,
+  "pos": "c",
+  "korean": "~뿐만 아니라",
+  "theme": "문법",
+  "example": {
+   "zh": "他不仅会说中文，还会说日语。",
+   "pinyin": "tā bù jǐn huì shuō zhōng wén hái huì shuō rì yǔ",
+   "ko": "그는 중국어뿐만 아니라 일본어도 해요."
+  }
+ },
+ {
+  "id": 1258,
+  "simplified": "不管",
+  "traditional": "不管",
+  "pinyin": "bù guǎn",
+  "numeric": "bu4 guan3",
+  "level": 4,
+  "pos": "c",
+  "korean": "~에 관계없이, ~하든",
+  "theme": "문법",
+  "example": {
+   "zh": "不管天气怎么样，我都要去。",
+   "pinyin": "bù guǎn tiān qì zěn me yàng wǒ dōu yào qù",
+   "ko": "날씨가 어떻든 저는 가야 해요."
+  }
+ },
+ {
+  "id": 1259,
+  "simplified": "无论",
+  "traditional": "無論",
+  "pinyin": "wú lùn",
+  "numeric": "wu2 lun4",
+  "level": 4,
+  "pos": "c",
+  "korean": "~을 막론하고, ~하든지",
+  "theme": "문법",
+  "example": {
+   "zh": "无论什么时候都可以。",
+   "pinyin": "wú lùn shén me shí hou dōu kě yǐ",
+   "ko": "언제든지 괜찮아요."
+  }
+ },
+ {
+  "id": 1260,
+  "simplified": "即使",
+  "traditional": "即使",
+  "pinyin": "jí shǐ",
+  "numeric": "ji2 shi3",
+  "level": 4,
+  "pos": "c",
+  "korean": "설령 ~하더라도",
+  "theme": "문법",
+  "example": {
+   "zh": "即使下雨我也去。",
+   "pinyin": "jí shǐ xià yǔ wǒ yě qù",
+   "ko": "비가 와도 저는 가요."
+  }
+ },
+ {
+  "id": 1261,
+  "simplified": "既然",
+  "traditional": "既然",
+  "pinyin": "jì rán",
+  "numeric": "ji4 ran2",
+  "level": 4,
+  "pos": "c",
+  "korean": "~인 이상, ~했으니",
+  "theme": "문법",
+  "example": {
+   "zh": "既然来了，就多坐一会儿。",
+   "pinyin": "jì rán lái le jiù duō zuò yí huì er",
+   "ko": "왔으니 좀 더 앉아 있어요."
+  }
+ },
+ {
+  "id": 1262,
+  "simplified": "尽管",
+  "traditional": "儘管",
+  "pinyin": "jǐn guǎn",
+  "numeric": "jin3 guan3",
+  "level": 4,
+  "pos": "c",
+  "korean": "비록 ~지만, ~에도 불구하고",
+  "theme": "문법",
+  "example": {
+   "zh": "尽管很累，他还是做完了。",
+   "pinyin": "jǐn guǎn hěn lèi tā hái shì zuò wán le",
+   "ko": "비록 힘들었지만 그는 끝까지 해냈어요."
+  }
+ },
+ {
+  "id": 1263,
+  "simplified": "否则",
+  "traditional": "否則",
+  "pinyin": "fǒu zé",
+  "numeric": "fou3 ze2",
+  "level": 4,
+  "pos": "c",
+  "korean": "그렇지 않으면, 아니면",
+  "theme": "문법",
+  "example": {
+   "zh": "快点走，否则会迟到。",
+   "pinyin": "kuài diǎn zǒu fǒu zé huì chí dào",
+   "ko": "빨리 가요, 안 그러면 늦어요."
+  }
+ },
+ {
+  "id": 1264,
+  "simplified": "由于",
+  "traditional": "由於",
+  "pinyin": "yóu yú",
+  "numeric": "you2 yu2",
+  "level": 4,
+  "pos": "p",
+  "korean": "~ 때문에, ~로 인해",
+  "theme": "문법",
+  "example": {
+   "zh": "由于下雨，比赛取消了。",
+   "pinyin": "yóu yú xià yǔ bǐ sài qǔ xiāo le",
+   "ko": "비 때문에 시합이 취소됐어요."
+  }
+ },
+ {
+  "id": 1265,
+  "simplified": "因此",
+  "traditional": "因此",
+  "pinyin": "yīn cǐ",
+  "numeric": "yin1 ci3",
+  "level": 4,
+  "pos": "c",
+  "korean": "따라서, 그래서",
+  "theme": "문법",
+  "example": {
+   "zh": "他生病了，因此没来。",
+   "pinyin": "tā shēng bìng le yīn cǐ méi lái",
+   "ko": "그가 아파서 오지 않았어요."
+  }
+ },
+ {
+  "id": 1266,
+  "simplified": "于是",
+  "traditional": "於是",
+  "pinyin": "yú shì",
+  "numeric": "yu2 shi4",
+  "level": 4,
+  "pos": "c",
+  "korean": "그래서, 그리하여",
+  "theme": "문법",
+  "example": {
+   "zh": "天黑了，于是我们回家了。",
+   "pinyin": "tiān hēi le yú shì wǒ men huí jiā le",
+   "ko": "날이 어두워져서 우리는 집에 갔어요."
+  }
+ },
+ {
+  "id": 1267,
+  "simplified": "按照",
+  "traditional": "按照",
+  "pinyin": "àn zhào",
+  "numeric": "an4 zhao4",
+  "level": 4,
+  "pos": "p",
+  "korean": "~에 따라, ~대로",
+  "theme": "문법",
+  "example": {
+   "zh": "请按照说明做。",
+   "pinyin": "qǐng àn zhào shuō míng zuò",
+   "ko": "설명대로 하세요."
+  }
+ },
+ {
+  "id": 1268,
+  "simplified": "通过",
+  "traditional": "通過",
+  "pinyin": "tōng guò",
+  "numeric": "tong1 guo4",
+  "level": 4,
+  "pos": "p",
+  "korean": "~을 통해, ~으로",
+  "theme": "문법",
+  "example": {
+   "zh": "我通过朋友认识了他。",
+   "pinyin": "wǒ tōng guò péng you rèn shi le tā",
+   "ko": "저는 친구를 통해 그를 알게 됐어요."
+  }
+ },
+ {
+  "id": 1269,
+  "simplified": "尤其",
+  "traditional": "尤其",
+  "pinyin": "yóu qí",
+  "numeric": "you2 qi2",
+  "level": 4,
+  "pos": "d",
+  "korean": "특히, 유달리",
+  "theme": "문법",
+  "example": {
+   "zh": "我喜欢水果，尤其喜欢西瓜。",
+   "pinyin": "wǒ xǐ huan shuǐ guǒ yóu qí xǐ huan xī guā",
+   "ko": "저는 과일을 좋아하는데 특히 수박을 좋아해요."
+  }
+ },
+ {
+  "id": 1270,
+  "simplified": "甚至",
+  "traditional": "甚至",
+  "pinyin": "shèn zhì",
+  "numeric": "shen4 zhi4",
+  "level": 4,
+  "pos": "d",
+  "korean": "심지어, ~조차",
+  "theme": "문법",
+  "example": {
+   "zh": "他甚至没吃饭。",
+   "pinyin": "tā shèn zhì méi chī fàn",
+   "ko": "그는 심지어 밥도 안 먹었어요."
+  }
+ },
+ {
+  "id": 1271,
+  "simplified": "恐怕",
+  "traditional": "恐怕",
+  "pinyin": "kǒng pà",
+  "numeric": "kong3 pa4",
+  "level": 4,
+  "pos": "d",
+  "korean": "아마, ~할까 걱정된다",
+  "theme": "문법",
+  "example": {
+   "zh": "恐怕今天来不及了。",
+   "pinyin": "kǒng pà jīn tiān lái bu jí le",
+   "ko": "오늘은 아마 시간이 안 될 것 같아요."
+  }
+ },
+ {
+  "id": 1272,
+  "simplified": "也许",
+  "traditional": "也許",
+  "pinyin": "yě xǔ",
+  "numeric": "ye3 xu3",
+  "level": 4,
+  "pos": "d",
+  "korean": "아마도, 어쩌면",
+  "theme": "문법",
+  "example": {
+   "zh": "也许他明天会来。",
+   "pinyin": "yě xǔ tā míng tiān huì lái",
+   "ko": "아마 그는 내일 올 거예요."
+  }
+ },
+ {
+  "id": 1273,
+  "simplified": "确实",
+  "traditional": "確實",
+  "pinyin": "què shí",
+  "numeric": "que4 shi2",
+  "level": 4,
+  "pos": "d",
+  "korean": "확실히, 정말로",
+  "theme": "문법",
+  "example": {
+   "zh": "这个消息确实吗？",
+   "pinyin": "zhè ge xiāo xī què shí ma",
+   "ko": "이 소식 확실해요?"
+  }
+ },
+ {
+  "id": 1274,
+  "simplified": "更加",
+  "traditional": "更加",
+  "pinyin": "gèng jiā",
+  "numeric": "geng4 jia1",
+  "level": 4,
+  "pos": "d",
+  "korean": "더욱, 한층 더",
+  "theme": "문법",
+  "example": {
+   "zh": "他比以前更加努力了。",
+   "pinyin": "tā bǐ yǐ qián gèng jiā nǔ lì le",
+   "ko": "그는 전보다 더욱 열심히 해요."
+  }
+ },
+ {
+  "id": 1275,
+  "simplified": "至少",
+  "traditional": "至少",
+  "pinyin": "zhì shǎo",
+  "numeric": "zhi4 shao3",
+  "level": 4,
+  "pos": "d",
+  "korean": "적어도, 최소한",
+  "theme": "문법",
+  "example": {
+   "zh": "至少要一个小时。",
+   "pinyin": "zhì shǎo yào yí gè xiǎo shí",
+   "ko": "적어도 한 시간은 걸려요."
+  }
+ },
+ {
+  "id": 1276,
+  "simplified": "只好",
+  "traditional": "只好",
+  "pinyin": "zhǐ hǎo",
+  "numeric": "zhi3 hao3",
+  "level": 4,
+  "pos": "d",
+  "korean": "어쩔 수 없이 ~하다",
+  "theme": "문법",
+  "example": {
+   "zh": "没有车，只好走路。",
+   "pinyin": "méi yǒu chē zhǐ hǎo zǒu lù",
+   "ko": "차가 없어서 걸어갈 수밖에 없어요."
+  }
+ },
+ {
+  "id": 1277,
+  "simplified": "不必",
+  "traditional": "不必",
+  "pinyin": "bù bì",
+  "numeric": "bu4 bi4",
+  "level": 4,
+  "pos": "d",
+  "korean": "~할 필요가 없다",
+  "theme": "문법",
+  "example": {
+   "zh": "你不必担心。",
+   "pinyin": "nǐ bú bì dān xīn",
+   "ko": "걱정할 필요 없어요."
+  }
+ },
+ {
+  "id": 1278,
+  "simplified": "不得不",
+  "traditional": "不得不",
+  "pinyin": "bù dé bù",
+  "numeric": "bu4 de2 bu4",
+  "level": 4,
+  "pos": "d",
+  "korean": "~하지 않을 수 없다",
+  "theme": "문법",
+  "example": {
+   "zh": "我不得不加班。",
+   "pinyin": "wǒ bù dé bù jiā bān",
+   "ko": "저는 야근하지 않을 수 없어요."
+  }
+ },
+ {
+  "id": 1279,
+  "simplified": "够",
+  "traditional": "夠",
+  "pinyin": "gòu",
+  "numeric": "gou4",
+  "level": 4,
+  "pos": "a",
+  "korean": "충분하다, 족하다",
+  "theme": "문법",
+  "example": {
+   "zh": "这些钱够吗？",
+   "pinyin": "zhè xiē qián gòu ma",
+   "ko": "이 돈으로 충분해요?"
+  }
+ },
+ {
+  "id": 1280,
+  "simplified": "不够",
+  "traditional": "不夠",
+  "pinyin": "bù gòu",
+  "numeric": "bu4 gou4",
+  "level": 4,
+  "pos": "a",
+  "korean": "부족하다, 모자라다",
+  "theme": "문법",
+  "example": {
+   "zh": "时间不够了。",
+   "pinyin": "shí jiān bú gòu le",
+   "ko": "시간이 부족해요."
+  }
+ },
+ {
+  "id": 1281,
+  "simplified": "互相",
+  "traditional": "互相",
+  "pinyin": "hù xiāng",
+  "numeric": "hu4 xiang1",
+  "level": 4,
+  "pos": "d",
+  "korean": "서로, 상호간에",
+  "theme": "문법",
+  "example": {
+   "zh": "我们应该互相帮助。",
+   "pinyin": "wǒ men yīng gāi hù xiāng bāng zhù",
+   "ko": "우리는 서로 도와야 해요."
+  }
+ },
+ {
+  "id": 1282,
+  "simplified": "所有",
+  "traditional": "所有",
+  "pinyin": "suǒ yǒu",
+  "numeric": "suo3 you3",
+  "level": 4,
+  "pos": "r",
+  "korean": "모든, 전부의",
+  "theme": "문법",
+  "example": {
+   "zh": "所有的人都到了。",
+   "pinyin": "suǒ yǒu de rén dōu dào le",
+   "ko": "모든 사람이 도착했어요."
+  }
+ },
+ {
+  "id": 1283,
+  "simplified": "任何",
+  "traditional": "任何",
+  "pinyin": "rèn hé",
+  "numeric": "ren4 he2",
+  "level": 4,
+  "pos": "r",
+  "korean": "어떤 ~도, 아무 ~이나",
+  "theme": "문법",
+  "example": {
+   "zh": "我没有任何问题。",
+   "pinyin": "wǒ méi yǒu rèn hé wèn tí",
+   "ko": "저는 아무 문제도 없어요."
+  }
+ },
+ {
+  "id": 1284,
+  "simplified": "各种",
+  "traditional": "各種",
+  "pinyin": "gè zhǒng",
+  "numeric": "ge4 zhong3",
+  "level": 4,
+  "pos": "r",
+  "korean": "각종의, 여러 가지",
+  "theme": "문법",
+  "example": {
+   "zh": "这里有各种水果。",
+   "pinyin": "zhè lǐ yǒu gè zhǒng shuǐ guǒ",
+   "ko": "여기에는 여러 가지 과일이 있어요."
+  }
+ },
+ {
+  "id": 1285,
+  "simplified": "区别",
+  "traditional": "區別",
+  "pinyin": "qū bié",
+  "numeric": "qu1 bie2",
+  "level": 4,
+  "pos": "n",
+  "korean": "차이, 구별",
+  "theme": "문법",
+  "example": {
+   "zh": "这两个词有什么区别？",
+   "pinyin": "zhè liǎng gè cí yǒu shén me qū bié",
+   "ko": "이 두 단어는 무슨 차이가 있어요?"
+  }
+ },
+ {
+  "id": 1286,
+  "simplified": "原因",
+  "traditional": "原因",
+  "pinyin": "yuán yīn",
+  "numeric": "yuan2 yin1",
+  "level": 4,
+  "pos": "n",
+  "korean": "원인, 이유",
+  "theme": "문법",
+  "example": {
+   "zh": "他说明了迟到的原因。",
+   "pinyin": "tā shuō míng le chí dào de yuán yīn",
+   "ko": "그는 지각한 원인을 설명했어요."
+  }
+ },
+ {
+  "id": 1287,
+  "simplified": "结果",
+  "traditional": "結果",
+  "pinyin": "jié guǒ",
+  "numeric": "jie2 guo3",
+  "level": 4,
+  "pos": "n",
+  "korean": "결과",
+  "theme": "문법",
+  "example": {
+   "zh": "考试结果出来了。",
+   "pinyin": "kǎo shì jié guǒ chū lái le",
+   "ko": "시험 결과가 나왔어요."
+  }
+ },
+ {
+  "id": 1288,
+  "simplified": "情况",
+  "traditional": "情況",
+  "pinyin": "qíng kuàng",
+  "numeric": "qing2 kuang4",
+  "level": 4,
+  "pos": "n",
+  "korean": "상황, 형편",
+  "theme": "문법",
+  "example": {
+   "zh": "现在情况怎么样？",
+   "pinyin": "xiàn zài qíng kuàng zěn me yàng",
+   "ko": "지금 상황이 어때요?"
+  }
+ },
+ {
+  "id": 1289,
+  "simplified": "条件",
+  "traditional": "條件",
+  "pinyin": "tiáo jiàn",
+  "numeric": "tiao2 jian4",
+  "level": 4,
+  "pos": "n",
+  "korean": "조건",
+  "theme": "문법",
+  "example": {
+   "zh": "这里的条件很好。",
+   "pinyin": "zhè lǐ de tiáo jiàn hěn hǎo",
+   "ko": "여기 조건은 아주 좋아요."
+  }
+ },
+ {
+  "id": 1290,
+  "simplified": "表示",
+  "traditional": "表示",
+  "pinyin": "biǎo shì",
+  "numeric": "biao3 shi4",
+  "level": 4,
+  "pos": "v",
+  "korean": "나타내다, 표시하다",
+  "theme": "문법",
+  "example": {
+   "zh": "我表示同意。",
+   "pinyin": "wǒ biǎo shì tóng yì",
+   "ko": "저는 동의를 나타냅니다."
+  }
+ },
+ {
+  "id": 1291,
+  "simplified": "成为",
+  "traditional": "成為",
+  "pinyin": "chéng wéi",
+  "numeric": "cheng2 wei2",
+  "level": 4,
+  "pos": "v",
+  "korean": "~이 되다, ~로 변하다",
+  "theme": "문법",
+  "example": {
+   "zh": "他成为了一名老师。",
+   "pinyin": "tā chéng wéi le yì míng lǎo shī",
+   "ko": "그는 선생님이 됐어요."
+  }
+ },
+ {
+  "id": 1292,
+  "simplified": "出现",
+  "traditional": "出現",
+  "pinyin": "chū xiàn",
+  "numeric": "chu1 xian4",
+  "level": 4,
+  "pos": "v",
+  "korean": "나타나다, 생겨나다",
+  "theme": "문법",
+  "example": {
+   "zh": "路上出现了一个问题。",
+   "pinyin": "lù shàng chū xiàn le yí gè wèn tí",
+   "ko": "길에서 문제가 하나 생겼어요."
+  }
+ },
+ {
+  "id": 1293,
+  "simplified": "接受",
+  "traditional": "接受",
+  "pinyin": "jiē shòu",
+  "numeric": "jie1 shou4",
+  "level": 4,
+  "pos": "v",
+  "korean": "받아들이다, 수용하다",
+  "theme": "문법",
+  "example": {
+   "zh": "我接受你的建议。",
+   "pinyin": "wǒ jiē shòu nǐ de jiàn yì",
+   "ko": "당신의 제안을 받아들일게요."
+  }
+ },
+ {
+  "id": 1294,
+  "simplified": "拒绝",
+  "traditional": "拒絕",
+  "pinyin": "jù jué",
+  "numeric": "ju4 jue2",
+  "level": 4,
+  "pos": "v",
+  "korean": "거절하다, 거부하다",
+  "theme": "문법",
+  "example": {
+   "zh": "他拒绝了我的邀请。",
+   "pinyin": "tā jù jué le wǒ de yāo qǐng",
+   "ko": "그는 제 초대를 거절했어요."
+  }
+ },
+ {
+  "id": 1295,
+  "simplified": "允许",
+  "traditional": "允許",
+  "pinyin": "yǔn xǔ",
+  "numeric": "yun3 xu3",
+  "level": 4,
+  "pos": "v",
+  "korean": "허락하다, 허용하다",
+  "theme": "문법",
+  "example": {
+   "zh": "这里允许拍照吗？",
+   "pinyin": "zhè lǐ yǔn xǔ pāi zhào ma",
+   "ko": "여기 사진 찍어도 돼요?"
+  }
+ },
+ {
+  "id": 1296,
+  "simplified": "禁止",
+  "traditional": "禁止",
+  "pinyin": "jìn zhǐ",
+  "numeric": "jin4 zhi3",
+  "level": 4,
+  "pos": "v",
+  "korean": "금지하다",
+  "theme": "문법",
+  "example": {
+   "zh": "这里禁止抽烟。",
+   "pinyin": "zhè lǐ jìn zhǐ chōu yān",
+   "ko": "여기서는 흡연이 금지돼 있어요."
+  }
+ },
+ {
+  "id": 1297,
+  "simplified": "符合",
+  "traditional": "符合",
+  "pinyin": "fú hé",
+  "numeric": "fu2 he2",
+  "level": 4,
+  "pos": "v",
+  "korean": "부합하다, 맞다",
+  "theme": "문법",
+  "example": {
+   "zh": "这个符合要求。",
+   "pinyin": "zhè ge fú hé yāo qiú",
+   "ko": "이건 요구에 맞아요."
+  }
  }
 ]
