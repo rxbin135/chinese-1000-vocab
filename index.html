@@ -107,6 +107,12 @@
   .chip.on{background:var(--ink); border-color:var(--ink); color:var(--bg);}
   .chip.on .n{color:rgba(255,255,255,.65);}
   .chip:active{transform:scale(.97);}
+  /* 주제(단원) 칩 줄 — 급수 칩보다 한 단계 작게 */
+  .chips.sub{padding-top:0; padding-bottom:10px;}
+  .chips.sub .chip{padding:6px 11px; font-size:12px; border-color:var(--line); color:var(--muted);}
+  .chips.sub .chip .n{font-size:10.5px;}
+  .chips.sub .chip.on{background:var(--accent-soft); border-color:var(--accent); color:var(--accent); font-weight:600;}
+  .chips.sub .chip.on .n{color:var(--accent); opacity:.7;}
 
   /* ---------- card ---------- */
   .card-stage{
@@ -147,7 +153,7 @@
   .hanzi.small{font-size:clamp(44px, 12vw, 96px);}
   .front-note{font-size:13px; color:var(--muted);}
 
-  .back-body{flex:1 1 auto; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:8px 26px 28px; text-align:center;}
+  .back-body{flex:1 1 auto; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:11px; padding:6px 22px 20px; text-align:center; overflow-y:auto;}
   .py{
     font-size:clamp(24px, 6.4vw, 40px); letter-spacing:.02em; font-weight:500;
     display:flex; flex-wrap:wrap; gap:.28em; justify-content:center; font-variant-numeric:tabular-nums;
@@ -166,6 +172,43 @@
   }
   .back-sub .trad{font-family:var(--hanzi); font-size:19px; color:var(--ink-soft);}
   .back-sub .pos{padding:2px 8px; border-radius:6px; background:var(--bg-soft); border:1px solid var(--line); font-size:12px;}
+
+  /* 예문 블록 (카드 뒷면) */
+  .ex{
+    width:100%; max-width:34ch; margin-top:2px; padding-top:10px;
+    border-top:1px dashed var(--line-strong);
+    display:flex; flex-direction:column; align-items:center; gap:3px;
+  }
+  .ex-zh{
+    font-family:var(--hanzi); font-size:clamp(16px,4.4vw,22px); line-height:1.38;
+    color:var(--ink); word-break:keep-all;
+  }
+  .ex-py{
+    display:block; font-size:clamp(11px,3vw,13px); line-height:1.45; color:var(--muted);
+    word-break:keep-all;
+  }
+  .ex-py .syl{margin-right:.18em;}
+  .tones .ex-py .t1{color:var(--t1);} .tones .ex-py .t2{color:var(--t2);}
+  .tones .ex-py .t3{color:var(--t3);} .tones .ex-py .t4{color:var(--t4);}
+  .tones .ex-py .t5{color:var(--t5);}
+  .ex-ko{font-size:clamp(12px,3.2vw,13.5px); line-height:1.42; color:var(--ink-soft); word-break:keep-all;}
+  .back-actions{display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:2px;}
+  .back-actions .speak, .back-actions .ex-speak{padding:7px 13px; font-size:12.5px;}
+  .ex-speak{
+    display:inline-flex; align-items:center; gap:5px;
+    border-radius:999px; background:var(--bg-soft); border:1px solid var(--line);
+    color:var(--muted); font-size:11.5px;
+  }
+  .ex-speak svg{width:14px; height:14px;}
+  .ex-speak:active{transform:scale(.96);}
+  @media (max-height: 720px){
+    .back-body{gap:8px; padding:4px 18px 14px;}
+    .ex{margin-top:0; padding-top:8px; gap:2px;}
+    .ex-zh{font-size:clamp(14px,4vw,18px);}
+    .ex-py{font-size:11px; line-height:1.35;}
+    .ex-ko{font-size:11.5px;}
+    .back-actions .speak, .back-actions .ex-speak{padding:5px 10px; font-size:11.5px;}
+  }
 
   .speak{
     display:inline-flex; align-items:center; gap:7px; padding:9px 15px; border-radius:999px;
@@ -224,6 +267,8 @@
   .row .py-sm{display:block; font-size:12.5px; color:var(--muted); letter-spacing:.01em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
   .row .py-sm .syl{margin-right:.22em;}
   .row .ko-sm{display:block; font-size:14.5px; line-height:1.35; color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  .row .ex-sm{display:block; font-size:11.5px; line-height:1.35; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  .row.has-ex{contain-intrinsic-size:auto 78px;}
   .row .right{display:flex; align-items:center; gap:6px; flex:0 0 auto;}
   .row .lvl{font-size:10.5px; padding:2px 6px;}
   .row .spk{width:32px; height:32px; border-radius:50%; display:grid; place-items:center; background:var(--bg-soft); color:var(--ink-soft); border:1px solid var(--line);}
@@ -390,7 +435,7 @@
     <div class="seal">中</div>
     <div class="brand">
       <h1>중국어 1,000단어</h1>
-      <p>HSK 3.0 기초 · 빈도순</p>
+      <p>HSK 3.0 · 예문·주제</p>
     </div>
     <div class="spacer"></div>
     <div class="total-pill" id="totalPill"><b id="knownCount">0</b><span class="tp-total">/ 1,000</span><span class="tp-word"> 알아요</span></div>
@@ -404,6 +449,7 @@
     <!-- flashcard view -->
     <section class="view on" id="viewCard">
       <div class="chips" id="deckChips"></div>
+      <div class="chips sub" id="themeChips"></div>
       <div class="card-stage">
         <div class="scene" id="scene">
           <div class="card3d" id="card3d">
@@ -433,10 +479,21 @@
                   <span class="trad" id="tradBack">的</span>
                   <span class="pos" id="posBack">조사</span>
                 </div>
-                <button class="speak" id="speakBack" style="margin-top:6px">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
-                  발음 듣기
-                </button>
+                <div class="ex" id="exBox">
+                  <div class="ex-zh" id="exZh">这是我的书。</div>
+                  <div class="ex-py tones" id="exPy">zhè shì wǒ de shū.</div>
+                  <div class="ex-ko" id="exKo">이건 제 책이에요.</div>
+                </div>
+                <div class="back-actions">
+                  <button class="ex-speak" id="speakEx" type="button" aria-label="예문 듣기">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+                    예문 듣기
+                  </button>
+                  <button class="speak" id="speakBack">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+                    발음 듣기
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -461,10 +518,11 @@
     <!-- list view -->
     <section class="view" id="viewList">
       <div class="chips" id="listChips"></div>
+      <div class="chips sub" id="listThemeChips"></div>
       <div class="searchbar">
         <div class="wrap">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="한자 · 병음 · 한국어로 검색">
+          <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="한자 · 병음 · 한국어 · 예문 검색">
           <button class="clear-x" id="clearSearch" aria-label="지우기">✕</button>
         </div>
       </div>
@@ -578,6 +636,7 @@
     words: [], byId: {},
     view: "card",
     deck: "all",
+    theme: "all",
     queue: [], idx: 0,
     flipped: false,
     progress: {},
@@ -633,8 +692,11 @@
   var speakTimer = null;
   var currentUtt = null;   // keep a reference so Chrome does not GC the utterance mid-queue
   function speak(word){
-    if(!("speechSynthesis" in window) || !word) return;
-    var text = word.simplified;
+    if(!word) return;
+    speakText(word.simplified);
+  }
+  function speakText(text){
+    if(!("speechSynthesis" in window) || !text) return;
     var say = function(){
       try{
         var u = new SpeechSynthesisUtterance(text);
@@ -672,16 +734,60 @@
   function fmt(n){ return n.toLocaleString("ko-KR"); }
   function levelLabel(l){ return l + "급"; }
 
+  // 예문 병음: 성조 부호로 성조를 알아내 색을 입힌다(1~4성, 경성은 회색).
+  function toneOfSyl(s){
+    if(/[āēīōūǖ]/.test(s)) return 1;
+    if(/[áéíóúǘ]/.test(s)) return 2;
+    if(/[ǎěǐǒǔǚ]/.test(s)) return 3;
+    if(/[àèìòùǜ]/.test(s)) return 4;
+    return 5;
+  }
+  function sentencePinyinHTML(py){
+    var tokens = String(py || "").trim().split(/\s+/), out = [];
+    for(var i=0;i<tokens.length;i++){
+      var tok = tokens[i];
+      if(!tok) continue;
+      var m = tok.match(/^([^.,!?;:]*)([.,!?;:]*)$/);
+      var syl = m[1], punct = m[2];
+      if(!syl){ out.push(escapeHtml(tok)); continue; }
+      out.push('<span class="syl t' + toneOfSyl(syl) + '">' + escapeHtml(syl) + "</span>" + escapeHtml(punct));
+    }
+    return out.join(" ");
+  }
+
+  var THEME_DEFS = [
+    ["인사", "인사·소개"],
+    ["사람", "사람·가족·관계"],
+    ["숫자·시간", "숫자·수량·시간·날짜"],
+    ["음식·쇼핑", "음식·식사·쇼핑·돈"],
+    ["생활", "집·생활용품·하루"],
+    ["교통", "교통·길·장소·여행"],
+    ["공부", "학교·공부·언어"],
+    ["일", "일·직업·회사"],
+    ["건강", "몸·건강·병원"],
+    ["마음·상태", "마음·성격·상태·평가"],
+    ["자연·여가", "자연·날씨·동물·취미"],
+    ["문법", "문법·기능어(조사·전치사·접속사·기본 동사)"]
+  ];
+
   function statusOf(id){ return state.progress[id] || ""; }
 
   /* ---------- deck / queue ---------- */
+  function themeWords(ws){
+    if(!state.theme || state.theme === "all") return ws;
+    return ws.filter(function(w){ return w.theme === state.theme; });
+  }
+  // 현재 고른 급수·상태 덱의 단어(주제 필터 적용 전) — 주제 칩 개수 계산에도 쓴다.
+  function filterBaseWords(key){
+    if(key === "again") return state.words.filter(function(w){ return state.progress[w.id] === "again"; });
+    if(key === "new") return state.words.filter(function(w){ return !state.progress[w.id]; });
+    if(!key || key === "all") return state.words.slice();
+    var lv = parseInt(key, 10);
+    return state.words.filter(function(w){ return w.level === lv; });
+  }
+  function deckBaseWords(deck){ return filterBaseWords(deck || state.deck); }
   function deckWords(deck){
-    var ws = state.words;
-    if(deck === "all") return ws.slice();
-    if(deck === "again") return ws.filter(function(w){ return state.progress[w.id] === "again"; });
-    if(deck === "new") return ws.filter(function(w){ return !state.progress[w.id]; });
-    var lv = parseInt(deck, 10);
-    return ws.filter(function(w){ return w.level === lv; });
+    return themeWords(deckBaseWords(deck));
   }
   function deckCounts(){
     var c = {all: state.words.length, again:0, new:0, 1:0, 2:0, 3:0, 4:0};
@@ -734,6 +840,27 @@
             d.label + '<span class="n">' + fmt(d.n) + "</span></button>";
     });
     $("listChips").innerHTML = lh;
+
+    renderThemes();
+  }
+
+  // 주제(교재 단원 흐름) 칩 — 카드·단어장 두 곳에 같은 목록을 그린다.
+  function renderThemes(){
+    var base = state.view === "list" ? filterBaseWords(state.listFilter) : deckBaseWords();
+    var counts = {all: base.length};
+    base.forEach(function(w){
+      var t = w.theme || "기타";
+      counts[t] = (counts[t] || 0) + 1;
+    });
+    var html = '<button class="chip' + (state.theme === "all" ? " on" : "") + '" data-theme="all">주제 전체<span class="n">' + fmt(counts.all) + "</span></button>";
+    THEME_DEFS.forEach(function(d){
+      var n = counts[d[0]] || 0;
+      if(!n) return;
+      html += '<button class="chip' + (state.theme === d[0] ? " on" : "") + '" data-theme="' + d[0] + '" title="' + d[1] + '">' +
+              d[0] + '<span class="n">' + fmt(n) + "</span></button>";
+    });
+    $("themeChips").innerHTML = html;
+    if($("listThemeChips")) $("listThemeChips").innerHTML = html;
   }
 
   /* ---------- card ---------- */
@@ -779,6 +906,18 @@
     $("tradBack").textContent = w.traditional || w.simplified;
     $("posBack").textContent = POS_KO[w.pos] || w.pos;
 
+    var ex = w.example;
+    var exBox = $("exBox");
+    if(ex && ex.zh){
+      exBox.style.display = "";
+      $("exZh").textContent = ex.zh;
+      $("exPy").innerHTML = sentencePinyinHTML(ex.pinyin);
+      $("exPy").classList.toggle("tones", state.settings.toneColor);
+      $("exKo").textContent = ex.ko || "";
+    }else{
+      exBox.style.display = "none";
+    }
+
     scene.classList.toggle("flipped", state.flipped);
     updateKnown();
   }
@@ -821,15 +960,20 @@
       var lv = parseInt(state.listFilter, 10);
       ws = ws.filter(function(w){ return w.level === lv; });
     }
+    ws = themeWords(ws);
     var q = norm(state.search);
     if(q){
       ws = ws.filter(function(w){
         if(!q) return true;
+        var ex = w.example || {};
         return norm(w.simplified).indexOf(q) >= 0 ||
                norm(w.traditional).indexOf(q) >= 0 ||
                norm(w.pinyin).indexOf(q) >= 0 ||
                norm(w.numeric).indexOf(q) >= 0 ||
-               norm(w.korean).indexOf(q) >= 0;
+               norm(w.korean).indexOf(q) >= 0 ||
+               norm(ex.zh).indexOf(q) >= 0 ||
+               norm(ex.pinyin).indexOf(q) >= 0 ||
+               norm(ex.ko).indexOf(q) >= 0;
       });
     }
     if(!ws.length){
@@ -841,11 +985,15 @@
     for(var i=0;i<ws.length;i++){
       var w = ws[i], st = statusOf(w.id);
       var py = pinyinHTML(w);
-      html += '<div class="row" data-id="' + w.id + '">' +
+      var ex = w.example || {};
+      var exLine = ex.zh
+        ? '<span class="ex-sm">' + escapeHtml(ex.zh) + " · " + escapeHtml(ex.ko || "") + "</span>"
+        : "";
+      html += '<div class="row' + (exLine ? " has-ex" : "") + '" data-id="' + w.id + '">' +
         '<span class="no">' + w.id + "</span>" +
         '<span class="hz">' + escapeHtml(w.simplified) + "</span>" +
         '<span class="mid"><span class="py-sm' + (state.settings.toneColor ? " tones" : "") + '">' + py + "</span>" +
-        '<span class="ko-sm">' + escapeHtml(w.korean) + "</span></span>" +
+        '<span class="ko-sm">' + escapeHtml(w.korean) + "</span>" + exLine + "</span>" +
         '<span class="right">' +
           '<span class="dot ' + st + '"></span>' +
           '<span class="lvl">' + levelLabel(w.level) + "</span>" +
@@ -968,6 +1116,7 @@
     $("navCard").classList.toggle("on", v === "card");
     $("navList").classList.toggle("on", v === "list");
     if(v === "list") renderList();
+    renderThemes();
   }
 
   /* ---------- events ---------- */
@@ -976,8 +1125,27 @@
       var b = e.target.closest("[data-deck]");
       if(!b) return;
       state.deck = b.getAttribute("data-deck");
+      // 새 덱에 골라 둔 주제의 단어가 없으면 주제 전체로 돌린다.
+      if(state.theme !== "all"){
+        var has = deckBaseWords(state.deck).some(function(w){ return w.theme === state.theme; });
+        if(!has) state.theme = "all";
+      }
       renderChips();
       buildQueue(true);
+    });
+    function pickTheme(b){
+      state.theme = b.getAttribute("data-theme");
+      renderThemes();
+      buildQueue(true);
+      renderList();
+    }
+    $("themeChips").addEventListener("click", function(e){
+      var b = e.target.closest("[data-theme]");
+      if(b) pickTheme(b);
+    });
+    if($("listThemeChips")) $("listThemeChips").addEventListener("click", function(e){
+      var b = e.target.closest("[data-theme]");
+      if(b) pickTheme(b);
     });
     $("listChips").addEventListener("click", function(e){
       var b = e.target.closest("[data-filter]");
@@ -999,6 +1167,11 @@
     $("speakBack").addEventListener("click", function(e){
       e.stopPropagation();
       speak(currentWord());
+    });
+    $("speakEx").addEventListener("click", function(e){
+      e.stopPropagation();
+      var w = currentWord();
+      if(w && w.example) speakText(w.example.zh);
     });
     $("btnKnow").addEventListener("click", function(){ advance("known"); });
     $("btnAgain").addEventListener("click", function(){ advance("again"); });
